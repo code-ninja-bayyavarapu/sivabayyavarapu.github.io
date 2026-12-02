@@ -3,6 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      (function () {
+        var path = location.pathname || "";
+        if (/\/index\.html$/i.test(path)) {
+          location.replace(path.replace(/index\.html$/i, "") + location.search + location.hash);
+        }
+      })();
+    </script>
     <title>Siva Bayyavarapu | Enterprise Integration &amp; Cloud Systems</title>
     <meta
       name="description"
@@ -83,45 +91,27 @@
             <a href="https://www.bcs.org/membership-and-registrations/our-members/siva-rama-krishna-varma-bayyavarapu-fbcs/" target="_blank" rel="noopener noreferrer">BCS Fellow (FBCS)</a>
             · IEEE Senior Member
           </p>
+          <hr class="hero-divider" />
           <p class="lead">
-            I design and build integration and cloud platforms for enterprise systems: APIs,
-            event-driven services, and distributed workflows that hold up in production.
+            I design and build reliable enterprise integration platforms, distributed services, and cloud-native systems.
+            My research focuses on software reliability, distributed orchestration, and trustworthy AI.
           </p>
-          <p class="hero-supporting">
-            More than 15 years across SaaS, marketing technology, energy, industrial software,
-            retail, and banking.
-          </p>
-          <div class="hero-actions" aria-label="Primary links">
-            <a class="btn btn-primary" href="#publications">Selected publications</a>
-            <a class="btn btn-secondary" href="mailto:siva.bayyavarapu@ieee.org">Contact</a>
-          </div>
           <div class="profile-links" aria-label="Professional profiles">
             <a href="https://www.linkedin.com/in/siva-varma-bayyavarapu-10794017/" target="_blank" rel="me noopener noreferrer">LinkedIn</a>
+            <span aria-hidden="true">·</span>
             <a href="https://scholar.google.com/citations?user=17U7u84AAAAJ&amp;hl=en" target="_blank" rel="me noopener noreferrer">Google Scholar</a>
+            <span aria-hidden="true">·</span>
             <a href="https://orcid.org/0009-0003-7695-4492" target="_blank" rel="me noopener noreferrer">ORCID</a>
+            <span aria-hidden="true">·</span>
             <a href="https://github.com/code-ninja-bayyavarapu" target="_blank" rel="me noopener noreferrer">GitHub</a>
           </div>
         </div>
 
-        <aside class="profile-card" aria-label="Professional summary">
-          <div class="portrait-frame">
-            <img class="profile-pic" src="assets/profile-photo.jpg" alt="Portrait of Siva Bayyavarapu" />
-          </div>
-          <div class="profile-card-copy">
-            <p class="profile-name">Siva Bayyavarapu, FBCS</p>
-            <p class="profile-title">Lead Software Engineer at Docusign</p>
-            <p class="profile-location">Indianapolis, Indiana, USA</p>
-            <div class="focus-tags" aria-label="Areas of focus">
-              <span>Integration architecture</span>
-              <span>Cloud platforms</span>
-              <span>System reliability</span>
-            </div>
-            <div class="profile-mentorship">
-              <p class="profile-mentorship-heading">Engineering Mentorship</p>
-              <p class="profile-mentorship-note">ADPList Top 10 Architectural Engineering Mentor, 2026</p>
-              <a class="text-link" href="https://adplist.org/mentors/siva-bayyavarapu" target="_blank" rel="noopener noreferrer">Book a mentorship session</a>
-            </div>
-          </div>
+        <aside class="hero-portrait" aria-label="Portrait and mentorship">
+          <img class="hero-portrait-pic" src="assets/profile-photo.jpg" alt="Portrait of Siva Bayyavarapu" width="320" height="320" />
+          <p class="hero-portrait-name">Siva Bayyavarapu, FBCS</p>
+          <p class="hero-portrait-note">Engineering Mentorship · ADPList Top 10 Architectural Engineering Mentor, 2026</p>
+          <a class="text-link" href="https://adplist.org/mentors/siva-bayyavarapu" target="_blank" rel="noopener noreferrer">Book a mentorship session</a>
         </aside>
       </div>
     </section>
@@ -337,7 +327,7 @@
 
       <section id="blog" class="section-block writing-section">
         <div class="section-heading">
-          <h2>Technical Articles</h2>
+          <h2>Articles</h2>
         </div>
         <article class="featured-article">
           <p class="featured-article-source">IEEE Computer Society</p>

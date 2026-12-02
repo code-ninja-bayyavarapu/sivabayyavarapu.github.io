@@ -6,6 +6,14 @@
     <title>Research | Siva Bayyavarapu</title>
     <meta name="description" content="Research by Siva Rama Krishna Varma Bayyavarapu on asynchronous AI agents, distributed systems reliability, trustworthy AI governance, multi-tenant cloud orchestration, and efficient LLM inference." />
     <meta name="robots" content="index,follow" />
+    <script>
+      (function () {
+        var path = location.pathname || "";
+        if (/\/index\.html$/i.test(path)) {
+          location.replace(path.replace(/index\.html$/i, "") + location.search + location.hash);
+        }
+      })();
+    </script>
     <link rel="canonical" href="https://sivabayyavarapu.com/research/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://sivabayyavarapu.com/research/" />
@@ -43,7 +51,7 @@
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
       <section class="card publication-page research-index-page">
-        <p class="blog-back"><a href="../index.html#publications">← Homepage</a></p>
+        <p class="blog-back"><a href="/#publications">← Homepage</a></p>
         <h1>Research</h1>
         <p class="lead-muted">I study how enterprise integration and cloud platforms behave under asynchronous work, multi-tenant load, and agent-mediated automation. Current themes include MCP-style agents, service health and AIOps, identity and policy for agent-to-service calls, SLA-aware scheduling, and efficient LLM inference.</p>
         <div class="research-profiles research-profiles-quiet">
