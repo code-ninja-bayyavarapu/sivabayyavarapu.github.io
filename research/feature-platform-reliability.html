@@ -132,26 +132,26 @@
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
       <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
-        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
+        <p class="blog-back"><a href="index.html">← Research index</a></p>
         <p class="section-kicker">IEEE ICAISET 2026</p>
-        <p class="pub-status"><span class="status-badge status-published">Published</span> IEEE ICAISET 2026</p>
+        <p class="pub-status-quiet">IEEE ICAISET 2026</p>
         <h1 itemprop="headline">Feature Platforms as Reliability Systems: A Taxonomy, Control Matrix, and SLI/SLO Playbook</h1>
         <p class="publication-byline" itemprop="author">Vinay Soni · Neha Agrawal · Siva Rama Krishna Varma Bayyavarapu · Gajendra Babu Thokala · Sandeep Shivam</p>
         <p class="publication-venue">2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET) · pp. 1-6 · 2026-04-21</p>
         <div class="paper-actions">
-          <a class="btn btn-primary" href="https://doi.org/10.1109/ICAISET66439.2026.11541404" target="_blank" rel="noopener noreferrer">View official record</a>
-          <a class="btn btn-secondary" href="citations/feature-platform-reliability.bib" download>Download BibTeX</a>
+          <a class="btn btn-primary" href="https://doi.org/10.1109/ICAISET66439.2026.11541404" target="_blank" rel="noopener noreferrer">Publisher record</a>
+          <a class="btn btn-secondary" href="citations/feature-platform-reliability.bib" download>BibTeX</a>
         </div>
         <section>
           <h2>Abstract</h2>
           <p itemprop="abstract">Feature platforms fail in ways that standard service monitoring does not capture. A platform can be available while models degrade because of stale values, online-offline mismatch, join drops, or semantic drift. This paper treats the feature platform as a reliability system with explicit objectives for correctness, freshness, and availability. We contribute a compact failure taxonomy, a set of reliability gates that turn contracts and measurements into release decisions, and a starter SLI/SLO playbook with an error-budget policy. We also report empirical results from a local benchmark that injects common faults in a Feast and Redis stack and measures detection latency and sampling overhead.</p>
         </section>
         <section>
-          <h2>Research problem</h2>
+          <h2>Problem</h2>
           <p>Feature platforms can remain available while model quality degrades due to stale values, online/offline mismatch, join drops, or semantic drift that ordinary service monitoring misses.</p>
         </section>
         <section>
-          <h2>Technical contributions</h2>
+          <h2>Contributions</h2>
           <ul class="research-list">
           <li>Failure taxonomy for feature platforms.</li>
           <li>Reliability gates that convert contracts and measurements into release decisions.</li>
@@ -159,36 +159,22 @@
           </ul>
         </section>
         <section>
-          <h2>Methodology</h2>
+          <h2>Approach</h2>
           <p>Local benchmark injecting common faults into a Feast and Redis stack and measuring detection latency and sampling overhead.</p>
         </section>
         <section>
-          <h2>Experimental findings</h2>
+          <h2>Key insights</h2>
           <p>The paper reports empirical detection latency and sampling overhead results from the local fault-injection benchmark; the primary contribution is the reliability taxonomy, control matrix, and SLI/SLO playbook rather than a single headline accuracy metric.</p>
         </section>
         <section>
-          <h2>Relevance to related research</h2>
+          <h2>Related work</h2>
           <p>Extends SRE-style reliability thinking to ML feature platforms, where correctness and freshness failures differ from conventional service outages.</p>
         </section>
         <section>
-          <h2>Scope</h2>
-          <p>Local Feast/Redis benchmark and practice framework for feature-platform reliability.</p>
-        </section>
-        <section>
           <h2>Limitations</h2>
-          <p>Benchmark results are environment-specific. Organizations still need to calibrate SLIs and gates to their feature contracts, data freshness requirements, and model risk tolerance.</p>
+          <p>Local Feast/Redis benchmark and practice framework for feature-platform reliability. Benchmark results are environment-specific. Organizations still need to calibrate SLIs and gates to their feature contracts, data freshness requirements, and model risk tolerance.</p>
         </section>
-        <section>
-          <h2>Keywords</h2>
-          <ul class="keyword-list">
-          <li>feature platforms</li>
-          <li>machine learning reliability</li>
-          <li>SLI</li>
-          <li>SLO</li>
-          <li>freshness</li>
-          <li>feature correctness</li>
-          </ul>
-        </section>
+        <p class="keyword-line"><span>Keywords</span> feature platforms · machine learning reliability · SLI · SLO · freshness · feature correctness</p>
         <section>
           <h2>Resources</h2>
           <ul class="research-list">
@@ -198,25 +184,19 @@
         <section>
           <h2>Related publications</h2>
           <ul class="research-list">
-          <li><a href="service-health-engineering.html">Service Health Engineering for Distributed Systems</a> <span class="meta-pill">Published</span></li>
-          <li><a href="llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a> <span class="meta-pill">Published</span></li>
-          <li><a href="self-supervised-software-defects.html">Self-Supervised Learning Framework for Identifying Unseen Software Defects</a> <span class="meta-pill">Published</span></li>
+          <li><a href="service-health-engineering.html">Service Health Engineering for Distributed Systems</a> <span class="meta-pill">IEEE Reliability Magazine</span></li>
+          <li><a href="llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a> <span class="meta-pill">IEEE AAIML 2026</span></li>
+          <li><a href="self-supervised-software-defects.html">Self-Supervised Learning Framework for Identifying Unseen Software Defects</a> <span class="meta-pill">IEEE QPAIN 2026</span></li>
           </ul>
         </section>
         <section>
-          <h2>Related technical articles</h2>
-          <ul class="research-list">
-          <li>No related technical articles linked yet.</li>
-          </ul>
-        </section>
-        <section>
-          <h2>Research topics</h2>
+          <h2>Topics</h2>
           <ul class="research-list">
           <li><a href="topics/distributed-systems-reliability-aiops.html">Distributed Systems Reliability and AIOps</a></li>
           </ul>
         </section>
         <section class="citation-panel" data-citation-panel>
-          <h2>Cite this work</h2>
+          <h2>Cite</h2>
           <div class="citation-format" data-cite-format="ieee">
             <h3>IEEE</h3>
             <p data-cite-text>V. Soni, N. Agrawal, S. R. K. V. Bayyavarapu, G. B. Thokala, and S. Shivam, &quot;Feature Platforms as Reliability Systems: A Taxonomy, Control Matrix, and SLI/SLO Playbook,&quot; in Proc. 2026 Int. Conf. Artificial Intelligence, Systems, and Emerging Technologies (ICAISET), 2026, pp. 1-6, doi: 10.1109/ICAISET66439.2026.11541404.</p>

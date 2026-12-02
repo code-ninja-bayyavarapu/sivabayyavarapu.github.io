@@ -26,7 +26,9 @@ PUBLICATIONS = [
     {
         "slug": "service-health-engineering",
         "status": "Published",
-        "status_note": "IEEE Reliability Magazine; author preprint on arXiv",
+        "record_label": "IEEE published",
+        "status_note": "IEEE Reliability Magazine; authorized PDF on arXiv",
+        "findings_heading": "Key Insights and Practical Implications",
         "title": "Service Health Engineering for Distributed Systems",
         "short_title": "Service Health Engineering for Distributed Systems",
         "authors": ["Siva Rama Krishna Varma Bayyavarapu"],
@@ -330,7 +332,9 @@ PUBLICATIONS = [
     {
         "slug": "policy-compliant-multi-agent-orchestration",
         "status": "Published",
+        "record_label": "IEEE published",
         "status_note": "IEEE ICAISET 2026",
+        "findings_heading": "Key Insights and Practical Implications",
         "title": "Safe and Policy-Compliant Multi-Agent Orchestration for Enterprise AI",
         "short_title": "Policy-Compliant Multi-Agent Orchestration",
         "authors": [
@@ -403,7 +407,9 @@ PUBLICATIONS = [
     {
         "slug": "feature-platform-reliability",
         "status": "Published",
+        "record_label": "IEEE published",
         "status_note": "IEEE ICAISET 2026",
+        "findings_heading": "Key Insights and Practical Implications",
         "title": "Feature Platforms as Reliability Systems: A Taxonomy, Control Matrix, and SLI/SLO Playbook",
         "short_title": "Feature Platforms as Reliability Systems",
         "authors": [
@@ -554,7 +560,9 @@ PUBLICATIONS = [
     {
         "slug": "cloudnative-database-security",
         "status": "Published",
+        "record_label": "IEEE published",
         "status_note": "IEEE SoutheastCon 2026",
+        "findings_heading": "Key Insights and Practical Implications",
         "title": "Multi-Layered Security Architecture for Cloudnative Databases- Design Patterns and Implementation",
         "short_title": "Cloud-Native Database Security Architecture",
         "authors": [
@@ -831,8 +839,7 @@ PUBLICATIONS = [
         ],
         "related_articles": [],
         "topics": [
-            "multi-tenant-cloud-orchestration",
-            "asynchronous-ai-agents-mcp",
+            "efficient-llm-inference-distributed-ai",
         ],
         "ieee_cite": 'T. P. Patel, C. Kulkarni, S. Shivam, A. K. Padhy, V. Ranganathan, and S. R. K. V. Bayyavarapu, "Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing," in Proc. SoutheastCon 2026, 2026, pp. 1-7, doi: 10.1109/SoutheastCon63549.2026.11476301.',
         "apa_cite": "Patel, T. P., Kulkarni, C., Shivam, S., Padhy, A. K., Ranganathan, V., & Bayyavarapu, S. R. K. V. (2026). Adaptive load balancing for multi-tier LLM inference with dynamic model routing. In SoutheastCon 2026 (pp. 1-7). IEEE. https://doi.org/10.1109/SoutheastCon63549.2026.11476301",
@@ -905,8 +912,7 @@ PUBLICATIONS = [
         ],
         "related_articles": [],
         "topics": [
-            "multi-tenant-cloud-orchestration",
-            "asynchronous-ai-agents-mcp",
+            "efficient-llm-inference-distributed-ai",
         ],
         "ieee_cite": 'T. P. Patel, V. R. Soni, A. K. Padhy, S. R. K. V. Bayyavarapu, and M. Parikh, "Distributed Adaptive Speculative Decoding: Accelerating Large Language Model Inference With Context-Aware Draft Selection," in Proc. 2026 14th Int. Symp. Digital Forensics and Security (ISDFS), 2026, pp. 1-6, doi: 10.1109/isdfs69419.2026.11459120.',
         "apa_cite": "Patel, T. P., Soni, V. R., Padhy, A. K., Bayyavarapu, S. R. K. V., & Parikh, M. (2026). Distributed adaptive speculative decoding: Accelerating large language model inference with context-aware draft selection. In 2026 14th International Symposium on Digital Forensics and Security (ISDFS) (pp. 1-6). IEEE. https://doi.org/10.1109/isdfs69419.2026.11459120",
@@ -926,8 +932,9 @@ PUBLICATIONS = [
     },
     {
         "slug": "aintma-agentic-test-management",
-        "status": "Published",
-        "status_note": "arXiv:2607.20452; AICCoNS 2026 Best Paper",
+        "status": "Preprint",
+        "record_label": "arXiv preprint",
+        "status_note": "arXiv:2607.20452; also recognized as AICCoNS 2026 Best Paper",
         "title": "AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics",
         "short_title": "AINTMA Agentic Test Management",
         "authors": [
@@ -1005,7 +1012,8 @@ PUBLICATIONS = [
     },
     {
         "slug": "autonomous-web-execution-agents",
-        "status": "Published",
+        "status": "Preprint",
+        "record_label": "arXiv preprint",
         "status_note": "arXiv:2605.15281",
         "title": "Autonomous Intelligent Agents for Natural-Language-Driven Web Execution with Integrated Security Assurance",
         "short_title": "Natural-Language-Driven Web Execution Agents",
@@ -1090,7 +1098,12 @@ TOPIC_HUBS = [
             "Agents lose durable intent and correlation context across long-running operations.",
             "Operational pipelines need SLA-aware recovery without tightly coupling agents to every backend system.",
         ],
-        "literature": "Relevant literature includes event-driven architecture, durable workflow orchestration, tool-calling LLM agents, MCP server ecosystems, and AIOps correlation. Much of the emerging MCP literature still evaluates short-lived tool calls rather than enterprise asynchronous completion semantics.",
+        "literature": "Foundational context includes event-driven and message-oriented enterprise integration, durable workflow execution, and the Model Context Protocol specification for tool-calling agents. Much MCP evaluation still emphasizes short-lived tool calls rather than delayed completion and correlation across enterprise systems.",
+        "external_refs": [
+            {"label": "Model Context Protocol specification", "href": "https://modelcontextprotocol.io/", "note": "Defines the tool/resource interaction model that MCP agents implement; my MCP papers address asynchronous enterprise completion beyond short synchronous tool calls."},
+            {"label": "Hohpe and Woolf, Enterprise Integration Patterns", "href": "https://www.enterpriseintegrationpatterns.com/", "note": "Classic messaging and correlation patterns that motivate durable intent and event-correlated agent designs."},
+            {"label": "OpenTelemetry specification", "href": "https://opentelemetry.io/docs/specs/otel/", "note": "Telemetry conventions used in incident-correlation and operations pipelines that MCP agents may consume."},
+        ],
         "approaches": "My work emphasizes event-correlated execution context, resumable reasoning, MCP-based multi-agent operations pipelines, and policy/identity controls that keep agent actions auditable in enterprise environments.",
         "open_questions": [
             "How should MCP session state, idempotency keys, and correlation IDs be standardized for multi-day enterprise workflows?",
@@ -1102,8 +1115,6 @@ TOPIC_HUBS = [
             "sla-aware-incident-routing",
             "policy-compliant-multi-agent-orchestration",
             "tbivl-identity-verification",
-            "adaptive-llm-inference-routing",
-            "distributed-adaptive-speculative-decoding",
         ],
     },
     {
@@ -1116,7 +1127,12 @@ TOPIC_HUBS = [
             "Alert floods obscure high-impact incidents and delay triage.",
             "ML feature platforms fail through freshness and correctness faults that ordinary availability metrics miss.",
         ],
-        "literature": "This area draws from SRE/SLO practice, incident management, log-based anomaly detection, microservices RCA, and AIOps. A recurring gap is connecting detection and routing decisions to explicit service-level impact and recovery validation.",
+        "literature": "This area draws from site reliability engineering and SLO practice, incident management, log-based anomaly detection, microservices RCA, and AIOps. A recurring gap is connecting detection and routing decisions to explicit service-level impact and recovery validation.",
+        "external_refs": [
+            {"label": "Google Site Reliability Engineering", "href": "https://sre.google/sre-book/table-of-contents/", "note": "Foundational SLO, error-budget, and operational practice that service health engineering organizes around end-to-end journeys."},
+            {"label": "OpenTelemetry documentation", "href": "https://opentelemetry.io/docs/", "note": "Observability standards underlying incident detection and AIOps evaluation settings."},
+            {"label": "NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide", "href": "https://csrc.nist.gov/pubs/sp/800/61/r2/final", "note": "Incident-handling guidance related to triage, prioritization, and recovery processes."},
+        ],
         "approaches": "Applicable work includes service health engineering around end-to-end promises, SLA-aware MCP incident routing, LLMDebug for microservices RCA, feature-platform reliability controls, and self-supervised defect representation learning.",
         "open_questions": [
             "Which journey-level SLIs best capture stranded asynchronous work across heterogeneous enterprise stacks?",
@@ -1143,7 +1159,12 @@ TOPIC_HUBS = [
             "Autonomous testing and quality agents need secure communication and bounded authority.",
         ],
         "literature": "Relevant work includes zero-trust architectures, attestation, authorization policy engines, constrained multi-agent decision-making, and secure agent communication. Prompt-injection defenses are necessary but incomplete without entity authenticity and runtime constraint enforcement.",
-        "approaches": "TBIVL targets application-layer identity verification and request-scoped authorization. CAMCO provides deployment-time constraint-aware orchestration. Related preprints explore secure agentic test management and natural-language-driven security probes.",
+        "external_refs": [
+            {"label": "NIST SP 800-207, Zero Trust Architecture", "href": "https://csrc.nist.gov/pubs/sp/800/207/final", "note": "Zero-trust principles that motivate continuous verification of agents and services beyond perimeter trust."},
+            {"label": "Open Policy Agent documentation", "href": "https://www.openpolicyagent.org/docs/latest/", "note": "Policy-as-code engines that CAMCO-style runtime orchestration is designed to integrate with."},
+            {"label": "OWASP Top 10", "href": "https://owasp.org/www-project-top-ten/", "note": "Common web application risks referenced by natural-language-driven security probe designs."},
+        ],
+        "approaches": "TBIVL targets application-layer identity verification and request-scoped authorization. CAMCO provides deployment-time constraint-aware orchestration. Related arXiv work explores secure agentic test management and natural-language-driven security probes.",
         "open_questions": [
             "What minimal attestation claims should MCP/tool-calling agents carry into enterprise service invocations?",
             "How can runtime constraint projection remain efficient as policy catalogs grow?",
@@ -1162,25 +1183,55 @@ TOPIC_HUBS = [
         "slug": "multi-tenant-cloud-orchestration",
         "title": "Multi-Tenant Cloud Orchestration and Enterprise Integration",
         "kicker": "Research topic",
-        "summary": "Research on SLA-aware scheduling, secure multi-tenant platforms, and efficient serving/routing across shared cloud infrastructure.",
+        "summary": "Research on SLA-aware scheduling, secure multi-tenant platforms, and enterprise integration under shared capacity.",
         "challenges": [
             "Heterogeneous tenant SLAs collide under shared capacity and dynamic load.",
             "Fairness-oriented schedulers may still leave high cross-tenant latency disparity.",
-            "Enterprise integration and LLM serving stacks must balance cost, latency, and security in multi-tenant settings.",
+            "Cloud-native shared platforms must balance security controls with operable performance.",
         ],
-        "literature": "Classic scheduling (EDF, proportional share), multi-tenant fairness, cloud-native security architecture, and LLM serving/routing literature are all relevant. The practical challenge is combining SLA compliance, fairness, and operational cost under one operable control policy.",
-        "approaches": "SLA-FairSched uses slack-weighted prioritization for multi-tenant orchestration. Related work addresses cloud-native database defense-in-depth and adaptive multi-tier LLM inference routing / speculative decoding for efficient shared serving.",
+        "literature": "Classic real-time and proportional-share scheduling, multi-tenant fairness, and cloud-native database security architecture are central. The practical challenge is combining SLA compliance, fairness, and operational cost under one operable control policy.",
+        "external_refs": [
+            {"label": "Liu and Layland, Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment", "href": "https://doi.org/10.1145/321738.321743", "note": "Foundational real-time scheduling results that later SLA-aware and deadline-sensitive policies build upon."},
+            {"label": "Waldspurger and Weihl, Lottery Scheduling", "href": "https://www.usenix.org/conference/osdi-94/lottery-scheduling-flexible-proportional-share-resource-management", "note": "Proportional-share scheduling ideas related to weighted multi-tenant allocation."},
+            {"label": "CIS Amazon Web Services Foundations Benchmark", "href": "https://www.cisecurity.org/benchmark/amazon_web_services", "note": "Example cloud security configuration guidance relevant to defense-in-depth for shared cloud platforms."},
+        ],
+        "approaches": "SLA-FairSched uses slack-weighted prioritization for multi-tenant orchestration. Related work addresses cloud-native database defense-in-depth for shared elastic infrastructure.",
         "open_questions": [
             "How should slack-weighted policies incorporate dependency-aware workflow DAGs rather than single jobs?",
             "What observability signals are necessary to keep multi-tenant SLA controllers trustworthy?",
-            "How do security layers and routing/scheduling policies interact under bursty multi-tenant demand?",
+            "How do security layers and scheduling policies interact under bursty multi-tenant demand?",
         ],
         "pubs": [
             "sla-aware-scheduling",
             "cloudnative-database-security",
+            "sla-aware-incident-routing",
+        ],
+    },
+    {
+        "slug": "efficient-llm-inference-distributed-ai",
+        "title": "Efficient LLM Inference and Distributed AI Systems",
+        "kicker": "Research topic",
+        "summary": "Research on adaptive routing and speculative decoding for efficient large language model inference across distributed GPU resources.",
+        "challenges": [
+            "Static routing wastes capacity across heterogeneous GPU tiers and request complexities.",
+            "Fixed draft models limit speculative decoding across diverse workloads.",
+            "Serving systems must jointly manage latency, cost, SLO compliance, and failure modes.",
+        ],
+        "literature": "Speculative decoding, LLM serving systems, and adaptive request routing form the core literature. Foundational speculative decoding work showed draft-then-verify speedups; later systems explore distributed execution, draft selection, and serving efficiency under production constraints.",
+        "external_refs": [
+            {"label": "Leviathan et al., Fast Inference from Transformers via Speculative Decoding", "href": "https://arxiv.org/abs/2211.17192", "note": "Foundational speculative decoding result that later adaptive and distributed draft strategies extend."},
+            {"label": "Chen et al., Accelerating Large Language Model Decoding with Speculative Sampling", "href": "https://arxiv.org/abs/2302.01318", "note": "Early speculative sampling work related to draft verification for faster decoding."},
+            {"label": "Yu et al., Orca: A Distributed Serving System for Transformer-Based Generative Models (OSDI 2022)", "href": "https://www.usenix.org/conference/osdi22/presentation/yu", "note": "Distributed LLM serving system context for multi-GPU inference efficiency."},
+        ],
+        "approaches": "My applicable publications study reinforcement-learning based multi-tier inference routing and distributed adaptive speculative decoding with context-aware draft selection.",
+        "open_questions": [
+            "How should routers generalize across changing model catalogs and cost regimes?",
+            "What acceptance-rate signals best drive adaptive speculation length under mixed workloads?",
+            "How should fault-tolerant speculative pipelines degrade when draft or verify GPUs fail?",
+        ],
+        "pubs": [
             "adaptive-llm-inference-routing",
             "distributed-adaptive-speculative-decoding",
-            "sla-aware-incident-routing",
         ],
     },
 ]
@@ -1229,13 +1280,20 @@ def list_items(items: list[str]) -> str:
     return "\n".join(f"          <li>{esc(i)}</li>" for i in items)
 
 
+def status_label(pub: dict) -> str:
+    return pub.get(
+        "record_label",
+        "IEEE published" if pub.get("venue_type") != "preprint" else "arXiv preprint",
+    )
+
+
 def related_pub_links(slugs: list[str], pubs_by_slug: dict) -> str:
     out = []
     for slug in slugs:
         pub = pubs_by_slug[slug]
         out.append(
-            f'          <li><a href="{esc(slug)}.html">{esc(pub["title"])}</a> '
-            f'<span class="meta-pill">{esc(pub["status"])}</span></li>'
+            f'          <li><a href="{esc(slug)}.html">{esc(pub["title"])}</a>'
+            f' <span class="meta-pill">{esc(pub["venue_short"])}</span></li>'
         )
     return "\n".join(out)
 
@@ -1339,7 +1397,7 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
         "mainEntityOfPage": canonical,
         "sameAs": pub["same_as"],
         "inLanguage": "en",
-        "creativeWorkStatus": pub["status"],
+        "creativeWorkStatus": "Preprint" if pub["venue_type"] == "preprint" else "Published",
     }
     if pub.get("pages"):
         scholarly["pagination"] = pub["pages"]
@@ -1362,13 +1420,41 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
         },
     }
 
-    official_btn = "View author manuscript" if str(pub.get("doi", "")).startswith("10.48550/") else "View official record"
+    official_btn = "Author manuscript" if str(pub.get("doi", "")).startswith("10.48550/") else "Publisher record"
     official_href = pub["same_as"][0] if str(pub.get("doi", "")).startswith("10.48550/") else doi_url
     pdf_btn = (
-        f'\n          <a class="btn btn-secondary" href="{esc(pub["pdf"])}" target="_blank" rel="noopener noreferrer">Authorized PDF</a>'
+        f'\n          <a class="btn btn-secondary" href="{esc(pub["pdf"])}" target="_blank" rel="noopener noreferrer">PDF</a>'
         if pub.get("pdf")
         else ""
     )
+
+    findings_heading = pub.get("findings_heading", "Findings")
+    if findings_heading == "Experimental findings":
+        findings_heading = "Findings"
+    elif findings_heading == "Key Insights and Practical Implications":
+        findings_heading = "Key insights"
+
+    limitations_text = pub["limitations"]
+    if pub.get("scope"):
+        limitations_text = f'{pub["scope"]} {pub["limitations"]}'
+
+    related_articles_html = ""
+    if pub.get("related_articles"):
+        related_articles_html = f"""
+        <section>
+          <h2>Related writing</h2>
+          <ul class="research-list">
+{related_article_links(pub["related_articles"])}
+          </ul>
+        </section>"""
+
+    status_line = ""
+    if pub["venue_type"] == "preprint":
+        status_line = f'<p class="pub-status-quiet">{esc(pub.get("record_label", "arXiv preprint"))} · {esc(pub["status_note"])}</p>'
+    elif pub.get("status_note"):
+        status_line = f'<p class="pub-status-quiet">{esc(pub["status_note"])}</p>'
+
+    keyword_line = " · ".join(pub["keywords"])
 
     return f"""<!doctype html>
 <html lang="en">
@@ -1409,56 +1495,47 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
       <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
-        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
+        <p class="blog-back"><a href="index.html">← Research index</a></p>
         <p class="section-kicker">{esc(pub["venue_short"])}</p>
-        <p class="pub-status"><span class="status-badge status-{esc(pub["status"].lower())}">{esc(pub["status"])}</span> {esc(pub["status_note"])}</p>
+        {status_line}
         <h1 itemprop="headline">{esc(pub["title"])}</h1>
         <p class="publication-byline" itemprop="author">{esc(byline(pub["authors"]))}</p>
         <p class="publication-venue">{esc(pub["venue"])}{" · pp. " + esc(pub["pages"]) if pub.get("pages") else ""} · {esc(pub["date"])}</p>
         <div class="paper-actions">
           <a class="btn btn-primary" href="{esc(official_href)}" target="_blank" rel="noopener noreferrer">{esc(official_btn)}</a>
-          <a class="btn btn-secondary" href="citations/{esc(pub["slug"])}.bib" download>Download BibTeX</a>{pdf_btn}
+          <a class="btn btn-secondary" href="citations/{esc(pub["slug"])}.bib" download>BibTeX</a>{pdf_btn}
         </div>
         <section>
           <h2>Abstract</h2>
           <p itemprop="abstract">{esc(pub["abstract"])}</p>
         </section>
         <section>
-          <h2>Research problem</h2>
+          <h2>Problem</h2>
           <p>{esc(pub["problem"])}</p>
         </section>
         <section>
-          <h2>Technical contributions</h2>
+          <h2>Contributions</h2>
           <ul class="research-list">
 {list_items(pub["contributions"])}
           </ul>
         </section>
         <section>
-          <h2>Methodology</h2>
+          <h2>Approach</h2>
           <p>{esc(pub["methodology"])}</p>
         </section>
         <section>
-          <h2>Experimental findings</h2>
+          <h2>{esc(findings_heading)}</h2>
           <p>{esc(pub["findings"])}</p>
         </section>
         <section>
-          <h2>Relevance to related research</h2>
+          <h2>Related work</h2>
           <p>{esc(pub["related_research"])}</p>
         </section>
         <section>
-          <h2>Scope</h2>
-          <p>{esc(pub["scope"])}</p>
-        </section>
-        <section>
           <h2>Limitations</h2>
-          <p>{esc(pub["limitations"])}</p>
+          <p>{esc(limitations_text)}</p>
         </section>
-        <section>
-          <h2>Keywords</h2>
-          <ul class="keyword-list">
-{list_items(pub["keywords"])}
-          </ul>
-        </section>
+        <p class="keyword-line"><span>Keywords</span> {esc(keyword_line)}</p>
         <section>
           <h2>Resources</h2>
           <ul class="research-list">
@@ -1470,21 +1547,15 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
           <ul class="research-list">
 {related_pub_links(pub["related_pubs"], pubs_by_slug)}
           </ul>
-        </section>
+        </section>{related_articles_html}
         <section>
-          <h2>Related technical articles</h2>
-          <ul class="research-list">
-{related_article_links(pub["related_articles"])}
-          </ul>
-        </section>
-        <section>
-          <h2>Research topics</h2>
+          <h2>Topics</h2>
           <ul class="research-list">
 {topic_links(pub["topics"])}
           </ul>
         </section>
         <section class="citation-panel" data-citation-panel>
-          <h2>Cite this work</h2>
+          <h2>Cite</h2>
           <div class="citation-format" data-cite-format="ieee">
             <h3>IEEE</h3>
             <p data-cite-text>{esc(pub["ieee_cite"])}</p>
@@ -1518,7 +1589,7 @@ def render_topic(hub: dict, pubs_by_slug: dict) -> str:
         pub = pubs_by_slug[slug]
         pub_cards.append(
             f"""          <article class="topic-pub-card">
-            <p class="meta-pill">{esc(pub["status"])} · {esc(pub["venue_short"])}</p>
+            <p class="meta-pill">{esc(pub["venue_short"])}</p>
             <h3><a href="../{esc(slug)}.html">{esc(pub["title"])}</a></h3>
             <p>{esc(pub["description"])}</p>
           </article>"""
@@ -1568,19 +1639,22 @@ def render_topic(hub: dict, pubs_by_slug: dict) -> str:
         <section>
           <h2>Relevant literature</h2>
           <p>{esc(hub["literature"])}</p>
+          <ul class="research-list">
+{chr(10).join(f'            <li><a href="{esc(r["href"])}" target="_blank" rel="noopener noreferrer">{esc(r["label"])}</a>: {esc(r["note"])}</li>' for r in hub.get("external_refs", []))}
+          </ul>
         </section>
         <section>
-          <h2>Technical approaches in this portfolio</h2>
+          <h2>Approaches in this work</h2>
           <p>{esc(hub["approaches"])}</p>
         </section>
         <section>
-          <h2>Open research questions</h2>
+          <h2>Open questions</h2>
           <ul class="research-list">
 {list_items(hub["open_questions"])}
           </ul>
         </section>
         <section>
-          <h2>Applicable publications</h2>
+          <h2>Publications</h2>
           <div class="topic-pub-grid">
 {chr(10).join(pub_cards)}
           </div>
@@ -1595,29 +1669,35 @@ def render_topic(hub: dict, pubs_by_slug: dict) -> str:
 
 
 def render_research_index(pubs_by_slug: dict) -> str:
-    published = [p for p in PUBLICATIONS if p["status"] == "Published"]
+    magazine_pubs = [p for p in PUBLICATIONS if p["venue_type"] == "journal"]
+    conference_pubs = [p for p in PUBLICATIONS if p["venue_type"] == "conference"]
+    arxiv_pubs = [p for p in PUBLICATIONS if p["venue_type"] == "preprint"]
 
-    def cards(items: list[dict]) -> str:
+    def academic_entries(items: list[dict]) -> str:
         out = []
         for pub in items:
             doi = pub["doi"]
-            link_label = "Record ↗" if doi.startswith("10.48550/") else "DOI ↗"
+            if doi.startswith("10.48550/"):
+                ext = f'<a href="https://doi.org/{esc(doi)}" target="_blank" rel="noopener noreferrer">arXiv</a>'
+            else:
+                ext = f'<a href="https://doi.org/{esc(doi)}" target="_blank" rel="noopener noreferrer">DOI</a>'
+            authors = ", ".join(pub["authors"])
+            venue_line = pub["venue_short"]
+            year = (pub.get("date") or "")[:4]
+            if year and year not in venue_line:
+                venue_line = f"{venue_line}, {year}"
             out.append(
-                f"""          <article class="publication-card">
-            <div class="publication-meta"><span>{esc(pub["venue_short"])}</span><span class="status-badge status-{esc(pub["status"].lower())}">{esc(pub["status"])}</span></div>
-            <h3><a href="{esc(pub["slug"])}.html">{esc(pub["title"])}</a></h3>
-            <p class="publication-authors">{esc(", ".join(pub["authors"]))}</p>
-            <p class="publication-summary">{esc(pub["description"])}</p>
-            <div class="publication-actions"><a href="{esc(pub["slug"])}.html">Details &amp; citation →</a><a href="https://doi.org/{esc(doi)}" target="_blank" rel="noopener noreferrer">{esc(link_label)}</a></div>
-          </article>"""
+                f"""          <li class="academic-pub">
+            <p class="academic-pub-title"><a href="{esc(pub["slug"])}.html">{esc(pub["title"])}</a></p>
+            <p class="academic-pub-authors">{esc(authors)}</p>
+            <p class="academic-pub-venue">{esc(venue_line)}</p>
+            <p class="academic-pub-links"><a href="{esc(pub["slug"])}.html">Details</a> · {ext} · <a href="citations/{esc(pub["slug"])}.bib" download>BibTeX</a></p>
+          </li>"""
             )
         return "\n".join(out)
 
-    topic_cards = "\n".join(
-        f"""          <article class="topic-index-card">
-            <h3><a href="topics/{esc(t["slug"])}.html">{esc(t["title"])}</a></h3>
-            <p>{esc(t["summary"])}</p>
-          </article>"""
+    topic_links_html = "\n".join(
+        f'          <li><a href="topics/{esc(t["slug"])}.html">{esc(t["title"])}</a></li>'
         for t in TOPIC_HUBS
     )
 
@@ -1626,14 +1706,14 @@ def render_research_index(pubs_by_slug: dict) -> str:
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Research Publications &amp; Topics | Siva Bayyavarapu</title>
-    <meta name="description" content="Research publications and topic hubs by Siva Rama Krishna Varma Bayyavarapu on asynchronous AI agents, distributed systems reliability, trustworthy AI governance, and multi-tenant cloud orchestration." />
+    <title>Research | Siva Bayyavarapu</title>
+    <meta name="description" content="Research by Siva Rama Krishna Varma Bayyavarapu on asynchronous AI agents, distributed systems reliability, trustworthy AI governance, multi-tenant cloud orchestration, and efficient LLM inference." />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://sivabayyavarapu.com/research/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://sivabayyavarapu.com/research/" />
-    <meta property="og:title" content="Research Publications &amp; Topics | Siva Bayyavarapu" />
-    <meta property="og:description" content="Verified publication pages, topic hubs, citations, and research metadata." />
+    <meta property="og:title" content="Research | Siva Bayyavarapu" />
+    <meta property="og:description" content="Publications on enterprise AI agents, reliability, identity governance, and cloud orchestration." />
     <link rel="icon" href="../assets/profile-photo.jpg" type="image/jpeg" />
     <link rel="stylesheet" href="../assets/styles.css" />
     <script type="application/ld+json">
@@ -1647,6 +1727,7 @@ def render_research_index(pubs_by_slug: dict) -> str:
         "Distributed Systems Reliability and AIOps",
         "Trustworthy AI, Agent Identity, and Runtime Governance",
         "Multi-Tenant Cloud Orchestration and Enterprise Integration",
+        "Efficient LLM Inference and Distributed AI Systems",
       ],
       "author": {
         "@type": "Person",
@@ -1661,29 +1742,40 @@ def render_research_index(pubs_by_slug: dict) -> str:
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
-      <section class="card publication-page">
-        <p class="blog-back"><a href="../index.html#publications">← Back to homepage</a></p>
-        <p class="section-kicker">Research</p>
-        <h1>Publications and research topics</h1>
-        <p class="lead-muted">Static HTML records for published research, with citation metadata intended for academic and AI-assisted literature discovery.</p>
-        <div class="research-profiles" style="margin-top:24px">
+      <section class="card publication-page research-index-page">
+        <p class="blog-back"><a href="../index.html#publications">← Homepage</a></p>
+        <h1>Research</h1>
+        <p class="lead-muted">I study how enterprise integration and cloud platforms behave under asynchronous work, multi-tenant load, and agent-mediated automation. Current themes include MCP-style agents, service health and AIOps, identity and policy for agent-to-service calls, SLA-aware scheduling, and efficient LLM inference.</p>
+        <div class="research-profiles research-profiles-quiet">
           <div>
             <a href="{esc(PERSON["scholar"])}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
             <a href="{esc(PERSON["orcid"])}" target="_blank" rel="noopener noreferrer">ORCID</a>
-            <a href="../llms.txt">llms.txt</a>
+            <a href="https://www.researchgate.net/profile/Siva-Rama-Krishna-Varma-Bayyavarapu?ev=prf_overview" target="_blank" rel="noopener noreferrer">ResearchGate</a>
           </div>
         </div>
         <section>
-          <h2>Research topics</h2>
-          <div class="topic-index-grid">
-{topic_cards}
-          </div>
+          <h2>Topics</h2>
+          <ul class="topic-link-list">
+{topic_links_html}
+          </ul>
         </section>
         <section>
-          <h2>Published publications</h2>
-          <div class="publication-list">
-{cards(published)}
-          </div>
+          <h2>Magazine articles</h2>
+          <ol class="academic-pub-list">
+{academic_entries(magazine_pubs)}
+          </ol>
+        </section>
+        <section>
+          <h2>Peer-reviewed conference papers</h2>
+          <ol class="academic-pub-list">
+{academic_entries(conference_pubs)}
+          </ol>
+        </section>
+        <section>
+          <h2>arXiv preprints</h2>
+          <ol class="academic-pub-list">
+{academic_entries(arxiv_pubs)}
+          </ol>
         </section>
       </section>
     </main>

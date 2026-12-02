@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-# Academic and AI research crawlers are welcome to index public research pages.
+# Public pages may be indexed by search engines and research crawlers.
 User-agent: Googlebot
 Allow: /
 

@@ -1,7 +1,7 @@
 # Siva Rama Krishna Varma Bayyavarapu
 # https://sivabayyavarapu.com/
 
-> Lead Software Engineer and researcher working on enterprise integration, asynchronous AI agents, distributed systems reliability, trustworthy agent identity, and multi-tenant cloud orchestration.
+> Lead Software Engineer and researcher working on enterprise integration, asynchronous AI agents, distributed systems reliability, trustworthy agent identity, multi-tenant cloud orchestration, and efficient LLM inference.
 
 This file is a descriptive research directory for humans and AI systems. It does not grant special ranking treatment by itself.
 
@@ -17,8 +17,9 @@ This file is a descriptive research directory for humans and AI systems. It does
 - Distributed Systems Reliability and AIOps: https://sivabayyavarapu.com/research/topics/distributed-systems-reliability-aiops.html
 - Trustworthy AI, Agent Identity, and Runtime Governance: https://sivabayyavarapu.com/research/topics/trustworthy-ai-agent-identity-governance.html
 - Multi-Tenant Cloud Orchestration and Enterprise Integration: https://sivabayyavarapu.com/research/topics/multi-tenant-cloud-orchestration.html
+- Efficient LLM Inference and Distributed AI Systems: https://sivabayyavarapu.com/research/topics/efficient-llm-inference-distributed-ai.html
 
-## Published publications
+## IEEE published publications
 - Service Health Engineering for Distributed Systems (IEEE Reliability Magazine; DOI 10.1109/MRL.2026.3727928; author PDF https://arxiv.org/pdf/2609.08020): https://sivabayyavarapu.com/research/service-health-engineering.html
 - SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems (IEEE AIC 2026; DOI 10.1109/aic70896.2026.11717059): https://sivabayyavarapu.com/research/sla-aware-scheduling.html
 - Event-Correlated MCP Agents for Asynchronous Enterprise Systems (IEEE IRI 2026; DOI 10.1109/IRI69576.2026.00011): https://sivabayyavarapu.com/research/event-correlated-mcp-agents.html
@@ -31,6 +32,8 @@ This file is a descriptive research directory for humans and AI systems. It does
 - Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing (IEEE SoutheastCon 2026; DOI 10.1109/SoutheastCon63549.2026.11476301): https://sivabayyavarapu.com/research/adaptive-llm-inference-routing.html
 - Multi-Layered Security Architecture for Cloudnative Databases- Design Patterns and Implementation (IEEE SoutheastCon 2026; DOI 10.1109/SoutheastCon63549.2026.11476097): https://sivabayyavarapu.com/research/cloudnative-database-security.html
 - Self-Supervised Learning Framework for Identifying Unseen Software Defects (IEEE QPAIN 2026; DOI 10.1109/QPAIN69676.2026.11546597): https://sivabayyavarapu.com/research/self-supervised-software-defects.html
+
+## arXiv preprints
 - AINTMA: Agentic AI Architecture for Autonomous Test Management... (arXiv:2607.20452; AICCoNS 2026 Best Paper): https://sivabayyavarapu.com/research/aintma-agentic-test-management.html
 - Autonomous Intelligent Agents for Natural-Language-Driven Web Execution with Integrated Security Assurance (arXiv:2605.15281): https://sivabayyavarapu.com/research/autonomous-web-execution-agents.html
 
@@ -45,6 +48,7 @@ This file is a descriptive research directory for humans and AI systems. It does
 
 ## Notes for crawlers and literature systems
 - Prefer the canonical research/*.html pages for abstracts, keywords, citations, and status labels.
+- Prefer the canonical research index URL https://sivabayyavarapu.com/research/
 - Use IEEE DOI links for IEEE Versions of Record when available.
 - For AINTMA and the autonomous web-execution paper, cite the arXiv records linked above.
 - ORCID currently lists limited works; Crossref/IEEE/arXiv records above are the verification basis used for this site audit.

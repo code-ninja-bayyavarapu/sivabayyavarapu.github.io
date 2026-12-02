@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Efficient LLM Inference and Distributed AI Systems | Research | Siva Bayyavarapu</title>
+    <meta name="description" content="Research on adaptive routing and speculative decoding for efficient large language model inference across distributed GPU resources." />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://sivabayyavarapu.com/research/topics/efficient-llm-inference-distributed-ai.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sivabayyavarapu.com/research/topics/efficient-llm-inference-distributed-ai.html" />
+    <meta property="og:title" content="Efficient LLM Inference and Distributed AI Systems" />
+    <meta property="og:description" content="Research on adaptive routing and speculative decoding for efficient large language model inference across distributed GPU resources." />
+    <link rel="icon" href="../../assets/profile-photo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="../../assets/styles.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Efficient LLM Inference and Distributed AI Systems",
+  "description": "Research on adaptive routing and speculative decoding for efficient large language model inference across distributed GPU resources.",
+  "url": "https://sivabayyavarapu.com/research/topics/efficient-llm-inference-distributed-ai.html",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Siva Bayyavarapu",
+    "url": "https://sivabayyavarapu.com/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Siva Rama Krishna Varma Bayyavarapu",
+    "url": "https://sivabayyavarapu.com/",
+    "identifier": "https://orcid.org/0009-0003-7695-4492"
+  }
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="topbar" id="site-header"></header>
+    <main class="wrap page-content" id="main-content">
+      <article class="card publication-page topic-hub">
+        <p class="blog-back"><a href="../index.html">← Research index</a></p>
+        <p class="section-kicker">Research topic</p>
+        <h1>Efficient LLM Inference and Distributed AI Systems</h1>
+        <p class="lead-muted">Research on adaptive routing and speculative decoding for efficient large language model inference across distributed GPU resources.</p>
+        <section>
+          <h2>Research challenges</h2>
+          <ul class="research-list">
+          <li>Static routing wastes capacity across heterogeneous GPU tiers and request complexities.</li>
+          <li>Fixed draft models limit speculative decoding across diverse workloads.</li>
+          <li>Serving systems must jointly manage latency, cost, SLO compliance, and failure modes.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Relevant literature</h2>
+          <p>Speculative decoding, LLM serving systems, and adaptive request routing form the core literature. Foundational speculative decoding work showed draft-then-verify speedups; later systems explore distributed execution, draft selection, and serving efficiency under production constraints.</p>
+          <ul class="research-list">
+            <li><a href="https://arxiv.org/abs/2211.17192" target="_blank" rel="noopener noreferrer">Leviathan et al., Fast Inference from Transformers via Speculative Decoding</a>: Foundational speculative decoding result that later adaptive and distributed draft strategies extend.</li>
+            <li><a href="https://arxiv.org/abs/2302.01318" target="_blank" rel="noopener noreferrer">Chen et al., Accelerating Large Language Model Decoding with Speculative Sampling</a>: Early speculative sampling work related to draft verification for faster decoding.</li>
+            <li><a href="https://www.usenix.org/conference/osdi22/presentation/yu" target="_blank" rel="noopener noreferrer">Yu et al., Orca: A Distributed Serving System for Transformer-Based Generative Models (OSDI 2022)</a>: Distributed LLM serving system context for multi-GPU inference efficiency.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Approaches in this work</h2>
+          <p>My applicable publications study reinforcement-learning based multi-tier inference routing and distributed adaptive speculative decoding with context-aware draft selection.</p>
+        </section>
+        <section>
+          <h2>Open questions</h2>
+          <ul class="research-list">
+          <li>How should routers generalize across changing model catalogs and cost regimes?</li>
+          <li>What acceptance-rate signals best drive adaptive speculation length under mixed workloads?</li>
+          <li>How should fault-tolerant speculative pipelines degrade when draft or verify GPUs fail?</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Publications</h2>
+          <div class="topic-pub-grid">
+          <article class="topic-pub-card">
+            <p class="meta-pill">IEEE SoutheastCon 2026</p>
+            <h3><a href="../adaptive-llm-inference-routing.html">Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing</a></h3>
+            <p>Reinforcement-learning based adaptive routing for multi-tier LLM inference across heterogeneous GPU resources.</p>
+          </article>
+          <article class="topic-pub-card">
+            <p class="meta-pill">IEEE ISDFS 2026</p>
+            <h3><a href="../distributed-adaptive-speculative-decoding.html">Distributed Adaptive Speculative Decoding: Accelerating Large Language Model Inference With Context-Aware Draft Selection</a></h3>
+            <p>Distributed adaptive speculative decoding with context-aware draft selection for faster LLM inference.</p>
+          </article>
+          </div>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../../index.html">Home</a> · <a href="../index.html">Research</a> · <a href="../../blog/index.html">Writing</a></p></div></footer>
+    <script src="../../assets/site.js"></script>
+  </body>
+</html>

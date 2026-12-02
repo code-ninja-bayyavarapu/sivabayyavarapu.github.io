@@ -132,26 +132,26 @@
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
       <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
-        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
+        <p class="blog-back"><a href="index.html">← Research index</a></p>
         <p class="section-kicker">IEEE AIC 2026</p>
-        <p class="pub-status"><span class="status-badge status-published">Published</span> IEEE AIC 2026; Best Paper Award track recognition</p>
+        <p class="pub-status-quiet">IEEE AIC 2026; Best Paper Award track recognition</p>
         <h1 itemprop="headline">SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems</h1>
         <p class="publication-byline" itemprop="author">Siva Rama Krishna Varma Bayyavarapu · Srinivasateja Songa · Shyalendar Reddy Allala · Tejas Pravinbhai Patel · Shrey Tyagi</p>
         <p class="publication-venue">2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC) · pp. 176-180 · 2026-08</p>
         <div class="paper-actions">
-          <a class="btn btn-primary" href="https://doi.org/10.1109/aic70896.2026.11717059" target="_blank" rel="noopener noreferrer">View official record</a>
-          <a class="btn btn-secondary" href="citations/sla-aware-scheduling.bib" download>Download BibTeX</a>
+          <a class="btn btn-primary" href="https://doi.org/10.1109/aic70896.2026.11717059" target="_blank" rel="noopener noreferrer">Publisher record</a>
+          <a class="btn btn-secondary" href="citations/sla-aware-scheduling.bib" download>BibTeX</a>
         </div>
         <section>
           <h2>Abstract</h2>
           <p itemprop="abstract">Multi-tenant Software-as-a-Service (SaaS) platforms must satisfy heterogeneous Service Level Agreements (SLAs) while balancing tenant priorities under dynamic load. Existing schedulers such as Earliest Deadline First (EDF) emphasize deadline urgency, while proportional-share mechanisms such as Two-Dimensional Fair Queueing (2DFQ) emphasize allocation fairness; however, neither directly targets SLA compliance and cross-tenant latency disparity within a single interpretable rule. We present SLA-FairSched, a scheduling policy that assigns dynamic priority using a weight-to-slack score, where slack denotes remaining time before a job violates its tenant deadline. The score increases as slack shrinks and remains weight-sensitive when deadlines are not imminent, so SLA compliance and response-time disparity can be balanced in one rule. We evaluate SLA-FairSched using discrete-event simulation with 100 tenants, a 10:1 weight ratio, and 30 runs across system loads up to ρ = 0.95. At high load, SLA-FairSched reduces the tenant-weighted mean SLA violation rate by 18–29% compared to EDF and the HAVEN-style proxy. Although 2DFQ achieves a lower raw violation rate at extreme load, SLA-FairSched improves Jain’s response-time equality from 0.38 to 0.85 at ρ = 0.95, showing lower violation rates need not coincide with equal cross-tenant latency. Slack-weighted prioritization therefore improves SLA outcomes while holding down cross-tenant response-time disparity in multi-tenant cloud orchestration.</p>
         </section>
         <section>
-          <h2>Research problem</h2>
+          <h2>Problem</h2>
           <p>Multi-tenant SaaS schedulers often optimize either deadline urgency or proportional fairness, but struggle to jointly manage SLA compliance and cross-tenant latency disparity under one interpretable rule.</p>
         </section>
         <section>
-          <h2>Technical contributions</h2>
+          <h2>Contributions</h2>
           <ul class="research-list">
           <li>SLA-FairSched priority rule based on a weight-to-slack score.</li>
           <li>Discrete-event simulation comparing EDF, HAVEN-style proxy, and 2DFQ under high load.</li>
@@ -159,36 +159,22 @@
           </ul>
         </section>
         <section>
-          <h2>Methodology</h2>
+          <h2>Approach</h2>
           <p>Discrete-event simulation with 100 tenants, a 10:1 weight ratio, and 30 runs across system loads up to ρ = 0.95.</p>
         </section>
         <section>
-          <h2>Experimental findings</h2>
+          <h2>Findings</h2>
           <p>At high load, SLA-FairSched reduces tenant-weighted mean SLA violation rate by 18–29% versus EDF and a HAVEN-style proxy, and improves Jain’s response-time equality from 0.38 to 0.85 at ρ = 0.95, while 2DFQ can still show a lower raw violation rate at extreme load.</p>
         </section>
         <section>
-          <h2>Relevance to related research</h2>
+          <h2>Related work</h2>
           <p>Related to classic real-time scheduling (EDF), proportional-share scheduling, and multi-tenant cloud orchestration fairness.</p>
         </section>
         <section>
-          <h2>Scope</h2>
-          <p>Simulation study of scheduling policy behavior for multi-tenant orchestration workloads.</p>
-        </section>
-        <section>
           <h2>Limitations</h2>
-          <p>Results are simulation-based under stated load and weight assumptions. Production orchestration systems may introduce queueing, placement, and dependency effects not fully captured by the model.</p>
+          <p>Simulation study of scheduling policy behavior for multi-tenant orchestration workloads. Results are simulation-based under stated load and weight assumptions. Production orchestration systems may introduce queueing, placement, and dependency effects not fully captured by the model.</p>
         </section>
-        <section>
-          <h2>Keywords</h2>
-          <ul class="keyword-list">
-          <li>multi-tenant scheduling</li>
-          <li>SLA compliance</li>
-          <li>cloud orchestration</li>
-          <li>slack-weighted prioritization</li>
-          <li>fairness</li>
-          <li>SaaS platforms</li>
-          </ul>
-        </section>
+        <p class="keyword-line"><span>Keywords</span> multi-tenant scheduling · SLA compliance · cloud orchestration · slack-weighted prioritization · fairness · SaaS platforms</p>
         <section>
           <h2>Resources</h2>
           <ul class="research-list">
@@ -199,27 +185,27 @@
         <section>
           <h2>Related publications</h2>
           <ul class="research-list">
-          <li><a href="sla-aware-incident-routing.html">SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems</a> <span class="meta-pill">Published</span></li>
-          <li><a href="adaptive-llm-inference-routing.html">Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing</a> <span class="meta-pill">Published</span></li>
-          <li><a href="cloudnative-database-security.html">Multi-Layered Security Architecture for Cloudnative Databases- Design Patterns and Implementation</a> <span class="meta-pill">Published</span></li>
-          <li><a href="event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a> <span class="meta-pill">Published</span></li>
+          <li><a href="sla-aware-incident-routing.html">SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems</a> <span class="meta-pill">IEEE IRI 2026</span></li>
+          <li><a href="adaptive-llm-inference-routing.html">Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing</a> <span class="meta-pill">IEEE SoutheastCon 2026</span></li>
+          <li><a href="cloudnative-database-security.html">Multi-Layered Security Architecture for Cloudnative Databases- Design Patterns and Implementation</a> <span class="meta-pill">IEEE SoutheastCon 2026</span></li>
+          <li><a href="event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a> <span class="meta-pill">IEEE IRI 2026</span></li>
           </ul>
         </section>
         <section>
-          <h2>Related technical articles</h2>
+          <h2>Related writing</h2>
           <ul class="research-list">
           <li><a href="../blog/enterprise-saas-integrations.html">Enterprise SaaS Integrations</a></li>
           </ul>
         </section>
         <section>
-          <h2>Research topics</h2>
+          <h2>Topics</h2>
           <ul class="research-list">
           <li><a href="topics/multi-tenant-cloud-orchestration.html">Multi-Tenant Cloud Orchestration and Enterprise Integration</a></li>
           <li><a href="topics/distributed-systems-reliability-aiops.html">Distributed Systems Reliability and AIOps</a></li>
           </ul>
         </section>
         <section class="citation-panel" data-citation-panel>
-          <h2>Cite this work</h2>
+          <h2>Cite</h2>
           <div class="citation-format" data-cite-format="ieee">
             <h3>IEEE</h3>
             <p data-cite-text>S. R. K. V. Bayyavarapu, S. Songa, S. R. Allala, T. P. Patel, and S. Tyagi, &quot;SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems,&quot; in Proc. 2026 IEEE 5th World Conf. Applied Intelligence and Computing (AIC), 2026, pp. 176-180, doi: 10.1109/aic70896.2026.11717059.</p>

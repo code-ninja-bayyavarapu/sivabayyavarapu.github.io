@@ -114,26 +114,26 @@
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
       <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
-        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
+        <p class="blog-back"><a href="index.html">← Research index</a></p>
         <p class="section-kicker">IEEE QPAIN 2026</p>
-        <p class="pub-status"><span class="status-badge status-published">Published</span> IEEE QPAIN 2026</p>
+        <p class="pub-status-quiet">IEEE QPAIN 2026</p>
         <h1 itemprop="headline">Self-Supervised Learning Framework for Identifying Unseen Software Defects</h1>
         <p class="publication-byline" itemprop="author">Vinil Pasupuleti · Siva Rama Krishna Varma Bayyavarapu</p>
         <p class="publication-venue">2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence &amp; Networking (QPAIN) · 2026-04-16</p>
         <div class="paper-actions">
-          <a class="btn btn-primary" href="https://doi.org/10.1109/QPAIN69676.2026.11546597" target="_blank" rel="noopener noreferrer">View official record</a>
-          <a class="btn btn-secondary" href="citations/self-supervised-software-defects.bib" download>Download BibTeX</a>
+          <a class="btn btn-primary" href="https://doi.org/10.1109/QPAIN69676.2026.11546597" target="_blank" rel="noopener noreferrer">Publisher record</a>
+          <a class="btn btn-secondary" href="citations/self-supervised-software-defects.bib" download>BibTeX</a>
         </div>
         <section>
           <h2>Abstract</h2>
           <p itemprop="abstract">This research presents a self-supervised approach for automatically identifying new and previously unobserved software defects without labeled defect data. Contrastive self-supervised learning enables the model to learn useful representations by distinguishing normal and anomalous patterns across software artifacts. Source code, execution logs, and test results are combined to capture syntactic, semantic, and behavioral properties of software systems. The framework uses a transformer-based CodeBERT encoder and contrastive objectives to learn defect-sensitive representations from unlabeled data. By modeling relationships among software artifacts, the approach can generalize to bugs and zero-day defects that were not observed during training. Experimental analysis indicates that the framework can detect hidden and new defects with limited human intervention, reducing labeling costs and improving scalability for continuously evolving software development environments.</p>
         </section>
         <section>
-          <h2>Research problem</h2>
+          <h2>Problem</h2>
           <p>Labeled defect datasets are costly and incomplete, limiting supervised detectors when previously unseen or zero-day defects appear.</p>
         </section>
         <section>
-          <h2>Technical contributions</h2>
+          <h2>Contributions</h2>
           <ul class="research-list">
           <li>Contrastive self-supervised framework for unseen defect identification without labeled defect data.</li>
           <li>Multi-artifact representation using source code, execution logs, and test results.</li>
@@ -141,36 +141,22 @@
           </ul>
         </section>
         <section>
-          <h2>Methodology</h2>
+          <h2>Approach</h2>
           <p>Transformer-based CodeBERT encoding with contrastive self-supervised learning over code, logs, and test artifacts, followed by experimental analysis of detection of hidden/new defects.</p>
         </section>
         <section>
-          <h2>Experimental findings</h2>
+          <h2>Findings</h2>
           <p>The paper reports that the framework can detect hidden and new defects with limited human intervention and reduced labeling cost; detailed numeric tables should be taken from the official IEEE record.</p>
         </section>
         <section>
-          <h2>Relevance to related research</h2>
+          <h2>Related work</h2>
           <p>Related to self-supervised anomaly detection and learning-based software defect prediction, with emphasis on unlabeled multi-artifact representations.</p>
         </section>
         <section>
-          <h2>Scope</h2>
-          <p>Learning framework and experimental analysis for unseen software defect identification.</p>
-        </section>
-        <section>
           <h2>Limitations</h2>
-          <p>Generalization depends on artifact coverage and the distribution shift between training systems and novel defects. Author naming on some indexes uses shortened forms; this page uses the full scholarly name.</p>
+          <p>Learning framework and experimental analysis for unseen software defect identification. Generalization depends on artifact coverage and the distribution shift between training systems and novel defects. Author naming on some indexes uses shortened forms; this page uses the full scholarly name.</p>
         </section>
-        <section>
-          <h2>Keywords</h2>
-          <ul class="keyword-list">
-          <li>software defects</li>
-          <li>self-supervised learning</li>
-          <li>contrastive learning</li>
-          <li>CodeBERT</li>
-          <li>anomaly detection</li>
-          <li>software reliability</li>
-          </ul>
-        </section>
+        <p class="keyword-line"><span>Keywords</span> software defects · self-supervised learning · contrastive learning · CodeBERT · anomaly detection · software reliability</p>
         <section>
           <h2>Resources</h2>
           <ul class="research-list">
@@ -180,25 +166,19 @@
         <section>
           <h2>Related publications</h2>
           <ul class="research-list">
-          <li><a href="llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a> <span class="meta-pill">Published</span></li>
-          <li><a href="feature-platform-reliability.html">Feature Platforms as Reliability Systems: A Taxonomy, Control Matrix, and SLI/SLO Playbook</a> <span class="meta-pill">Published</span></li>
-          <li><a href="aintma-agentic-test-management.html">AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics</a> <span class="meta-pill">Published</span></li>
+          <li><a href="llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a> <span class="meta-pill">IEEE AAIML 2026</span></li>
+          <li><a href="feature-platform-reliability.html">Feature Platforms as Reliability Systems: A Taxonomy, Control Matrix, and SLI/SLO Playbook</a> <span class="meta-pill">IEEE ICAISET 2026</span></li>
+          <li><a href="aintma-agentic-test-management.html">AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics</a> <span class="meta-pill">arXiv</span></li>
           </ul>
         </section>
         <section>
-          <h2>Related technical articles</h2>
-          <ul class="research-list">
-          <li>No related technical articles linked yet.</li>
-          </ul>
-        </section>
-        <section>
-          <h2>Research topics</h2>
+          <h2>Topics</h2>
           <ul class="research-list">
           <li><a href="topics/distributed-systems-reliability-aiops.html">Distributed Systems Reliability and AIOps</a></li>
           </ul>
         </section>
         <section class="citation-panel" data-citation-panel>
-          <h2>Cite this work</h2>
+          <h2>Cite</h2>
           <div class="citation-format" data-cite-format="ieee">
             <h3>IEEE</h3>
             <p data-cite-text>V. Pasupuleti and S. R. K. V. Bayyavarapu, &quot;Self-Supervised Learning Framework for Identifying Unseen Software Defects,&quot; in Proc. 2026 IEEE 2nd Int. Conf. Quantum Photonics, Artificial Intelligence &amp; Networking (QPAIN), 2026, doi: 10.1109/QPAIN69676.2026.11546597.</p>

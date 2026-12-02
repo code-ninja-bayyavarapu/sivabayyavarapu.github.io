@@ -4,13 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Multi-Tenant Cloud Orchestration and Enterprise Integration | Research | Siva Bayyavarapu</title>
-    <meta name="description" content="Research on SLA-aware scheduling, secure multi-tenant platforms, and efficient serving/routing across shared cloud infrastructure." />
+    <meta name="description" content="Research on SLA-aware scheduling, secure multi-tenant platforms, and enterprise integration under shared capacity." />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://sivabayyavarapu.com/research/topics/multi-tenant-cloud-orchestration.html" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://sivabayyavarapu.com/research/topics/multi-tenant-cloud-orchestration.html" />
     <meta property="og:title" content="Multi-Tenant Cloud Orchestration and Enterprise Integration" />
-    <meta property="og:description" content="Research on SLA-aware scheduling, secure multi-tenant platforms, and efficient serving/routing across shared cloud infrastructure." />
+    <meta property="og:description" content="Research on SLA-aware scheduling, secure multi-tenant platforms, and enterprise integration under shared capacity." />
     <link rel="icon" href="../../assets/profile-photo.jpg" type="image/jpeg" />
     <link rel="stylesheet" href="../../assets/styles.css" />
     <script type="application/ld+json">
@@ -18,7 +18,7 @@
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Multi-Tenant Cloud Orchestration and Enterprise Integration",
-  "description": "Research on SLA-aware scheduling, secure multi-tenant platforms, and efficient serving/routing across shared cloud infrastructure.",
+  "description": "Research on SLA-aware scheduling, secure multi-tenant platforms, and enterprise integration under shared capacity.",
   "url": "https://sivabayyavarapu.com/research/topics/multi-tenant-cloud-orchestration.html",
   "isPartOf": {
     "@type": "WebSite",
@@ -42,56 +42,51 @@
         <p class="blog-back"><a href="../index.html">← Research index</a></p>
         <p class="section-kicker">Research topic</p>
         <h1>Multi-Tenant Cloud Orchestration and Enterprise Integration</h1>
-        <p class="lead-muted">Research on SLA-aware scheduling, secure multi-tenant platforms, and efficient serving/routing across shared cloud infrastructure.</p>
+        <p class="lead-muted">Research on SLA-aware scheduling, secure multi-tenant platforms, and enterprise integration under shared capacity.</p>
         <section>
           <h2>Research challenges</h2>
           <ul class="research-list">
           <li>Heterogeneous tenant SLAs collide under shared capacity and dynamic load.</li>
           <li>Fairness-oriented schedulers may still leave high cross-tenant latency disparity.</li>
-          <li>Enterprise integration and LLM serving stacks must balance cost, latency, and security in multi-tenant settings.</li>
+          <li>Cloud-native shared platforms must balance security controls with operable performance.</li>
           </ul>
         </section>
         <section>
           <h2>Relevant literature</h2>
-          <p>Classic scheduling (EDF, proportional share), multi-tenant fairness, cloud-native security architecture, and LLM serving/routing literature are all relevant. The practical challenge is combining SLA compliance, fairness, and operational cost under one operable control policy.</p>
-        </section>
-        <section>
-          <h2>Technical approaches in this portfolio</h2>
-          <p>SLA-FairSched uses slack-weighted prioritization for multi-tenant orchestration. Related work addresses cloud-native database defense-in-depth and adaptive multi-tier LLM inference routing / speculative decoding for efficient shared serving.</p>
-        </section>
-        <section>
-          <h2>Open research questions</h2>
+          <p>Classic real-time and proportional-share scheduling, multi-tenant fairness, and cloud-native database security architecture are central. The practical challenge is combining SLA compliance, fairness, and operational cost under one operable control policy.</p>
           <ul class="research-list">
-          <li>How should slack-weighted policies incorporate dependency-aware workflow DAGs rather than single jobs?</li>
-          <li>What observability signals are necessary to keep multi-tenant SLA controllers trustworthy?</li>
-          <li>How do security layers and routing/scheduling policies interact under bursty multi-tenant demand?</li>
+            <li><a href="https://doi.org/10.1145/321738.321743" target="_blank" rel="noopener noreferrer">Liu and Layland, Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment</a>: Foundational real-time scheduling results that later SLA-aware and deadline-sensitive policies build upon.</li>
+            <li><a href="https://www.usenix.org/conference/osdi-94/lottery-scheduling-flexible-proportional-share-resource-management" target="_blank" rel="noopener noreferrer">Waldspurger and Weihl, Lottery Scheduling</a>: Proportional-share scheduling ideas related to weighted multi-tenant allocation.</li>
+            <li><a href="https://www.cisecurity.org/benchmark/amazon_web_services" target="_blank" rel="noopener noreferrer">CIS Amazon Web Services Foundations Benchmark</a>: Example cloud security configuration guidance relevant to defense-in-depth for shared cloud platforms.</li>
           </ul>
         </section>
         <section>
-          <h2>Applicable publications</h2>
+          <h2>Approaches in this work</h2>
+          <p>SLA-FairSched uses slack-weighted prioritization for multi-tenant orchestration. Related work addresses cloud-native database defense-in-depth for shared elastic infrastructure.</p>
+        </section>
+        <section>
+          <h2>Open questions</h2>
+          <ul class="research-list">
+          <li>How should slack-weighted policies incorporate dependency-aware workflow DAGs rather than single jobs?</li>
+          <li>What observability signals are necessary to keep multi-tenant SLA controllers trustworthy?</li>
+          <li>How do security layers and scheduling policies interact under bursty multi-tenant demand?</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Publications</h2>
           <div class="topic-pub-grid">
           <article class="topic-pub-card">
-            <p class="meta-pill">Published · IEEE AIC 2026</p>
+            <p class="meta-pill">IEEE AIC 2026</p>
             <h3><a href="../sla-aware-scheduling.html">SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems</a></h3>
             <p>Slack-weighted prioritization for multi-tenant cloud orchestration that balances SLA compliance and cross-tenant response-time fairness.</p>
           </article>
           <article class="topic-pub-card">
-            <p class="meta-pill">Published · IEEE SoutheastCon 2026</p>
+            <p class="meta-pill">IEEE SoutheastCon 2026</p>
             <h3><a href="../cloudnative-database-security.html">Multi-Layered Security Architecture for Cloudnative Databases- Design Patterns and Implementation</a></h3>
             <p>Defense-in-depth design patterns for network isolation, identity, data protection, monitoring, and recovery in cloud-native databases.</p>
           </article>
           <article class="topic-pub-card">
-            <p class="meta-pill">Published · IEEE SoutheastCon 2026</p>
-            <h3><a href="../adaptive-llm-inference-routing.html">Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing</a></h3>
-            <p>Reinforcement-learning based adaptive routing for multi-tier LLM inference across heterogeneous GPU resources.</p>
-          </article>
-          <article class="topic-pub-card">
-            <p class="meta-pill">Published · IEEE ISDFS 2026</p>
-            <h3><a href="../distributed-adaptive-speculative-decoding.html">Distributed Adaptive Speculative Decoding: Accelerating Large Language Model Inference With Context-Aware Draft Selection</a></h3>
-            <p>Distributed adaptive speculative decoding with context-aware draft selection for faster LLM inference.</p>
-          </article>
-          <article class="topic-pub-card">
-            <p class="meta-pill">Published · IEEE IRI 2026</p>
+            <p class="meta-pill">IEEE IRI 2026</p>
             <h3><a href="../sla-aware-incident-routing.html">SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems</a></h3>
             <p>An MCP-based approach to incident correlation, adaptive anomaly detection, and SLA-aware alert routing across distributed systems.</p>
           </article>

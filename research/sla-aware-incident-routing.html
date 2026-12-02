@@ -123,26 +123,26 @@
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
       <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
-        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
+        <p class="blog-back"><a href="index.html">← Research index</a></p>
         <p class="section-kicker">IEEE IRI 2026</p>
-        <p class="pub-status"><span class="status-badge status-published">Published</span> IEEE IRI 2026</p>
+        <p class="pub-status-quiet">IEEE IRI 2026</p>
         <h1 itemprop="headline">SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems</h1>
         <p class="publication-byline" itemprop="author">Siva Rama Krishna Varma Bayyavarapu · Vijayakumar Venganti · Vishwanath Hiremath</p>
         <p class="publication-venue">2026 IEEE 27th International Conference on Information Reuse and Integration for Data Science (IRI) · pp. 1-5 · 2026-07</p>
         <div class="paper-actions">
-          <a class="btn btn-primary" href="https://doi.org/10.1109/IRI69576.2026.00010" target="_blank" rel="noopener noreferrer">View official record</a>
-          <a class="btn btn-secondary" href="citations/sla-aware-incident-routing.bib" download>Download BibTeX</a>
+          <a class="btn btn-primary" href="https://doi.org/10.1109/IRI69576.2026.00010" target="_blank" rel="noopener noreferrer">Publisher record</a>
+          <a class="btn btn-secondary" href="citations/sla-aware-incident-routing.bib" download>BibTeX</a>
         </div>
         <section>
           <h2>Abstract</h2>
           <p itemprop="abstract">Modern distributed systems generate large volumes of telemetry—metrics, logs, and traces—across interconnected services. In production operations, related failures often surface as fragmented alerts, making it difficult to separate high-impact incidents from background noise. Static threshold-based monitoring can produce excessive false alarms and delay incident triage. This paper presents a Service-Level Agreement (SLA)-aware approach to incident detection and alert routing that integrates three components: an incremental incident-grouping model based on temporal and tag similarity with per-event work O(K); SLA-weighted scoring and capacity-aware routing derived from a utility-based prioritization scheme; and adaptive anomaly detection using cumulative sum (CUSUM) with tunable false-positive control. The design is implemented as a Model Context Protocol (MCP)-based multi-agent pipeline for correlation, scoring, prioritization, and routing. Evaluation uses OpenTelemetry-style microservice telemetry across 30 runs with bootstrap 95% confidence intervals and non-parametric statistical tests, along with a public KPI benchmark. The MCP-Agent approach improves precision over static thresholding (0.171 versus 0.055) and F1 over tag-and-time grouping (0.282 versus 0.104), while maintaining a false-positive rate below the target budget of six alerts per hour. Scalability experiments spanning 10–200 services show sub-millisecond median latency and throughput above 1,800 events per second.</p>
         </section>
         <section>
-          <h2>Research problem</h2>
+          <h2>Problem</h2>
           <p>Distributed telemetry produces fragmented alerts and static thresholds create noise, making it hard to prioritize incidents by service-level impact and operator capacity.</p>
         </section>
         <section>
-          <h2>Technical contributions</h2>
+          <h2>Contributions</h2>
           <ul class="research-list">
           <li>Incremental incident grouping using temporal and tag similarity with O(K) per-event work.</li>
           <li>SLA-weighted scoring and capacity-aware alert routing.</li>
@@ -150,37 +150,22 @@
           </ul>
         </section>
         <section>
-          <h2>Methodology</h2>
+          <h2>Approach</h2>
           <p>OpenTelemetry-style microservice telemetry evaluated across 30 runs with bootstrap 95% confidence intervals and non-parametric tests, plus a public KPI benchmark and scalability experiments from 10 to 200 services.</p>
         </section>
         <section>
-          <h2>Experimental findings</h2>
+          <h2>Findings</h2>
           <p>Reported precision improves over static thresholding (0.171 vs 0.055) and F1 over tag-and-time grouping (0.282 vs 0.104), while keeping false positives below six alerts per hour. Scalability tests report sub-millisecond median latency and more than 1,800 events/sec throughput.</p>
         </section>
         <section>
-          <h2>Relevance to related research</h2>
+          <h2>Related work</h2>
           <p>Connects AIOps incident correlation, adaptive anomaly detection, and MCP-based multi-agent pipelines for operations workflows.</p>
         </section>
         <section>
-          <h2>Scope</h2>
-          <p>Controlled telemetry/benchmark evaluation of detection, scoring, and routing components rather than a longitudinal multi-organization production incident study.</p>
-        </section>
-        <section>
           <h2>Limitations</h2>
-          <p>Reported gains are relative to the evaluated baselines and telemetry settings. Absolute precision remains modest, reflecting the difficulty of noisy incident datasets, and production routing still depends on accurate SLA metadata and capacity models.</p>
+          <p>Controlled telemetry/benchmark evaluation of detection, scoring, and routing components rather than a longitudinal multi-organization production incident study. Reported gains are relative to the evaluated baselines and telemetry settings. Absolute precision remains modest, reflecting the difficulty of noisy incident datasets, and production routing still depends on accurate SLA metadata and capacity models.</p>
         </section>
-        <section>
-          <h2>Keywords</h2>
-          <ul class="keyword-list">
-          <li>AIOps</li>
-          <li>incident correlation</li>
-          <li>SLA-aware routing</li>
-          <li>Model Context Protocol</li>
-          <li>CUSUM</li>
-          <li>observability</li>
-          <li>alert fatigue</li>
-          </ul>
-        </section>
+        <p class="keyword-line"><span>Keywords</span> AIOps · incident correlation · SLA-aware routing · Model Context Protocol · CUSUM · observability · alert fatigue</p>
         <section>
           <h2>Resources</h2>
           <ul class="research-list">
@@ -191,27 +176,27 @@
         <section>
           <h2>Related publications</h2>
           <ul class="research-list">
-          <li><a href="event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a> <span class="meta-pill">Published</span></li>
-          <li><a href="service-health-engineering.html">Service Health Engineering for Distributed Systems</a> <span class="meta-pill">Published</span></li>
-          <li><a href="llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a> <span class="meta-pill">Published</span></li>
-          <li><a href="sla-aware-scheduling.html">SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems</a> <span class="meta-pill">Published</span></li>
+          <li><a href="event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a> <span class="meta-pill">IEEE IRI 2026</span></li>
+          <li><a href="service-health-engineering.html">Service Health Engineering for Distributed Systems</a> <span class="meta-pill">IEEE Reliability Magazine</span></li>
+          <li><a href="llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a> <span class="meta-pill">IEEE AAIML 2026</span></li>
+          <li><a href="sla-aware-scheduling.html">SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems</a> <span class="meta-pill">IEEE AIC 2026</span></li>
           </ul>
         </section>
         <section>
-          <h2>Related technical articles</h2>
+          <h2>Related writing</h2>
           <ul class="research-list">
           <li><a href="../blog/event-correlated-agent-framework.html">From Alerts to Autonomy: Event-Correlated Agent Frameworks</a></li>
           </ul>
         </section>
         <section>
-          <h2>Research topics</h2>
+          <h2>Topics</h2>
           <ul class="research-list">
           <li><a href="topics/distributed-systems-reliability-aiops.html">Distributed Systems Reliability and AIOps</a></li>
           <li><a href="topics/asynchronous-ai-agents-mcp.html">Asynchronous AI Agents and Model Context Protocol</a></li>
           </ul>
         </section>
         <section class="citation-panel" data-citation-panel>
-          <h2>Cite this work</h2>
+          <h2>Cite</h2>
           <div class="citation-format" data-cite-format="ieee">
             <h3>IEEE</h3>
             <p data-cite-text>S. R. K. V. Bayyavarapu, V. Venganti, and V. Hiremath, &quot;SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems,&quot; in Proc. 2026 IEEE 27th Int. Conf. Information Reuse and Integration for Data Science (IRI), 2026, pp. 1-5, doi: 10.1109/IRI69576.2026.00010.</p>

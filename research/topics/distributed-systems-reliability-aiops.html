@@ -53,14 +53,19 @@
         </section>
         <section>
           <h2>Relevant literature</h2>
-          <p>This area draws from SRE/SLO practice, incident management, log-based anomaly detection, microservices RCA, and AIOps. A recurring gap is connecting detection and routing decisions to explicit service-level impact and recovery validation.</p>
+          <p>This area draws from site reliability engineering and SLO practice, incident management, log-based anomaly detection, microservices RCA, and AIOps. A recurring gap is connecting detection and routing decisions to explicit service-level impact and recovery validation.</p>
+          <ul class="research-list">
+            <li><a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener noreferrer">Google Site Reliability Engineering</a>: Foundational SLO, error-budget, and operational practice that service health engineering organizes around end-to-end journeys.</li>
+            <li><a href="https://opentelemetry.io/docs/" target="_blank" rel="noopener noreferrer">OpenTelemetry documentation</a>: Observability standards underlying incident detection and AIOps evaluation settings.</li>
+            <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r2/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide</a>: Incident-handling guidance related to triage, prioritization, and recovery processes.</li>
+          </ul>
         </section>
         <section>
-          <h2>Technical approaches in this portfolio</h2>
+          <h2>Approaches in this work</h2>
           <p>Applicable work includes service health engineering around end-to-end promises, SLA-aware MCP incident routing, LLMDebug for microservices RCA, feature-platform reliability controls, and self-supervised defect representation learning.</p>
         </section>
         <section>
-          <h2>Open research questions</h2>
+          <h2>Open questions</h2>
           <ul class="research-list">
           <li>Which journey-level SLIs best capture stranded asynchronous work across heterogeneous enterprise stacks?</li>
           <li>How should human review gates be designed when LLMs assemble incident or service-health narratives?</li>
@@ -68,35 +73,35 @@
           </ul>
         </section>
         <section>
-          <h2>Applicable publications</h2>
+          <h2>Publications</h2>
           <div class="topic-pub-grid">
           <article class="topic-pub-card">
-            <p class="meta-pill">Published · IEEE Reliability Magazine</p>
+            <p class="meta-pill">IEEE Reliability Magazine</p>
             <h3><a href="../service-health-engineering.html">Service Health Engineering for Distributed Systems</a></h3>
             <p>Service health engineering as a practical reliability discipline connecting telemetry, workflow completion, dependency behavior, and recovery validation around end-to-end user journeys.</p>
           </article>
           <article class="topic-pub-card">
-            <p class="meta-pill">Published · IEEE IRI 2026</p>
+            <p class="meta-pill">IEEE IRI 2026</p>
             <h3><a href="../sla-aware-incident-routing.html">SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems</a></h3>
             <p>An MCP-based approach to incident correlation, adaptive anomaly detection, and SLA-aware alert routing across distributed systems.</p>
           </article>
           <article class="topic-pub-card">
-            <p class="meta-pill">Published · IEEE AAIML 2026</p>
+            <p class="meta-pill">IEEE AAIML 2026</p>
             <h3><a href="../llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a></h3>
             <p>LLMDebug applies prompt-engineered language models, retrieval, and multi-agent analysis to root-cause diagnosis in distributed microservices.</p>
           </article>
           <article class="topic-pub-card">
-            <p class="meta-pill">Published · IEEE ICAISET 2026</p>
+            <p class="meta-pill">IEEE ICAISET 2026</p>
             <h3><a href="../feature-platform-reliability.html">Feature Platforms as Reliability Systems: A Taxonomy, Control Matrix, and SLI/SLO Playbook</a></h3>
             <p>A reliability taxonomy, control matrix, and SLI/SLO playbook for feature correctness, freshness, and availability.</p>
           </article>
           <article class="topic-pub-card">
-            <p class="meta-pill">Published · IEEE QPAIN 2026</p>
+            <p class="meta-pill">IEEE QPAIN 2026</p>
             <h3><a href="../self-supervised-software-defects.html">Self-Supervised Learning Framework for Identifying Unseen Software Defects</a></h3>
             <p>A self-supervised learning framework that combines source code, execution logs, and test results to identify unseen software defects.</p>
           </article>
           <article class="topic-pub-card">
-            <p class="meta-pill">Published · IEEE IRI 2026</p>
+            <p class="meta-pill">IEEE IRI 2026</p>
             <h3><a href="../event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a></h3>
             <p>An event-correlated MCP agent architecture for durable context, resumable reasoning, and SLA-aware recovery across asynchronous enterprise systems.</p>
           </article>

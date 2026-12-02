@@ -91,7 +91,7 @@
     "https://doi.org/10.48550/arXiv.2605.15281"
   ],
   "inLanguage": "en",
-  "creativeWorkStatus": "Published",
+  "creativeWorkStatus": "Preprint",
   "encoding": [
     {
       "@type": "MediaObject",
@@ -127,27 +127,27 @@
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
       <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
-        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
+        <p class="blog-back"><a href="index.html">← Research index</a></p>
         <p class="section-kicker">arXiv</p>
-        <p class="pub-status"><span class="status-badge status-published">Published</span> arXiv:2605.15281</p>
+        <p class="pub-status-quiet">arXiv preprint · arXiv:2605.15281</p>
         <h1 itemprop="headline">Autonomous Intelligent Agents for Natural-Language-Driven Web Execution with Integrated Security Assurance</h1>
         <p class="publication-byline" itemprop="author">Vinil Pasupuleti · Siva Rama Krishna Varma Bayyavarapu · Shrey Tyagi</p>
         <p class="publication-venue">arXiv:2605.15281 · 2026-05-14</p>
         <div class="paper-actions">
-          <a class="btn btn-primary" href="https://arxiv.org/abs/2605.15281" target="_blank" rel="noopener noreferrer">View author manuscript</a>
-          <a class="btn btn-secondary" href="citations/autonomous-web-execution-agents.bib" download>Download BibTeX</a>
-          <a class="btn btn-secondary" href="https://arxiv.org/pdf/2605.15281" target="_blank" rel="noopener noreferrer">Authorized PDF</a>
+          <a class="btn btn-primary" href="https://arxiv.org/abs/2605.15281" target="_blank" rel="noopener noreferrer">Author manuscript</a>
+          <a class="btn btn-secondary" href="citations/autonomous-web-execution-agents.bib" download>BibTeX</a>
+          <a class="btn btn-secondary" href="https://arxiv.org/pdf/2605.15281" target="_blank" rel="noopener noreferrer">PDF</a>
         </div>
         <section>
           <h2>Abstract</h2>
           <p itemprop="abstract">Modern web test suites rot. A UI refactor breaks locators, a timing change causes race conditions, and within weeks developers abandon the suite entirely. This paper presents an AI-driven autonomous testing framework that addresses these failure modes through five integrated strategies—navigation reliability, context-aware selector generation, post-generation validation, smart wait injection, and failure learning—implemented over a containerised worker architecture that decouples orchestration from long-running browser execution. Evaluated across four production applications and 176 scenarios, the framework improves script generation success from 55% to 93%, achieves an 8× reduction in navigation failures, eliminates 80% of timing-related race conditions, and reduces test creation time by 75% compared to manual Selenium authoring. The framework extends naturally to security validation: testers describe attack scenarios in plain English—&quot;try accessing another user&#x27;s invoice&quot;—which the agent converts to OWASP Top 10-aligned browser probes, detecting 85% of authentication bypass vulnerabilities and 95% of input validation flaws with false positive rates below 12%. Natural-language-driven security testing of this kind represents, to our knowledge, a novel contribution to the field.</p>
         </section>
         <section>
-          <h2>Research problem</h2>
+          <h2>Problem</h2>
           <p>Web test suites degrade quickly when UI refactors break locators and timing changes introduce race conditions, increasing maintenance cost and reducing trust in automation.</p>
         </section>
         <section>
-          <h2>Technical contributions</h2>
+          <h2>Contributions</h2>
           <ul class="research-list">
           <li>Five-strategy autonomous web execution framework for natural-language-driven testing.</li>
           <li>Containerised worker architecture separating orchestration from browser execution.</li>
@@ -155,36 +155,22 @@
           </ul>
         </section>
         <section>
-          <h2>Methodology</h2>
+          <h2>Approach</h2>
           <p>Evaluation across four production applications and 176 scenarios, with cumulative strategy impact analysis and security-probe detection metrics.</p>
         </section>
         <section>
-          <h2>Experimental findings</h2>
+          <h2>Findings</h2>
           <p>Reported script generation success improves from 55% to 93%; navigation failures drop 8×; timing-related race conditions fall by 80%; test creation time falls 75% versus manual Selenium authoring. Security probes report 85% authentication-bypass and 95% input-validation detection with false positives below 12%. Under a stricter 100% step-completion criterion, success is 71%.</p>
         </section>
         <section>
-          <h2>Relevance to related research</h2>
+          <h2>Related work</h2>
           <p>Related to autonomous web agents, browser automation, and AI-assisted test generation, with an added security-assurance path.</p>
         </section>
         <section>
-          <h2>Scope</h2>
-          <p>arXiv publication evaluated on four applications and 176 scenarios.</p>
-        </section>
-        <section>
           <h2>Limitations</h2>
-          <p>Success definitions matter: the paper reports both &gt;=80% step completion (93%) and full completion (71%). Complex multi-step flows remain harder, and security validation is limited to browser-observable behaviors.</p>
+          <p>arXiv publication evaluated on four applications and 176 scenarios. Success definitions matter: the paper reports both &gt;=80% step completion (93%) and full completion (71%). Complex multi-step flows remain harder, and security validation is limited to browser-observable behaviors.</p>
         </section>
-        <section>
-          <h2>Keywords</h2>
-          <ul class="keyword-list">
-          <li>autonomous web agents</li>
-          <li>natural-language testing</li>
-          <li>selector generation</li>
-          <li>security assurance</li>
-          <li>browser automation</li>
-          <li>agentic testing</li>
-          </ul>
-        </section>
+        <p class="keyword-line"><span>Keywords</span> autonomous web agents · natural-language testing · selector generation · security assurance · browser automation · agentic testing</p>
         <section>
           <h2>Resources</h2>
           <ul class="research-list">
@@ -195,26 +181,20 @@
         <section>
           <h2>Related publications</h2>
           <ul class="research-list">
-          <li><a href="aintma-agentic-test-management.html">AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics</a> <span class="meta-pill">Published</span></li>
-          <li><a href="policy-compliant-multi-agent-orchestration.html">Safe and Policy-Compliant Multi-Agent Orchestration for Enterprise AI</a> <span class="meta-pill">Published</span></li>
-          <li><a href="tbivl-identity-verification.html">TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange</a> <span class="meta-pill">Published</span></li>
+          <li><a href="aintma-agentic-test-management.html">AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics</a> <span class="meta-pill">arXiv</span></li>
+          <li><a href="policy-compliant-multi-agent-orchestration.html">Safe and Policy-Compliant Multi-Agent Orchestration for Enterprise AI</a> <span class="meta-pill">IEEE ICAISET 2026</span></li>
+          <li><a href="tbivl-identity-verification.html">TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange</a> <span class="meta-pill">IEEE ICAISET 2026</span></li>
           </ul>
         </section>
         <section>
-          <h2>Related technical articles</h2>
-          <ul class="research-list">
-          <li>No related technical articles linked yet.</li>
-          </ul>
-        </section>
-        <section>
-          <h2>Research topics</h2>
+          <h2>Topics</h2>
           <ul class="research-list">
           <li><a href="topics/trustworthy-ai-agent-identity-governance.html">Trustworthy AI, Agent Identity, and Runtime Governance</a></li>
           <li><a href="topics/asynchronous-ai-agents-mcp.html">Asynchronous AI Agents and Model Context Protocol</a></li>
           </ul>
         </section>
         <section class="citation-panel" data-citation-panel>
-          <h2>Cite this work</h2>
+          <h2>Cite</h2>
           <div class="citation-format" data-cite-format="ieee">
             <h3>IEEE</h3>
             <p data-cite-text>V. Pasupuleti, S. R. K. V. Bayyavarapu, and S. Tyagi, &quot;Autonomous Intelligent Agents for Natural-Language-Driven Web Execution with Integrated Security Assurance,&quot; arXiv:2605.15281, 2026.</p>

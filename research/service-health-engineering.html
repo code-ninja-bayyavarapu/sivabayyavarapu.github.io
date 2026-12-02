@@ -122,27 +122,27 @@
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
       <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
-        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
+        <p class="blog-back"><a href="index.html">← Research index</a></p>
         <p class="section-kicker">IEEE Reliability Magazine</p>
-        <p class="pub-status"><span class="status-badge status-published">Published</span> IEEE Reliability Magazine; author preprint on arXiv</p>
+        <p class="pub-status-quiet">IEEE Reliability Magazine; authorized PDF on arXiv</p>
         <h1 itemprop="headline">Service Health Engineering for Distributed Systems</h1>
         <p class="publication-byline" itemprop="author">Siva Rama Krishna Varma Bayyavarapu</p>
         <p class="publication-venue">IEEE Reliability Magazine · pp. 1-8 · 2026</p>
         <div class="paper-actions">
-          <a class="btn btn-primary" href="https://doi.org/10.1109/MRL.2026.3727928" target="_blank" rel="noopener noreferrer">View official record</a>
-          <a class="btn btn-secondary" href="citations/service-health-engineering.bib" download>Download BibTeX</a>
-          <a class="btn btn-secondary" href="https://arxiv.org/pdf/2609.08020" target="_blank" rel="noopener noreferrer">Authorized PDF</a>
+          <a class="btn btn-primary" href="https://doi.org/10.1109/MRL.2026.3727928" target="_blank" rel="noopener noreferrer">Publisher record</a>
+          <a class="btn btn-secondary" href="citations/service-health-engineering.bib" download>BibTeX</a>
+          <a class="btn btn-secondary" href="https://arxiv.org/pdf/2609.08020" target="_blank" rel="noopener noreferrer">PDF</a>
         </div>
         <section>
           <h2>Abstract</h2>
           <p itemprop="abstract">Distributed systems support many critical business workflows, but service health is often judged through component dashboards rather than through end-to-end user outcomes. This article presents service health engineering as a practical reliability discipline that connects telemetry, workflow completion, dependency behavior, operational readiness, and recovery validation. Using a document approval workflow as a running example, it describes how service promises, service-level indicators and objectives, watchdogs, incident measures, resiliency testing, and weekly service-health reviews can reveal silent failures and stranded asynchronous work. It also presents a human-reviewed, AI-assisted reporting architecture for assembling service-health evidence without making AI an autonomous decision-maker. The approach brings established reliability practices together around whether user journeys complete as promised.</p>
         </section>
         <section>
-          <h2>Research problem</h2>
+          <h2>Problem</h2>
           <p>Component-level dashboards can report healthy services while asynchronous user journeys stall, silently fail, or violate journey-level promises. Reliability practice is often fragmented across telemetry, incident process, and recovery validation rather than organized around end-to-end outcomes.</p>
         </section>
         <section>
-          <h2>Technical contributions</h2>
+          <h2>Contributions</h2>
           <ul class="research-list">
           <li>Frames service health engineering as a practical reliability discipline centered on end-to-end user-journey promises.</li>
           <li>Connects service promises, SLIs/SLOs, watchdogs, incident measures, resiliency testing, and weekly service-health reviews.</li>
@@ -150,38 +150,22 @@
           </ul>
         </section>
         <section>
-          <h2>Methodology</h2>
+          <h2>Approach</h2>
           <p>The article uses a document approval workflow as a running example and organizes reliability practice across user journey experience, API/contract behavior, back-end workflow completion, dependency behavior, and operational readiness/recovery paths. It synthesizes established SRE practices around journey completion rather than introducing a new experimental benchmark suite.</p>
         </section>
         <section>
-          <h2>Experimental findings</h2>
+          <h2>Key insights</h2>
           <p>The article argues that journey-level signals, watchdogs for stranded asynchronous work, MTTD/MTTR/customer-impact measures, resiliency validation, and recurring service-health reviews can expose failures that component dashboards miss. AI is positioned as an evidence-assembly aid under human review, not as an autonomous operator.</p>
         </section>
         <section>
-          <h2>Relevance to related research</h2>
+          <h2>Related work</h2>
           <p>Builds on site reliability engineering practice for SLOs, operational reviews, and resiliency validation, and applies those practices to asynchronous distributed workflows where work can stall without an obvious component-level outage.</p>
         </section>
         <section>
-          <h2>Scope</h2>
-          <p>A practice-oriented reliability article illustrated with a document approval workflow. It is not a controlled multi-system empirical study and does not claim universal quantitative improvement across all enterprise domains.</p>
-        </section>
-        <section>
           <h2>Limitations</h2>
-          <p>The guidance is grounded in operational practice and a running example rather than a large multi-organization controlled trial. Teams still need to adapt SLIs, watchdogs, and review cadences to their own architectures and risk posture.</p>
+          <p>A practice-oriented reliability article illustrated with a document approval workflow. It is not a controlled multi-system empirical study and does not claim universal quantitative improvement across all enterprise domains. The guidance is grounded in operational practice and a running example rather than a large multi-organization controlled trial. Teams still need to adapt SLIs, watchdogs, and review cadences to their own architectures and risk posture.</p>
         </section>
-        <section>
-          <h2>Keywords</h2>
-          <ul class="keyword-list">
-          <li>service health engineering</li>
-          <li>distributed systems reliability</li>
-          <li>SLO</li>
-          <li>MTTD</li>
-          <li>MTTR</li>
-          <li>observability</li>
-          <li>asynchronous workflows</li>
-          <li>AI-assisted operations</li>
-          </ul>
-        </section>
+        <p class="keyword-line"><span>Keywords</span> service health engineering · distributed systems reliability · SLO · MTTD · MTTR · observability · asynchronous workflows · AI-assisted operations</p>
         <section>
           <h2>Resources</h2>
           <ul class="research-list">
@@ -193,27 +177,27 @@
         <section>
           <h2>Related publications</h2>
           <ul class="research-list">
-          <li><a href="sla-aware-incident-routing.html">SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems</a> <span class="meta-pill">Published</span></li>
-          <li><a href="event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a> <span class="meta-pill">Published</span></li>
-          <li><a href="feature-platform-reliability.html">Feature Platforms as Reliability Systems: A Taxonomy, Control Matrix, and SLI/SLO Playbook</a> <span class="meta-pill">Published</span></li>
-          <li><a href="llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a> <span class="meta-pill">Published</span></li>
+          <li><a href="sla-aware-incident-routing.html">SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems</a> <span class="meta-pill">IEEE IRI 2026</span></li>
+          <li><a href="event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a> <span class="meta-pill">IEEE IRI 2026</span></li>
+          <li><a href="feature-platform-reliability.html">Feature Platforms as Reliability Systems: A Taxonomy, Control Matrix, and SLI/SLO Playbook</a> <span class="meta-pill">IEEE ICAISET 2026</span></li>
+          <li><a href="llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a> <span class="meta-pill">IEEE AAIML 2026</span></li>
           </ul>
         </section>
         <section>
-          <h2>Related technical articles</h2>
+          <h2>Related writing</h2>
           <ul class="research-list">
           <li><a href="../blog/event-correlated-agent-framework.html">From Alerts to Autonomy: Event-Correlated Agent Frameworks</a></li>
           </ul>
         </section>
         <section>
-          <h2>Research topics</h2>
+          <h2>Topics</h2>
           <ul class="research-list">
           <li><a href="topics/distributed-systems-reliability-aiops.html">Distributed Systems Reliability and AIOps</a></li>
           <li><a href="topics/asynchronous-ai-agents-mcp.html">Asynchronous AI Agents and Model Context Protocol</a></li>
           </ul>
         </section>
         <section class="citation-panel" data-citation-panel>
-          <h2>Cite this work</h2>
+          <h2>Cite</h2>
           <div class="citation-format" data-cite-format="ieee">
             <h3>IEEE</h3>
             <p data-cite-text>S. R. K. V. Bayyavarapu, &quot;Service Health Engineering for Distributed Systems,&quot; IEEE Reliability Magazine, pp. 1-8, 2026, doi: 10.1109/MRL.2026.3727928.</p>

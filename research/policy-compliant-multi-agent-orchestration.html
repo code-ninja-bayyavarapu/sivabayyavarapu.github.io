@@ -127,26 +127,26 @@
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
       <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
-        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
+        <p class="blog-back"><a href="index.html">← Research index</a></p>
         <p class="section-kicker">IEEE ICAISET 2026</p>
-        <p class="pub-status"><span class="status-badge status-published">Published</span> IEEE ICAISET 2026</p>
+        <p class="pub-status-quiet">IEEE ICAISET 2026</p>
         <h1 itemprop="headline">Safe and Policy-Compliant Multi-Agent Orchestration for Enterprise AI</h1>
         <p class="publication-byline" itemprop="author">Vinil Pasupuleti · Shyalendar Reddy Allala · Siva Rama Krishna Varma Bayyavarapu · Shrey Tyagi</p>
         <p class="publication-venue">2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET) · pp. 1-5 · 2026-04-21</p>
         <div class="paper-actions">
-          <a class="btn btn-primary" href="https://doi.org/10.1109/ICAISET66439.2026.11541969" target="_blank" rel="noopener noreferrer">View official record</a>
-          <a class="btn btn-secondary" href="citations/policy-compliant-multi-agent-orchestration.bib" download>Download BibTeX</a>
+          <a class="btn btn-primary" href="https://doi.org/10.1109/ICAISET66439.2026.11541969" target="_blank" rel="noopener noreferrer">Publisher record</a>
+          <a class="btn btn-secondary" href="citations/policy-compliant-multi-agent-orchestration.bib" download>BibTeX</a>
         </div>
         <section>
           <h2>Abstract</h2>
           <p itemprop="abstract">Enterprise AI systems increasingly deploy multiple intelligent agents across mission-critical workflows that must satisfy hard policy constraints, bounded risk exposure, and comprehensive auditability requirements such as SOX, HIPAA, and GDPR. Existing coordination methods—including cooperative multi-agent reinforcement learning, consensus protocols, and centralized planners—optimize expected reward while treating constraints implicitly. This paper introduces CAMCO (Constraint-Aware Multi-Agent Cognitive Orchestration), a runtime coordination layer that models multi-agent decision-making as a constrained optimization problem. CAMCO integrates three mechanisms: a constraint projection engine enforcing policy-feasible actions through convex projection, adaptive risk-weighted Lagrangian utility shaping, and an iterative negotiation protocol with bounded convergence. Unlike training-time constrained reinforcement learning, CAMCO operates as deployment-time middleware compatible with any agent architecture, with policy predicates designed for integration with production engines such as OPA. Evaluation across three enterprise scenarios, including comparison with a constrained Lagrangian baseline, demonstrates zero policy violations, risk exposure below threshold, 92–97% utility retention, and mean convergence in 2.4 iterations.</p>
         </section>
         <section>
-          <h2>Research problem</h2>
+          <h2>Problem</h2>
           <p>Enterprise multi-agent systems must obey hard policy, risk, and audit constraints, but many coordination methods optimize reward while treating constraints only implicitly.</p>
         </section>
         <section>
-          <h2>Technical contributions</h2>
+          <h2>Contributions</h2>
           <ul class="research-list">
           <li>CAMCO runtime coordination layer for constraint-aware multi-agent decision-making.</li>
           <li>Constraint projection, risk-weighted Lagrangian utility shaping, and bounded iterative negotiation.</li>
@@ -154,36 +154,22 @@
           </ul>
         </section>
         <section>
-          <h2>Methodology</h2>
+          <h2>Approach</h2>
           <p>Evaluation across three enterprise scenarios, including comparison against a constrained Lagrangian baseline, measuring policy violations, risk exposure, utility retention, and negotiation convergence.</p>
         </section>
         <section>
-          <h2>Experimental findings</h2>
+          <h2>Key insights</h2>
           <p>Reported results include zero policy violations in the evaluated scenarios, risk exposure below threshold, 92–97% utility retention, and mean convergence in 2.4 iterations.</p>
         </section>
         <section>
-          <h2>Relevance to related research</h2>
+          <h2>Related work</h2>
           <p>Related to constrained multi-agent reinforcement learning and enterprise AI governance, but focuses on deployment-time orchestration rather than training-time constraint learning alone.</p>
         </section>
         <section>
-          <h2>Scope</h2>
-          <p>Runtime middleware evaluation on three enterprise scenarios rather than a broad multi-industry field deployment study.</p>
-        </section>
-        <section>
           <h2>Limitations</h2>
-          <p>Policy predicates, risk thresholds, and scenario design shape the reported outcomes. Integration quality still depends on accurate policy encoding and observability of agent actions.</p>
+          <p>Runtime middleware evaluation on three enterprise scenarios rather than a broad multi-industry field deployment study. Policy predicates, risk thresholds, and scenario design shape the reported outcomes. Integration quality still depends on accurate policy encoding and observability of agent actions.</p>
         </section>
-        <section>
-          <h2>Keywords</h2>
-          <ul class="keyword-list">
-          <li>multi-agent orchestration</li>
-          <li>policy compliance</li>
-          <li>AI governance</li>
-          <li>constraint-aware systems</li>
-          <li>enterprise AI</li>
-          <li>runtime middleware</li>
-          </ul>
-        </section>
+        <p class="keyword-line"><span>Keywords</span> multi-agent orchestration · policy compliance · AI governance · constraint-aware systems · enterprise AI · runtime middleware</p>
         <section>
           <h2>Resources</h2>
           <ul class="research-list">
@@ -193,26 +179,20 @@
         <section>
           <h2>Related publications</h2>
           <ul class="research-list">
-          <li><a href="tbivl-identity-verification.html">TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange</a> <span class="meta-pill">Published</span></li>
-          <li><a href="event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a> <span class="meta-pill">Published</span></li>
-          <li><a href="aintma-agentic-test-management.html">AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics</a> <span class="meta-pill">Published</span></li>
+          <li><a href="tbivl-identity-verification.html">TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange</a> <span class="meta-pill">IEEE ICAISET 2026</span></li>
+          <li><a href="event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a> <span class="meta-pill">IEEE IRI 2026</span></li>
+          <li><a href="aintma-agentic-test-management.html">AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics</a> <span class="meta-pill">arXiv</span></li>
           </ul>
         </section>
         <section>
-          <h2>Related technical articles</h2>
-          <ul class="research-list">
-          <li>No related technical articles linked yet.</li>
-          </ul>
-        </section>
-        <section>
-          <h2>Research topics</h2>
+          <h2>Topics</h2>
           <ul class="research-list">
           <li><a href="topics/trustworthy-ai-agent-identity-governance.html">Trustworthy AI, Agent Identity, and Runtime Governance</a></li>
           <li><a href="topics/asynchronous-ai-agents-mcp.html">Asynchronous AI Agents and Model Context Protocol</a></li>
           </ul>
         </section>
         <section class="citation-panel" data-citation-panel>
-          <h2>Cite this work</h2>
+          <h2>Cite</h2>
           <div class="citation-format" data-cite-format="ieee">
             <h3>IEEE</h3>
             <p data-cite-text>V. Pasupuleti, S. R. Allala, S. R. K. V. Bayyavarapu, and S. Tyagi, &quot;Safe and Policy-Compliant Multi-Agent Orchestration for Enterprise AI,&quot; in Proc. 2026 Int. Conf. Artificial Intelligence, Systems, and Emerging Technologies (ICAISET), 2026, pp. 1-5, doi: 10.1109/ICAISET66439.2026.11541969.</p>

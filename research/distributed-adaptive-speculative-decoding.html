@@ -132,26 +132,26 @@
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
       <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
-        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
+        <p class="blog-back"><a href="index.html">← Research index</a></p>
         <p class="section-kicker">IEEE ISDFS 2026</p>
-        <p class="pub-status"><span class="status-badge status-published">Published</span> IEEE ISDFS 2026</p>
+        <p class="pub-status-quiet">IEEE ISDFS 2026</p>
         <h1 itemprop="headline">Distributed Adaptive Speculative Decoding: Accelerating Large Language Model Inference With Context-Aware Draft Selection</h1>
         <p class="publication-byline" itemprop="author">Tejas Pravinbhai Patel · Vinay R Soni · Amit Kumar Padhy · Siva Rama Krishna Varma Bayyavarapu · Milan Parikh</p>
         <p class="publication-venue">2026 14th International Symposium on Digital Forensics and Security (ISDFS) · pp. 1-6 · 2026-03-19</p>
         <div class="paper-actions">
-          <a class="btn btn-primary" href="https://doi.org/10.1109/isdfs69419.2026.11459120" target="_blank" rel="noopener noreferrer">View official record</a>
-          <a class="btn btn-secondary" href="citations/distributed-adaptive-speculative-decoding.bib" download>Download BibTeX</a>
+          <a class="btn btn-primary" href="https://doi.org/10.1109/isdfs69419.2026.11459120" target="_blank" rel="noopener noreferrer">Publisher record</a>
+          <a class="btn btn-secondary" href="citations/distributed-adaptive-speculative-decoding.bib" download>BibTeX</a>
         </div>
         <section>
           <h2>Abstract</h2>
           <p itemprop="abstract">Large Language Models (LLMs) have revolutionized natural language processing, yet their autoregressive generation process remains a critical bottleneck for real-time applications. Speculative decoding has emerged as a promising approach to accelerate inference by leveraging smaller draft models to predict future tokens, which are then verified in parallel by the target model. However, existing methods rely on fixed draft models and single-node execution, limiting their effectiveness across diverse input distributions and scalability in production environments. We propose Distributed Adaptive Speculative Decoding (DASD), a novel framework that introduces three key innovations: (1) context-aware draft model selection using a lightweight routing network that dynamically chooses optimal draft models based on input characteristics, (2) asynchronous distributed speculation that pipelines draft generation and target verification across multiple GPUs with fault-tolerant rollback mechanisms, and (3) adaptive speculation length that adjusts the number of speculative tokens based on real-time acceptance rates. Through extensive experiments on NVIDIA A4000 GPUs using Llama-3-8B and multiple draft models, we demonstrate that DASD achieves 2.6–2.8× speedup compared to standard autoregressive decoding and 15–20% improvement over fixed-strategy speculative decoding, while maintaining identical output quality. Our approach shows consistent gains across code generation (76% acceptance), factual QA (72% acceptance), and conversational tasks (68% acceptance). The proposed distributed protocol reduces end-to-end latency by 42% in multi-GPU settings and provides graceful degradation under GPU failures. We release our implementation and comprehensive benchmarks to facilitate future research in efficient LLM serving.</p>
         </section>
         <section>
-          <h2>Research problem</h2>
+          <h2>Problem</h2>
           <p>Fixed-draft, single-node speculative decoding limits effectiveness across input distributions and multi-GPU production serving environments.</p>
         </section>
         <section>
-          <h2>Technical contributions</h2>
+          <h2>Contributions</h2>
           <ul class="research-list">
           <li>Context-aware draft model selection via a lightweight routing network.</li>
           <li>Asynchronous distributed speculation with fault-tolerant rollback across GPUs.</li>
@@ -159,36 +159,22 @@
           </ul>
         </section>
         <section>
-          <h2>Methodology</h2>
+          <h2>Approach</h2>
           <p>Experiments on NVIDIA A4000 GPUs using Llama-3-8B with multiple draft models across code generation, factual QA, and conversational tasks.</p>
         </section>
         <section>
-          <h2>Experimental findings</h2>
+          <h2>Findings</h2>
           <p>Reported 2.6–2.8× speedup versus autoregressive decoding, 15–20% improvement over fixed-strategy speculative decoding, task acceptance rates of 76%/72%/68%, and 42% end-to-end latency reduction in multi-GPU settings with graceful degradation under GPU failures.</p>
         </section>
         <section>
-          <h2>Relevance to related research</h2>
+          <h2>Related work</h2>
           <p>Extends speculative decoding and LLM serving research toward adaptive draft selection and distributed execution.</p>
         </section>
         <section>
-          <h2>Scope</h2>
-          <p>Multi-GPU speculative decoding evaluation with Llama-3-8B and selected draft models.</p>
-        </section>
-        <section>
           <h2>Limitations</h2>
-          <p>Speedups depend on draft quality, hardware topology, and workload mix. A public implementation URL was not attached to the site record at audit time despite the paper&#x27;s release statement.</p>
+          <p>Multi-GPU speculative decoding evaluation with Llama-3-8B and selected draft models. Speedups depend on draft quality, hardware topology, and workload mix. A public implementation URL was not attached to the site record at audit time despite the paper&#x27;s release statement.</p>
         </section>
-        <section>
-          <h2>Keywords</h2>
-          <ul class="keyword-list">
-          <li>speculative decoding</li>
-          <li>LLM inference</li>
-          <li>distributed serving</li>
-          <li>draft model selection</li>
-          <li>latency reduction</li>
-          <li>fault-tolerant serving</li>
-          </ul>
-        </section>
+        <p class="keyword-line"><span>Keywords</span> speculative decoding · LLM inference · distributed serving · draft model selection · latency reduction · fault-tolerant serving</p>
         <section>
           <h2>Resources</h2>
           <ul class="research-list">
@@ -198,26 +184,19 @@
         <section>
           <h2>Related publications</h2>
           <ul class="research-list">
-          <li><a href="adaptive-llm-inference-routing.html">Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing</a> <span class="meta-pill">Published</span></li>
-          <li><a href="llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a> <span class="meta-pill">Published</span></li>
-          <li><a href="sla-aware-scheduling.html">SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems</a> <span class="meta-pill">Published</span></li>
+          <li><a href="adaptive-llm-inference-routing.html">Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing</a> <span class="meta-pill">IEEE SoutheastCon 2026</span></li>
+          <li><a href="llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a> <span class="meta-pill">IEEE AAIML 2026</span></li>
+          <li><a href="sla-aware-scheduling.html">SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems</a> <span class="meta-pill">IEEE AIC 2026</span></li>
           </ul>
         </section>
         <section>
-          <h2>Related technical articles</h2>
+          <h2>Topics</h2>
           <ul class="research-list">
-          <li>No related technical articles linked yet.</li>
-          </ul>
-        </section>
-        <section>
-          <h2>Research topics</h2>
-          <ul class="research-list">
-          <li><a href="topics/multi-tenant-cloud-orchestration.html">Multi-Tenant Cloud Orchestration and Enterprise Integration</a></li>
-          <li><a href="topics/asynchronous-ai-agents-mcp.html">Asynchronous AI Agents and Model Context Protocol</a></li>
+          <li><a href="topics/efficient-llm-inference-distributed-ai.html">Efficient LLM Inference and Distributed AI Systems</a></li>
           </ul>
         </section>
         <section class="citation-panel" data-citation-panel>
-          <h2>Cite this work</h2>
+          <h2>Cite</h2>
           <div class="citation-format" data-cite-format="ieee">
             <h3>IEEE</h3>
             <p data-cite-text>T. P. Patel, V. R. Soni, A. K. Padhy, S. R. K. V. Bayyavarapu, and M. Parikh, &quot;Distributed Adaptive Speculative Decoding: Accelerating Large Language Model Inference With Context-Aware Draft Selection,&quot; in Proc. 2026 14th Int. Symp. Digital Forensics and Security (ISDFS), 2026, pp. 1-6, doi: 10.1109/isdfs69419.2026.11459120.</p>

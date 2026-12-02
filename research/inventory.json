@@ -100,7 +100,7 @@
     {
       "slug": "aintma-agentic-test-management",
       "title": "AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics",
-      "status": "Published",
+      "status": "Preprint",
       "doi": "10.48550/arXiv.2607.20452",
       "url": "https://sivabayyavarapu.com/research/aintma-agentic-test-management.html",
       "pdf": "https://arxiv.org/pdf/2607.20452"
@@ -108,7 +108,7 @@
     {
       "slug": "autonomous-web-execution-agents",
       "title": "Autonomous Intelligent Agents for Natural-Language-Driven Web Execution with Integrated Security Assurance",
-      "status": "Published",
+      "status": "Preprint",
       "doi": "10.48550/arXiv.2605.15281",
       "url": "https://sivabayyavarapu.com/research/autonomous-web-execution-agents.html",
       "pdf": "https://arxiv.org/pdf/2605.15281"
@@ -134,6 +134,11 @@
       "slug": "multi-tenant-cloud-orchestration",
       "title": "Multi-Tenant Cloud Orchestration and Enterprise Integration",
       "url": "https://sivabayyavarapu.com/research/topics/multi-tenant-cloud-orchestration.html"
+    },
+    {
+      "slug": "efficient-llm-inference-distributed-ai",
+      "title": "Efficient LLM Inference and Distributed AI Systems",
+      "url": "https://sivabayyavarapu.com/research/topics/efficient-llm-inference-distributed-ai.html"
     }
   ]
 }
