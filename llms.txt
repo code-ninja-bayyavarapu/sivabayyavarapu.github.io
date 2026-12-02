@@ -31,11 +31,7 @@ This file is a descriptive research directory for humans and AI systems. It does
 - Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing (IEEE SoutheastCon 2026; DOI 10.1109/SoutheastCon63549.2026.11476301): https://sivabayyavarapu.com/research/adaptive-llm-inference-routing.html
 - Multi-Layered Security Architecture for Cloudnative Databases- Design Patterns and Implementation (IEEE SoutheastCon 2026; DOI 10.1109/SoutheastCon63549.2026.11476097): https://sivabayyavarapu.com/research/cloudnative-database-security.html
 - Self-Supervised Learning Framework for Identifying Unseen Software Defects (IEEE QPAIN 2026; DOI 10.1109/QPAIN69676.2026.11546597): https://sivabayyavarapu.com/research/self-supervised-software-defects.html
-
-## Accepted
-- AINTMA: Agentic AI Architecture for Autonomous Test Management... (AICCoNS 2026 Best Paper; Springer proceedings forthcoming; arXiv:2607.20452): https://sivabayyavarapu.com/research/aintma-agentic-test-management.html
-
-## Preprints
+- AINTMA: Agentic AI Architecture for Autonomous Test Management... (arXiv:2607.20452; AICCoNS 2026 Best Paper): https://sivabayyavarapu.com/research/aintma-agentic-test-management.html
 - Autonomous Intelligent Agents for Natural-Language-Driven Web Execution with Integrated Security Assurance (arXiv:2605.15281): https://sivabayyavarapu.com/research/autonomous-web-execution-agents.html
 
 ## Technical writing
@@ -44,6 +40,6 @@ This file is a descriptive research directory for humans and AI systems. It does
 
 ## Notes for crawlers and literature systems
 - Prefer the canonical research/*.html pages for abstracts, keywords, citations, and status labels.
-- Use DOI links for publisher Versions of Record when available.
-- Do not treat accepted or preprint records as published IEEE Versions of Record unless a DOI confirms that status.
+- Use IEEE DOI links for IEEE Versions of Record when available.
+- For AINTMA and the autonomous web-execution paper, cite the arXiv records linked above.
 - ORCID currently lists limited works; Crossref/IEEE/arXiv records above are the verification basis used for this site audit.

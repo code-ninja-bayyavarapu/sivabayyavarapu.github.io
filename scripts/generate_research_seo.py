@@ -926,8 +926,8 @@ PUBLICATIONS = [
     },
     {
         "slug": "aintma-agentic-test-management",
-        "status": "Accepted",
-        "status_note": "AICCoNS 2026 Best Paper; Springer proceedings forthcoming; author manuscript on arXiv",
+        "status": "Published",
+        "status_note": "arXiv:2607.20452; AICCoNS 2026 Best Paper",
         "title": "AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics",
         "short_title": "AINTMA Agentic Test Management",
         "authors": [
@@ -938,12 +938,13 @@ PUBLICATIONS = [
             "Srinivasateja Songa",
         ],
         "venue_type": "preprint",
-        "venue": "AICCoNS 2026 (Springer proceedings forthcoming); arXiv:2607.20452",
-        "venue_short": "AICCoNS 2026",
+        "venue": "arXiv:2607.20452",
+        "venue_short": "arXiv",
         "date": "2026-05-14",
         "date_iso": "2026-05-14",
         "pages": None,
         "doi": "10.48550/arXiv.2607.20452",
+        "publisher": "arXiv",
         "same_as": [
             "https://arxiv.org/abs/2607.20452",
             "https://doi.org/10.48550/arXiv.2607.20452",
@@ -968,11 +969,12 @@ PUBLICATIONS = [
         "methodology": "Evaluation across 12 heterogeneous software projects over 18 months, reporting APFD prioritization accuracy, cycle-time, defect escape, scalability, and developer usefulness ratings.",
         "findings": "Reported 88.4% APFD versus 51.2% random and 82.1% best commercial baseline, 43% cycle-time reduction, defect escape rate from 8.3% to 2.1%, sub-400 ms response at 50,000+ tests, and 4.3/5.0 usefulness rating.",
         "related_research": "Related to agentic AI for software quality, RL-based test prioritization, and secure multi-agent orchestration.",
-        "scope": "arXiv preprint describing an agentic test-management architecture and multi-project evaluation.",
-        "limitations": "This record is a preprint, not a publisher Version of Record. Reported industrial metrics should be interpreted in light of the preprint status and study setting.",
+        "scope": "arXiv publication describing an agentic test-management architecture and multi-project evaluation. Also recognized as AICCoNS 2026 Best Paper.",
+        "limitations": "Reported industrial metrics should be interpreted in light of the study setting across 12 projects.",
         "resources": [
             {"label": "arXiv abstract", "href": "https://arxiv.org/abs/2607.20452"},
-            {"label": "Author manuscript PDF", "href": "https://arxiv.org/pdf/2607.20452"},
+            {"label": "arXiv PDF", "href": "https://arxiv.org/pdf/2607.20452"},
+            {"label": "AICCoNS awardees", "href": "https://aiccons.com/awards/awardees/"},
         ],
         "related_pubs": [
             "policy-compliant-multi-agent-orchestration",
@@ -997,14 +999,14 @@ PUBLICATIONS = [
             "primaryClass": "cs.AI",
             "doi": "10.48550/arXiv.2607.20452",
             "url": "https://arxiv.org/abs/2607.20452",
-            "note": "Preprint",
+            "note": "AICCoNS 2026 Best Paper",
         },
-        "description": "Preprint describing AINTMA, a multi-agent architecture for autonomous test management with generative quality analytics and secure cloud communication.",
+        "description": "arXiv publication of AINTMA, a multi-agent architecture for autonomous test management with generative quality analytics and secure cloud communication.",
     },
     {
         "slug": "autonomous-web-execution-agents",
-        "status": "Preprint",
-        "status_note": "arXiv preprint; not an IEEE Version of Record",
+        "status": "Published",
+        "status_note": "arXiv:2605.15281",
         "title": "Autonomous Intelligent Agents for Natural-Language-Driven Web Execution with Integrated Security Assurance",
         "short_title": "Natural-Language-Driven Web Execution Agents",
         "authors": [
@@ -1013,12 +1015,13 @@ PUBLICATIONS = [
             "Shrey Tyagi",
         ],
         "venue_type": "preprint",
-        "venue": "arXiv preprint arXiv:2605.15281",
-        "venue_short": "arXiv preprint",
+        "venue": "arXiv:2605.15281",
+        "venue_short": "arXiv",
         "date": "2026-05-14",
         "date_iso": "2026-05-14",
         "pages": None,
         "doi": "10.48550/arXiv.2605.15281",
+        "publisher": "arXiv",
         "same_as": [
             "https://arxiv.org/abs/2605.15281",
             "https://doi.org/10.48550/arXiv.2605.15281",
@@ -1042,11 +1045,11 @@ PUBLICATIONS = [
         "methodology": "Evaluation across four production applications and 176 scenarios, with cumulative strategy impact analysis and security-probe detection metrics.",
         "findings": "Reported script generation success improves from 55% to 93%; navigation failures drop 8×; timing-related race conditions fall by 80%; test creation time falls 75% versus manual Selenium authoring. Security probes report 85% authentication-bypass and 95% input-validation detection with false positives below 12%. Under a stricter 100% step-completion criterion, success is 71%.",
         "related_research": "Related to autonomous web agents, browser automation, and AI-assisted test generation, with an added security-assurance path.",
-        "scope": "arXiv preprint evaluated on four applications and 176 scenarios.",
-        "limitations": "Preprint status means there is no publisher Version of Record yet. Success definitions matter: the paper reports both >=80% step completion (93%) and full completion (71%).",
+        "scope": "arXiv publication evaluated on four applications and 176 scenarios.",
+        "limitations": "Success definitions matter: the paper reports both >=80% step completion (93%) and full completion (71%). Complex multi-step flows remain harder, and security validation is limited to browser-observable behaviors.",
         "resources": [
             {"label": "arXiv abstract", "href": "https://arxiv.org/abs/2605.15281"},
-            {"label": "Author manuscript PDF", "href": "https://arxiv.org/pdf/2605.15281"},
+            {"label": "arXiv PDF", "href": "https://arxiv.org/pdf/2605.15281"},
         ],
         "related_pubs": [
             "aintma-agentic-test-management",
@@ -1068,12 +1071,11 @@ PUBLICATIONS = [
             "year": "2026",
             "eprint": "2605.15281",
             "archivePrefix": "arXiv",
-            "primaryClass": "cs.SE",
+            "primaryClass": "cs.CR",
             "doi": "10.48550/arXiv.2605.15281",
             "url": "https://arxiv.org/abs/2605.15281",
-            "note": "Preprint",
         },
-        "description": "Preprint on natural-language-driven autonomous web execution agents with integrated security assurance.",
+        "description": "Natural-language-driven autonomous web execution agents with selector reliability strategies and OWASP-aligned security probes.",
     },
 ]
 
@@ -1284,6 +1286,7 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
     )
     # Google Scholar prefers YYYY/MM/DD when available.
     citation_date = pub["date_iso"].replace("-", "/")
+    publisher_name = pub.get("publisher") or ("arXiv" if pub["venue_type"] == "preprint" else "IEEE")
 
     is_part_of = {
         "@type": "Periodical" if pub["venue_type"] == "journal" else "CreativeWork",
@@ -1329,9 +1332,7 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
         "keywords": pub["keywords"],
         "datePublished": pub["date_iso"],
         "author": authors_ld,
-        "publisher": {"@type": "Organization", "name": "IEEE"}
-        if pub["venue_type"] != "preprint"
-        else {"@type": "Organization", "name": "arXiv"},
+        "publisher": {"@type": "Organization", "name": publisher_name},
         "isPartOf": is_part_of,
         "identifier": identifiers,
         "url": canonical,
@@ -1361,8 +1362,8 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
         },
     }
 
-    official_btn = "View official record" if pub["venue_type"] != "preprint" else "View arXiv record"
-    official_href = doi_url if pub["venue_type"] != "preprint" else pub["same_as"][0]
+    official_btn = "View author manuscript" if str(pub.get("doi", "")).startswith("10.48550/") else "View official record"
+    official_href = pub["same_as"][0] if str(pub.get("doi", "")).startswith("10.48550/") else doi_url
     pdf_btn = (
         f'\n          <a class="btn btn-secondary" href="{esc(pub["pdf"])}" target="_blank" rel="noopener noreferrer">Authorized PDF</a>'
         if pub.get("pdf")
@@ -1383,7 +1384,7 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
     <meta name="citation_publication_date" content="{esc(citation_date)}" />
 {venue_meta(pub)}
     <meta name="citation_doi" content="{esc(pub["doi"])}" />
-    <meta name="citation_publisher" content="{"arXiv" if pub["venue_type"] == "preprint" else "IEEE"}" />
+    <meta name="citation_publisher" content="{esc(publisher_name)}" />
     <meta name="citation_language" content="en" />
     <meta name="citation_abstract_html_url" content="{esc(canonical)}" />{pdf_meta}{pages_meta}
     <meta name="keywords" content="{esc(", ".join(pub["keywords"]))}" />
@@ -1595,14 +1596,12 @@ def render_topic(hub: dict, pubs_by_slug: dict) -> str:
 
 def render_research_index(pubs_by_slug: dict) -> str:
     published = [p for p in PUBLICATIONS if p["status"] == "Published"]
-    accepted = [p for p in PUBLICATIONS if p["status"] == "Accepted"]
-    preprints = [p for p in PUBLICATIONS if p["status"] == "Preprint"]
 
     def cards(items: list[dict]) -> str:
         out = []
         for pub in items:
             doi = pub["doi"]
-            link_label = "arXiv ↗" if pub["venue_type"] == "preprint" or pub["status"] != "Published" else "DOI ↗"
+            link_label = "Record ↗" if doi.startswith("10.48550/") else "DOI ↗"
             out.append(
                 f"""          <article class="publication-card">
             <div class="publication-meta"><span>{esc(pub["venue_short"])}</span><span class="status-badge status-{esc(pub["status"].lower())}">{esc(pub["status"])}</span></div>
@@ -1666,7 +1665,7 @@ def render_research_index(pubs_by_slug: dict) -> str:
         <p class="blog-back"><a href="../index.html#publications">← Back to homepage</a></p>
         <p class="section-kicker">Research</p>
         <h1>Publications and research topics</h1>
-        <p class="lead-muted">Static HTML records for published IEEE work and clearly labeled preprints, with citation metadata intended for academic and AI-assisted literature discovery.</p>
+        <p class="lead-muted">Static HTML records for published research, with citation metadata intended for academic and AI-assisted literature discovery.</p>
         <div class="research-profiles" style="margin-top:24px">
           <div>
             <a href="{esc(PERSON["scholar"])}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
@@ -1681,21 +1680,9 @@ def render_research_index(pubs_by_slug: dict) -> str:
           </div>
         </section>
         <section>
-          <h2>Published</h2>
+          <h2>Published publications</h2>
           <div class="publication-list">
 {cards(published)}
-          </div>
-        </section>
-        <section>
-          <h2>Accepted</h2>
-          <div class="publication-list">
-{cards(accepted)}
-          </div>
-        </section>
-        <section>
-          <h2>Preprints</h2>
-          <div class="publication-list">
-{cards(preprints)}
           </div>
         </section>
       </section>

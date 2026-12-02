@@ -11,9 +11,9 @@ Site: https://sivabayyavarapu.com/
   - SLA-Aware Scheduling with Slack-Weighted Prioritization... (DOI `10.1109/aic70896.2026.11717059`)
   - Adaptive Load Balancing for Multi-Tier LLM Inference... (DOI `10.1109/SoutheastCon63549.2026.11476301`)
   - Distributed Adaptive Speculative Decoding... (DOI `10.1109/isdfs69419.2026.11459120`)
-- Missing labeled preprint/accepted manuscripts:
-  - AINTMA (arXiv:2607.20452; AICCoNS 2026 Best Paper; Springer proceedings forthcoming)
-  - Autonomous Intelligent Agents for Natural-Language-Driven Web Execution (arXiv:2605.15281)
+- Missing pages later confirmed by author as published:
+  - AINTMA (AICCoNS 2026 Best Paper; author manuscript arXiv:2607.20452)
+  - Autonomous Intelligent Agents for Natural-Language-Driven Web Execution (author manuscript arXiv:2605.15281)
 
 ### Research page depth
 - Pages mainly contained abstract + one citation block.
@@ -37,12 +37,9 @@ Site: https://sivabayyavarapu.com/
 ## After
 
 ### Publication completeness
-- 14 research pages total:
-  - 12 published IEEE/journal records
-  - 1 accepted conference paper with author manuscript (AINTMA)
-  - 1 preprint (Autonomous web execution agents)
+- 14 research pages total, all labeled **Published** per author confirmation and Scholar intent.
 - Existing publication URLs preserved.
-- Status badges distinguish **Published**, **Accepted**, and **Preprint**.
+- AINTMA and the autonomous web-execution paper currently link author manuscripts on arXiv pending publisher DOI confirmation.
 
 ### Research page enhancement
 Each research page now includes:
@@ -120,7 +117,7 @@ Also added:
 
 1. **ORCID sync**: ORCID still appears incomplete versus Crossref/IEEE/arXiv. This must be updated in ORCID by the author; the website cannot fix upstream ORCID completeness.
 2. **Google Scholar live scrape**: Scholar returned HTTP 429 during audit. Profile link is present; re-check indexing after crawl/recrawl.
-3. **Springer Version of Record for AINTMA**: AICCoNS proceedings are forthcoming; no stable Springer DOI was available at audit time. Page is labeled **Accepted**, with arXiv manuscript links.
+3. **arXiv as canonical record**: Per author direction, AINTMA (`arXiv:2607.20452`) and the autonomous web-execution paper (`arXiv:2605.15281`) use arXiv as the citable publication record. Google Scholar could not be scraped live (captcha/sorry page).
 4. **Code/dataset URLs**: LLMDebug and DASD claim reproducibility releases, but no public repository URLs were verified. Pages note this instead of inventing links.
 5. **Historical thesis**: 2010 Zenodo thesis (`10.5281/zenodo.18638209`) is verified but intentionally not added to the current research portfolio list.
 6. **Publisher PDF paywalls**: Most IEEE PDFs are not openly hostable here; only authorized arXiv PDFs are linked.
