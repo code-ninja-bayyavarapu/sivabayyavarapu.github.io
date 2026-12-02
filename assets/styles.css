@@ -96,6 +96,9 @@ html.dark .theme-toggle::before { content: "☀"; }
 .eyebrow, .section-kicker, .card-eyebrow { margin: 0 0 14px; color: var(--cyan); font-size: .76rem; font-weight: 800; letter-spacing: .13em; line-height: 1.3; text-transform: uppercase; }
 .hero h1 { max-width: 780px; margin: 0; font-size: clamp(2.65rem, 5.5vw, 5.1rem); line-height: .98; letter-spacing: -.055em; }
 .hero-role { margin: 22px 0 0; color: #d8e5f8; font-size: clamp(1.02rem, 2vw, 1.25rem); font-weight: 650; }
+.hero-credentials { margin: 10px 0 0; color: var(--hero-muted); font-size: .95rem; font-weight: 500; letter-spacing: .01em; }
+.hero-credentials a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--cyan) 55%, transparent); text-underline-offset: 3px; }
+.hero-credentials a:hover { color: #d8e5f8; }
 .lead { max-width: 780px; margin: 28px 0 0; color: #f1f6ff; font-size: clamp(1.16rem, 2.2vw, 1.48rem); line-height: 1.55; letter-spacing: -.015em; }
 .hero-supporting { max-width: 720px; margin: 18px 0 0; color: var(--hero-muted); }
 .hero-actions, .inline-actions, .contact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
@@ -116,6 +119,15 @@ html.dark .theme-toggle::before { content: "☀"; }
 .profile-card-copy { padding: 26px; }
 .profile-card p { margin: 0; }
 .profile-name { font-size: 1.35rem; font-weight: 800; letter-spacing: -.025em; }
+.profile-mentorship { margin-top: 18px; padding-top: 16px; border-top: 1px solid color-mix(in srgb, #ffffff 14%, transparent); }
+.profile-mentorship-heading { margin: 0; color: #f5f8ff; font-size: .92rem; font-weight: 700; }
+.profile-mentorship-note { margin: 6px 0 10px; color: var(--hero-muted); font-size: .84rem; line-height: 1.45; }
+.featured-article { padding: 8px 0 0; max-width: 720px; }
+.featured-article-source { margin: 0 0 10px; color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; }
+.featured-article h3 { margin: 0 0 10px; font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.3; }
+.featured-article h3 a { color: inherit; text-decoration: none; }
+.featured-article h3 a:hover { color: var(--accent); }
+.featured-article p { margin: 0; color: var(--muted); }
 .profile-title { margin-top: 4px !important; color: #d5e3f5; font-weight: 650; }
 .profile-location { margin-top: 4px !important; color: var(--hero-muted); font-size: .9rem; }
 .focus-tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 20px 0; }
