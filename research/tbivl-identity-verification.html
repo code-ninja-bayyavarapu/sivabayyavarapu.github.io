@@ -3,71 +3,240 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>TBIVL: Secure Agent-to-Service Identity Verification | Siva Bayyavarapu</title>
+    <title>TBIVL Identity Verification Layer | Siva Bayyavarapu</title>
     <meta name="description" content="TBIVL is an application-layer framework for agent attestation, service authenticity validation, and request-scoped authorization in enterprise AI systems." />
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
     <link rel="canonical" href="https://sivabayyavarapu.com/research/tbivl-identity-verification.html" />
     <meta name="citation_title" content="TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange" />
     <meta name="citation_author" content="Siva Rama Krishna Varma Bayyavarapu" />
     <meta name="citation_author" content="Srinivasateja Songa" />
     <meta name="citation_author" content="Siva Prasad Nandi" />
-    <meta name="citation_publication_date" content="2026" />
+    <meta name="citation_publication_date" content="2026/04/21" />
     <meta name="citation_conference_title" content="2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)" />
     <meta name="citation_doi" content="10.1109/ICAISET66439.2026.11541308" />
     <meta name="citation_publisher" content="IEEE" />
     <meta name="citation_language" content="en" />
+    <meta name="citation_abstract_html_url" content="https://sivabayyavarapu.com/research/tbivl-identity-verification.html" />
+    <meta name="citation_firstpage" content="1" />
+    <meta name="citation_lastpage" content="7" />
+    <meta name="keywords" content="agent identity, service authentication, request-scoped authorization, enterprise AI security, agent-to-service integration, attestation" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://sivabayyavarapu.com/research/tbivl-identity-verification.html" />
-    <meta property="og:title" content="TBIVL: Secure Agent-to-Service Identity Verification" />
-    <meta property="og:description" content="A unified application-layer framework for trusted agent-to-service context exchange." />
+    <meta property="og:title" content="TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange" />
+    <meta property="og:description" content="TBIVL is an application-layer framework for agent attestation, service authenticity validation, and request-scoped authorization in enterprise AI systems." />
     <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="TBIVL Identity Verification Layer" />
+    <meta name="twitter:description" content="TBIVL is an application-layer framework for agent attestation, service authenticity validation, and request-scoped authorization in enterprise AI systems." />
     <link rel="icon" href="../assets/profile-photo.jpg" type="image/jpeg" />
     <link rel="stylesheet" href="../assets/styles.css" />
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://sivabayyavarapu.com/research/tbivl-identity-verification.html",
+  "headline": "TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange",
+  "name": "TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange",
+  "abstract": "Secure agent-to-service context exchange requires strong guarantees that both the calling agent and the target service are authentic. Without such guarantees, systems remain vulnerable to impersonation, context interception, and privilege abuse. While prior work has primarily focused on prompt injection defenses, output filtering, and access control policies, the verification of entity authenticity at the moment of context exchange remains underexplored. Moreover, existing transport-layer mechanisms such as mutual TLS do not sufficiently bind application-layer requests to verified agent and service identities. In this paper, we introduce the Trust-Bounded Identity Verification Layer (TBIVL), a unified application-layer framework that enforces identity verification and request-scoped authorization prior to context exchange. TBIVL integrates agent attestation, service authenticity validation, and fine-grained authorization into a single decision layer, ensuring that only trusted interactions are permitted. We implement a prototype and evaluate it through both controlled experiments and large-scale simulations. In a controlled setting (five scenarios, 1,000 requests) and a broader simulation (100 agents, 50 services, including 10 spoofed entities, across 10,000 requests), TBIVL successfully rejected all malicious requests. Additional sensitivity analysis across varying malicious traffic ratios (5\u201350%) showed consistent resilience with no successful attacks observed. The system maintained a mean latency overhead of less than 0.04 ms per request. These results demonstrate that combining agent attestation, service validation, and scoped authorization at the application layer can effectively mitigate impersonation and spoofing attacks while introducing minimal performance overhead.",
+  "keywords": [
+    "agent identity",
+    "service authentication",
+    "request-scoped authorization",
+    "enterprise AI security",
+    "agent-to-service integration",
+    "attestation"
+  ],
+  "datePublished": "2026-04-21",
+  "author": [
     {
-      "@context": "https://schema.org",
-      "@type": "ScholarlyArticle",
-      "headline": "TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange",
-      "abstract": "A unified application-layer framework for agent attestation, service authenticity validation, and request-scoped authorization in enterprise AI systems.",
-      "keywords": ["enterprise AI security", "agent identity", "service authentication", "request-scoped authorization", "agent-to-service integration"],
-      "datePublished": "2026",
-      "author": [
-        { "@type": "Person", "name": "Siva Rama Krishna Varma Bayyavarapu", "url": "https://sivabayyavarapu.com/" },
-        { "@type": "Person", "name": "Srinivasateja Songa" },
-        { "@type": "Person", "name": "Siva Prasad Nandi" }
+      "@type": "Person",
+      "name": "Siva Rama Krishna Varma Bayyavarapu",
+      "url": "https://sivabayyavarapu.com/",
+      "sameAs": [
+        "https://orcid.org/0009-0003-7695-4492",
+        "https://scholar.google.com/citations?user=17U7u84AAAAJ&hl=en"
       ],
-      "publisher": { "@type": "Organization", "name": "IEEE" },
-      "isPartOf": { "@type": "CreativeWork", "name": "2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)" },
-      "identifier": "https://doi.org/10.1109/ICAISET66439.2026.11541308",
-      "url": "https://sivabayyavarapu.com/research/tbivl-identity-verification.html",
-      "sameAs": "https://ieeexplore.ieee.org/document/11541308"
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0003-7695-4492"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Srinivasateja Songa"
+    },
+    {
+      "@type": "Person",
+      "name": "Siva Prasad Nandi"
     }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "IEEE"
+  },
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)"
+  },
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "doi",
+      "value": "10.1109/ICAISET66439.2026.11541308"
+    }
+  ],
+  "url": "https://sivabayyavarapu.com/research/tbivl-identity-verification.html",
+  "mainEntityOfPage": "https://sivabayyavarapu.com/research/tbivl-identity-verification.html",
+  "sameAs": [
+    "https://doi.org/10.1109/ICAISET66439.2026.11541308",
+    "https://ieeexplore.ieee.org/document/11541308"
+  ],
+  "inLanguage": "en",
+  "creativeWorkStatus": "Published",
+  "pagination": "1-7"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://sivabayyavarapu.com/#person",
+  "name": "Siva Rama Krishna Varma Bayyavarapu",
+  "alternateName": "Siva Bayyavarapu",
+  "url": "https://sivabayyavarapu.com/",
+  "email": "siva.bayyavarapu@ieee.org",
+  "sameAs": [
+    "https://orcid.org/0009-0003-7695-4492",
+    "https://scholar.google.com/citations?user=17U7u84AAAAJ&hl=en"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ORCID",
+    "value": "0009-0003-7695-4492"
+  }
+}
     </script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
-      <article class="card publication-page">
-        <p class="blog-back"><a href="../index.html#publications">← Back to selected publications</a></p>
+      <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
+        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
         <p class="section-kicker">IEEE ICAISET 2026</p>
-        <h1>TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange</h1>
-        <p class="publication-byline">Siva Rama Krishna Varma Bayyavarapu · Srinivasateja Songa · Siva Prasad Nandi</p>
+        <p class="pub-status"><span class="status-badge status-published">Published</span> IEEE ICAISET 2026</p>
+        <h1 itemprop="headline">TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange</h1>
+        <p class="publication-byline" itemprop="author">Siva Rama Krishna Varma Bayyavarapu · Srinivasateja Songa · Siva Prasad Nandi</p>
+        <p class="publication-venue">2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET) · pp. 1-7 · 2026-04-21</p>
         <div class="paper-actions">
           <a class="btn btn-primary" href="https://doi.org/10.1109/ICAISET66439.2026.11541308" target="_blank" rel="noopener noreferrer">View official record</a>
           <a class="btn btn-secondary" href="citations/tbivl-identity-verification.bib" download>Download BibTeX</a>
         </div>
         <section>
           <h2>Abstract</h2>
-          <p>Secure agent-to-service context exchange requires strong guarantees that both the calling agent and the target service are authentic. Without such guarantees, systems remain vulnerable to impersonation, context interception, and privilege abuse. While prior work has primarily focused on prompt injection defenses, output filtering, and access control policies, the verification of entity authenticity at the moment of context exchange remains underexplored. Moreover, existing transport-layer mechanisms such as mutual TLS do not sufficiently bind application-layer requests to verified agent and service identities. In this paper, we introduce the Trust-Bounded Identity Verification Layer (TBIVL), a unified application-layer framework that enforces identity verification and request-scoped authorization prior to context exchange. TBIVL integrates agent attestation, service authenticity validation, and fine-grained authorization into a single decision layer, ensuring that only trusted interactions are permitted. We implement a prototype and evaluate it through both controlled experiments and large-scale simulations. In a controlled setting (five scenarios, 1,000 requests) and a broader simulation (100 agents, 50 services, including 10 spoofed entities, across 10,000 requests), TBIVL successfully rejected all malicious requests. Additional sensitivity analysis across varying malicious traffic ratios (5–50%) showed consistent resilience with no successful attacks observed. The system maintained a mean latency overhead of less than 0.04 ms per request. These results demonstrate that combining agent attestation, service validation, and scoped authorization at the application layer can effectively mitigate impersonation and spoofing attacks while introducing minimal performance overhead.</p>
+          <p itemprop="abstract">Secure agent-to-service context exchange requires strong guarantees that both the calling agent and the target service are authentic. Without such guarantees, systems remain vulnerable to impersonation, context interception, and privilege abuse. While prior work has primarily focused on prompt injection defenses, output filtering, and access control policies, the verification of entity authenticity at the moment of context exchange remains underexplored. Moreover, existing transport-layer mechanisms such as mutual TLS do not sufficiently bind application-layer requests to verified agent and service identities. In this paper, we introduce the Trust-Bounded Identity Verification Layer (TBIVL), a unified application-layer framework that enforces identity verification and request-scoped authorization prior to context exchange. TBIVL integrates agent attestation, service authenticity validation, and fine-grained authorization into a single decision layer, ensuring that only trusted interactions are permitted. We implement a prototype and evaluate it through both controlled experiments and large-scale simulations. In a controlled setting (five scenarios, 1,000 requests) and a broader simulation (100 agents, 50 services, including 10 spoofed entities, across 10,000 requests), TBIVL successfully rejected all malicious requests. Additional sensitivity analysis across varying malicious traffic ratios (5–50%) showed consistent resilience with no successful attacks observed. The system maintained a mean latency overhead of less than 0.04 ms per request. These results demonstrate that combining agent attestation, service validation, and scoped authorization at the application layer can effectively mitigate impersonation and spoofing attacks while introducing minimal performance overhead.</p>
         </section>
-        <section class="citation-panel">
-          <h2>Suggested citation</h2>
-          <p>S. R. K. V. Bayyavarapu, S. Songa, and S. P. Nandi, “TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange,” in <em>2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)</em>, 2026.</p>
-          <p class="doi-line">DOI: <a href="https://doi.org/10.1109/ICAISET66439.2026.11541308">10.1109/ICAISET66439.2026.11541308</a></p>
+        <section>
+          <h2>Research problem</h2>
+          <p>Agent-to-service context exchange remains vulnerable to impersonation and privilege abuse when authenticity is not verified at the application layer, and mutual TLS alone does not bind requests to verified agent/service identities.</p>
+        </section>
+        <section>
+          <h2>Technical contributions</h2>
+          <ul class="research-list">
+          <li>TBIVL application-layer framework combining agent attestation, service authenticity validation, and request-scoped authorization.</li>
+          <li>Prototype evaluation in controlled and large-scale spoofing simulations.</li>
+          <li>Sensitivity analysis across malicious traffic ratios with measured latency overhead.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Methodology</h2>
+          <p>Controlled experiments (five scenarios, 1,000 requests) and a broader simulation with 100 agents, 50 services including 10 spoofed entities, across 10,000 requests, plus sensitivity analysis over 5–50% malicious traffic.</p>
+        </section>
+        <section>
+          <h2>Experimental findings</h2>
+          <p>In the reported experiments, TBIVL rejected all malicious requests across evaluated settings and maintained mean latency overhead below 0.04 ms per request.</p>
+        </section>
+        <section>
+          <h2>Relevance to related research</h2>
+          <p>Complements prompt-injection defenses and policy engines by focusing on entity authenticity and request-scoped authorization at the moment of context exchange.</p>
+        </section>
+        <section>
+          <h2>Scope</h2>
+          <p>Prototype and simulation evaluation of application-layer identity verification for agent-to-service calls.</p>
+        </section>
+        <section>
+          <h2>Limitations</h2>
+          <p>Results depend on the simulated adversarial model and attestation assumptions. Broader deployment still requires integration with enterprise identity providers, key management, and audit systems.</p>
+        </section>
+        <section>
+          <h2>Keywords</h2>
+          <ul class="keyword-list">
+          <li>agent identity</li>
+          <li>service authentication</li>
+          <li>request-scoped authorization</li>
+          <li>enterprise AI security</li>
+          <li>agent-to-service integration</li>
+          <li>attestation</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Resources</h2>
+          <ul class="research-list">
+          <li><a href="https://doi.org/10.1109/ICAISET66439.2026.11541308" target="_blank" rel="noopener noreferrer">Official DOI record</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Related publications</h2>
+          <ul class="research-list">
+          <li><a href="policy-compliant-multi-agent-orchestration.html">Safe and Policy-Compliant Multi-Agent Orchestration for Enterprise AI</a> <span class="meta-pill">Published</span></li>
+          <li><a href="event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a> <span class="meta-pill">Published</span></li>
+          <li><a href="cloudnative-database-security.html">Multi-Layered Security Architecture for Cloudnative Databases- Design Patterns and Implementation</a> <span class="meta-pill">Published</span></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Related technical articles</h2>
+          <ul class="research-list">
+          <li>No related technical articles linked yet.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Research topics</h2>
+          <ul class="research-list">
+          <li><a href="topics/trustworthy-ai-agent-identity-governance.html">Trustworthy AI, Agent Identity, and Runtime Governance</a></li>
+          <li><a href="topics/asynchronous-ai-agents-mcp.html">Asynchronous AI Agents and Model Context Protocol</a></li>
+          </ul>
+        </section>
+        <section class="citation-panel" data-citation-panel>
+          <h2>Cite this work</h2>
+          <div class="citation-format" data-cite-format="ieee">
+            <h3>IEEE</h3>
+            <p data-cite-text>S. R. K. V. Bayyavarapu, S. Songa, and S. P. Nandi, &quot;TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange,&quot; in Proc. 2026 Int. Conf. Artificial Intelligence, Systems, and Emerging Technologies (ICAISET), 2026, pp. 1-7, doi: 10.1109/ICAISET66439.2026.11541308.</p>
+            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy IEEE</button>
+          </div>
+          <div class="citation-format" data-cite-format="apa">
+            <h3>APA</h3>
+            <p data-cite-text>Bayyavarapu, S. R. K. V., Songa, S., &amp; Nandi, S. P. (2026). TBIVL: A unified identity verification layer for secure agent-to-service context exchange. In 2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET) (pp. 1-7). IEEE. https://doi.org/10.1109/ICAISET66439.2026.11541308</p>
+            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy APA</button>
+          </div>
+          <div class="citation-format" data-cite-format="bibtex">
+            <h3>BibTeX</h3>
+            <pre class="bibtex-block" data-cite-text>@inproceedings{bayyavarapu2026tbivl,
+  author = {Bayyavarapu, Siva Rama Krishna Varma and Songa, Srinivasateja and Nandi, Siva Prasad},
+  title = {{TBIVL}: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange},
+  booktitle = {2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)},
+  year = {2026},
+  pages = {1--7},
+  publisher = {IEEE},
+  doi = {10.1109/ICAISET66439.2026.11541308},
+  url = {https://doi.org/10.1109/ICAISET66439.2026.11541308}
+}</pre>
+            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy BibTeX</button>
+          </div>
+          <p class="doi-line">DOI: <a href="https://doi.org/10.1109/ICAISET66439.2026.11541308" itemprop="sameAs">10.1109/ICAISET66439.2026.11541308</a></p>
         </section>
       </article>
     </main>
-    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../index.html">Home</a> · <a href="../blog/index.html">Writing</a></p></div></footer>
+    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../index.html">Home</a> · <a href="index.html">Research</a> · <a href="../blog/index.html">Writing</a></p></div></footer>
     <script src="../assets/site.js"></script>
   </body>
 </html>

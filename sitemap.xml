@@ -2,43 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sivabayyavarapu.com/</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://sivabayyavarapu.com/research/tbivl-identity-verification.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <loc>https://sivabayyavarapu.com/research/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sivabayyavarapu.com/research/service-health-engineering.html</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sivabayyavarapu.com/research/event-correlated-mcp-agents.html</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sivabayyavarapu.com/research/sla-aware-incident-routing.html</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://sivabayyavarapu.com/research/llmdebug-microservices-root-cause-analysis.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <loc>https://sivabayyavarapu.com/research/tbivl-identity-verification.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sivabayyavarapu.com/research/policy-compliant-multi-agent-orchestration.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sivabayyavarapu.com/research/feature-platform-reliability.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sivabayyavarapu.com/research/llmdebug-microservices-root-cause-analysis.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sivabayyavarapu.com/research/cloudnative-database-security.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sivabayyavarapu.com/research/self-supervised-software-defects.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sivabayyavarapu.com/research/sla-aware-scheduling.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sivabayyavarapu.com/research/adaptive-llm-inference-routing.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sivabayyavarapu.com/research/distributed-adaptive-speculative-decoding.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sivabayyavarapu.com/research/aintma-agentic-test-management.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sivabayyavarapu.com/research/autonomous-web-execution-agents.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sivabayyavarapu.com/research/topics/asynchronous-ai-agents-mcp.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sivabayyavarapu.com/research/topics/distributed-systems-reliability-aiops.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sivabayyavarapu.com/research/topics/trustworthy-ai-agent-identity-governance.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sivabayyavarapu.com/research/topics/multi-tenant-cloud-orchestration.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sivabayyavarapu.com/blog/</loc>
@@ -51,5 +91,9 @@
   <url>
     <loc>https://sivabayyavarapu.com/blog/enterprise-saas-integrations.html</loc>
     <lastmod>2026-08-15</lastmod>
+  </url>
+  <url>
+    <loc>https://sivabayyavarapu.com/llms.txt</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>

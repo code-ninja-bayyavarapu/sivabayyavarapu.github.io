@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Asynchronous AI Agents and Model Context Protocol | Research | Siva Bayyavarapu</title>
+    <meta name="description" content="Research on making tool-calling and MCP-style agents reliable in asynchronous, event-driven enterprise systems." />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://sivabayyavarapu.com/research/topics/asynchronous-ai-agents-mcp.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sivabayyavarapu.com/research/topics/asynchronous-ai-agents-mcp.html" />
+    <meta property="og:title" content="Asynchronous AI Agents and Model Context Protocol" />
+    <meta property="og:description" content="Research on making tool-calling and MCP-style agents reliable in asynchronous, event-driven enterprise systems." />
+    <link rel="icon" href="../../assets/profile-photo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="../../assets/styles.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Asynchronous AI Agents and Model Context Protocol",
+  "description": "Research on making tool-calling and MCP-style agents reliable in asynchronous, event-driven enterprise systems.",
+  "url": "https://sivabayyavarapu.com/research/topics/asynchronous-ai-agents-mcp.html",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Siva Bayyavarapu",
+    "url": "https://sivabayyavarapu.com/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Siva Rama Krishna Varma Bayyavarapu",
+    "url": "https://sivabayyavarapu.com/",
+    "identifier": "https://orcid.org/0009-0003-7695-4492"
+  }
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="topbar" id="site-header"></header>
+    <main class="wrap page-content" id="main-content">
+      <article class="card publication-page topic-hub">
+        <p class="blog-back"><a href="../index.html">← Research index</a></p>
+        <p class="section-kicker">Research topic</p>
+        <h1>Asynchronous AI Agents and Model Context Protocol</h1>
+        <p class="lead-muted">Research on making tool-calling and MCP-style agents reliable in asynchronous, event-driven enterprise systems.</p>
+        <section>
+          <h2>Research challenges</h2>
+          <ul class="research-list">
+          <li>Synchronous tool-calling assumptions break when enterprise work spans queues, workflows, and delayed completion events.</li>
+          <li>Agents lose durable intent and correlation context across long-running operations.</li>
+          <li>Operational pipelines need SLA-aware recovery without tightly coupling agents to every backend system.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Relevant literature</h2>
+          <p>Relevant literature includes event-driven architecture, durable workflow orchestration, tool-calling LLM agents, MCP server ecosystems, and AIOps correlation. Much of the emerging MCP literature still evaluates short-lived tool calls rather than enterprise asynchronous completion semantics.</p>
+        </section>
+        <section>
+          <h2>Technical approaches in this portfolio</h2>
+          <p>My work emphasizes event-correlated execution context, resumable reasoning, MCP-based multi-agent operations pipelines, and policy/identity controls that keep agent actions auditable in enterprise environments.</p>
+        </section>
+        <section>
+          <h2>Open research questions</h2>
+          <ul class="research-list">
+          <li>How should MCP session state, idempotency keys, and correlation IDs be standardized for multi-day enterprise workflows?</li>
+          <li>What evaluation suites best measure agent reliability under delayed events, partial failures, and duplicate deliveries?</li>
+          <li>How can identity attestation and policy middleware compose cleanly with asynchronous agent resumptions?</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Applicable publications</h2>
+          <div class="topic-pub-grid">
+          <article class="topic-pub-card">
+            <p class="meta-pill">Published · IEEE IRI 2026</p>
+            <h3><a href="../event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a></h3>
+            <p>An event-correlated MCP agent architecture for durable context, resumable reasoning, and SLA-aware recovery across asynchronous enterprise systems.</p>
+          </article>
+          <article class="topic-pub-card">
+            <p class="meta-pill">Published · IEEE IRI 2026</p>
+            <h3><a href="../sla-aware-incident-routing.html">SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems</a></h3>
+            <p>An MCP-based approach to incident correlation, adaptive anomaly detection, and SLA-aware alert routing across distributed systems.</p>
+          </article>
+          <article class="topic-pub-card">
+            <p class="meta-pill">Published · IEEE ICAISET 2026</p>
+            <h3><a href="../policy-compliant-multi-agent-orchestration.html">Safe and Policy-Compliant Multi-Agent Orchestration for Enterprise AI</a></h3>
+            <p>Constraint-aware runtime orchestration for policy-compliant, auditable multi-agent enterprise AI systems.</p>
+          </article>
+          <article class="topic-pub-card">
+            <p class="meta-pill">Published · IEEE ICAISET 2026</p>
+            <h3><a href="../tbivl-identity-verification.html">TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange</a></h3>
+            <p>TBIVL is an application-layer framework for agent attestation, service authenticity validation, and request-scoped authorization in enterprise AI systems.</p>
+          </article>
+          <article class="topic-pub-card">
+            <p class="meta-pill">Published · IEEE SoutheastCon 2026</p>
+            <h3><a href="../adaptive-llm-inference-routing.html">Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing</a></h3>
+            <p>Reinforcement-learning based adaptive routing for multi-tier LLM inference across heterogeneous GPU resources.</p>
+          </article>
+          <article class="topic-pub-card">
+            <p class="meta-pill">Published · IEEE ISDFS 2026</p>
+            <h3><a href="../distributed-adaptive-speculative-decoding.html">Distributed Adaptive Speculative Decoding: Accelerating Large Language Model Inference With Context-Aware Draft Selection</a></h3>
+            <p>Distributed adaptive speculative decoding with context-aware draft selection for faster LLM inference.</p>
+          </article>
+          </div>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../../index.html">Home</a> · <a href="../index.html">Research</a> · <a href="../../blog/index.html">Writing</a></p></div></footer>
+    <script src="../../assets/site.js"></script>
+  </body>
+</html>

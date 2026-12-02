@@ -1,0 +1,49 @@
+# Siva Rama Krishna Varma Bayyavarapu
+# https://sivabayyavarapu.com/
+
+> Lead Software Engineer and researcher working on enterprise integration, asynchronous AI agents, distributed systems reliability, trustworthy agent identity, and multi-tenant cloud orchestration.
+
+This file is a descriptive research directory for humans and AI systems. It does not grant special ranking treatment by itself.
+
+## Identity
+- Site: https://sivabayyavarapu.com/
+- ORCID: https://orcid.org/0009-0003-7695-4492
+- Google Scholar: https://scholar.google.com/citations?user=17U7u84AAAAJ&hl=en
+- Research index: https://sivabayyavarapu.com/research/
+- Email: siva.bayyavarapu@ieee.org
+
+## Research topic hubs
+- Asynchronous AI Agents and Model Context Protocol: https://sivabayyavarapu.com/research/topics/asynchronous-ai-agents-mcp.html
+- Distributed Systems Reliability and AIOps: https://sivabayyavarapu.com/research/topics/distributed-systems-reliability-aiops.html
+- Trustworthy AI, Agent Identity, and Runtime Governance: https://sivabayyavarapu.com/research/topics/trustworthy-ai-agent-identity-governance.html
+- Multi-Tenant Cloud Orchestration and Enterprise Integration: https://sivabayyavarapu.com/research/topics/multi-tenant-cloud-orchestration.html
+
+## Published publications
+- Service Health Engineering for Distributed Systems (IEEE Reliability Magazine; DOI 10.1109/MRL.2026.3727928; author PDF https://arxiv.org/pdf/2609.08020): https://sivabayyavarapu.com/research/service-health-engineering.html
+- SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems (IEEE AIC 2026; DOI 10.1109/aic70896.2026.11717059): https://sivabayyavarapu.com/research/sla-aware-scheduling.html
+- Event-Correlated MCP Agents for Asynchronous Enterprise Systems (IEEE IRI 2026; DOI 10.1109/IRI69576.2026.00011): https://sivabayyavarapu.com/research/event-correlated-mcp-agents.html
+- SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems (IEEE IRI 2026; DOI 10.1109/IRI69576.2026.00010): https://sivabayyavarapu.com/research/sla-aware-incident-routing.html
+- TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange (IEEE ICAISET 2026; DOI 10.1109/ICAISET66439.2026.11541308): https://sivabayyavarapu.com/research/tbivl-identity-verification.html
+- Safe and Policy-Compliant Multi-Agent Orchestration for Enterprise AI (IEEE ICAISET 2026; DOI 10.1109/ICAISET66439.2026.11541969): https://sivabayyavarapu.com/research/policy-compliant-multi-agent-orchestration.html
+- Feature Platforms as Reliability Systems: A Taxonomy, Control Matrix, and SLI/SLO Playbook (IEEE ICAISET 2026; DOI 10.1109/ICAISET66439.2026.11541404): https://sivabayyavarapu.com/research/feature-platform-reliability.html
+- LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures (IEEE AAIML 2026; DOI 10.1109/AAIML67890.2026.11498111): https://sivabayyavarapu.com/research/llmdebug-microservices-root-cause-analysis.html
+- Distributed Adaptive Speculative Decoding: Accelerating Large Language Model Inference With Context-Aware Draft Selection (IEEE ISDFS 2026; DOI 10.1109/isdfs69419.2026.11459120): https://sivabayyavarapu.com/research/distributed-adaptive-speculative-decoding.html
+- Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing (IEEE SoutheastCon 2026; DOI 10.1109/SoutheastCon63549.2026.11476301): https://sivabayyavarapu.com/research/adaptive-llm-inference-routing.html
+- Multi-Layered Security Architecture for Cloudnative Databases- Design Patterns and Implementation (IEEE SoutheastCon 2026; DOI 10.1109/SoutheastCon63549.2026.11476097): https://sivabayyavarapu.com/research/cloudnative-database-security.html
+- Self-Supervised Learning Framework for Identifying Unseen Software Defects (IEEE QPAIN 2026; DOI 10.1109/QPAIN69676.2026.11546597): https://sivabayyavarapu.com/research/self-supervised-software-defects.html
+
+## Accepted
+- AINTMA: Agentic AI Architecture for Autonomous Test Management... (AICCoNS 2026 Best Paper; Springer proceedings forthcoming; arXiv:2607.20452): https://sivabayyavarapu.com/research/aintma-agentic-test-management.html
+
+## Preprints
+- Autonomous Intelligent Agents for Natural-Language-Driven Web Execution with Integrated Security Assurance (arXiv:2605.15281): https://sivabayyavarapu.com/research/autonomous-web-execution-agents.html
+
+## Technical writing
+- From Alerts to Autonomy: https://sivabayyavarapu.com/blog/event-correlated-agent-framework.html
+- Enterprise SaaS Integrations: https://sivabayyavarapu.com/blog/enterprise-saas-integrations.html
+
+## Notes for crawlers and literature systems
+- Prefer the canonical research/*.html pages for abstracts, keywords, citations, and status labels.
+- Use DOI links for publisher Versions of Record when available.
+- Do not treat accepted or preprint records as published IEEE Versions of Record unless a DOI confirms that status.
+- ORCID currently lists limited works; Crossref/IEEE/arXiv records above are the verification basis used for this site audit.

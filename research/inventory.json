@@ -1,0 +1,139 @@
+{
+  "generated": "2026-12-02",
+  "publications": [
+    {
+      "slug": "service-health-engineering",
+      "title": "Service Health Engineering for Distributed Systems",
+      "status": "Published",
+      "doi": "10.1109/MRL.2026.3727928",
+      "url": "https://sivabayyavarapu.com/research/service-health-engineering.html",
+      "pdf": "https://arxiv.org/pdf/2609.08020"
+    },
+    {
+      "slug": "event-correlated-mcp-agents",
+      "title": "Event-Correlated MCP Agents for Asynchronous Enterprise Systems",
+      "status": "Published",
+      "doi": "10.1109/IRI69576.2026.00011",
+      "url": "https://sivabayyavarapu.com/research/event-correlated-mcp-agents.html",
+      "pdf": null
+    },
+    {
+      "slug": "sla-aware-incident-routing",
+      "title": "SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems",
+      "status": "Published",
+      "doi": "10.1109/IRI69576.2026.00010",
+      "url": "https://sivabayyavarapu.com/research/sla-aware-incident-routing.html",
+      "pdf": null
+    },
+    {
+      "slug": "tbivl-identity-verification",
+      "title": "TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange",
+      "status": "Published",
+      "doi": "10.1109/ICAISET66439.2026.11541308",
+      "url": "https://sivabayyavarapu.com/research/tbivl-identity-verification.html",
+      "pdf": null
+    },
+    {
+      "slug": "policy-compliant-multi-agent-orchestration",
+      "title": "Safe and Policy-Compliant Multi-Agent Orchestration for Enterprise AI",
+      "status": "Published",
+      "doi": "10.1109/ICAISET66439.2026.11541969",
+      "url": "https://sivabayyavarapu.com/research/policy-compliant-multi-agent-orchestration.html",
+      "pdf": null
+    },
+    {
+      "slug": "feature-platform-reliability",
+      "title": "Feature Platforms as Reliability Systems: A Taxonomy, Control Matrix, and SLI/SLO Playbook",
+      "status": "Published",
+      "doi": "10.1109/ICAISET66439.2026.11541404",
+      "url": "https://sivabayyavarapu.com/research/feature-platform-reliability.html",
+      "pdf": null
+    },
+    {
+      "slug": "llmdebug-microservices-root-cause-analysis",
+      "title": "LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures",
+      "status": "Published",
+      "doi": "10.1109/AAIML67890.2026.11498111",
+      "url": "https://sivabayyavarapu.com/research/llmdebug-microservices-root-cause-analysis.html",
+      "pdf": null
+    },
+    {
+      "slug": "cloudnative-database-security",
+      "title": "Multi-Layered Security Architecture for Cloudnative Databases- Design Patterns and Implementation",
+      "status": "Published",
+      "doi": "10.1109/SoutheastCon63549.2026.11476097",
+      "url": "https://sivabayyavarapu.com/research/cloudnative-database-security.html",
+      "pdf": null
+    },
+    {
+      "slug": "self-supervised-software-defects",
+      "title": "Self-Supervised Learning Framework for Identifying Unseen Software Defects",
+      "status": "Published",
+      "doi": "10.1109/QPAIN69676.2026.11546597",
+      "url": "https://sivabayyavarapu.com/research/self-supervised-software-defects.html",
+      "pdf": null
+    },
+    {
+      "slug": "sla-aware-scheduling",
+      "title": "SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems",
+      "status": "Published",
+      "doi": "10.1109/aic70896.2026.11717059",
+      "url": "https://sivabayyavarapu.com/research/sla-aware-scheduling.html",
+      "pdf": null
+    },
+    {
+      "slug": "adaptive-llm-inference-routing",
+      "title": "Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing",
+      "status": "Published",
+      "doi": "10.1109/SoutheastCon63549.2026.11476301",
+      "url": "https://sivabayyavarapu.com/research/adaptive-llm-inference-routing.html",
+      "pdf": null
+    },
+    {
+      "slug": "distributed-adaptive-speculative-decoding",
+      "title": "Distributed Adaptive Speculative Decoding: Accelerating Large Language Model Inference With Context-Aware Draft Selection",
+      "status": "Published",
+      "doi": "10.1109/isdfs69419.2026.11459120",
+      "url": "https://sivabayyavarapu.com/research/distributed-adaptive-speculative-decoding.html",
+      "pdf": null
+    },
+    {
+      "slug": "aintma-agentic-test-management",
+      "title": "AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics",
+      "status": "Accepted",
+      "doi": "10.48550/arXiv.2607.20452",
+      "url": "https://sivabayyavarapu.com/research/aintma-agentic-test-management.html",
+      "pdf": "https://arxiv.org/pdf/2607.20452"
+    },
+    {
+      "slug": "autonomous-web-execution-agents",
+      "title": "Autonomous Intelligent Agents for Natural-Language-Driven Web Execution with Integrated Security Assurance",
+      "status": "Preprint",
+      "doi": "10.48550/arXiv.2605.15281",
+      "url": "https://sivabayyavarapu.com/research/autonomous-web-execution-agents.html",
+      "pdf": "https://arxiv.org/pdf/2605.15281"
+    }
+  ],
+  "topics": [
+    {
+      "slug": "asynchronous-ai-agents-mcp",
+      "title": "Asynchronous AI Agents and Model Context Protocol",
+      "url": "https://sivabayyavarapu.com/research/topics/asynchronous-ai-agents-mcp.html"
+    },
+    {
+      "slug": "distributed-systems-reliability-aiops",
+      "title": "Distributed Systems Reliability and AIOps",
+      "url": "https://sivabayyavarapu.com/research/topics/distributed-systems-reliability-aiops.html"
+    },
+    {
+      "slug": "trustworthy-ai-agent-identity-governance",
+      "title": "Trustworthy AI, Agent Identity, and Runtime Governance",
+      "url": "https://sivabayyavarapu.com/research/topics/trustworthy-ai-agent-identity-governance.html"
+    },
+    {
+      "slug": "multi-tenant-cloud-orchestration",
+      "title": "Multi-Tenant Cloud Orchestration and Enterprise Integration",
+      "url": "https://sivabayyavarapu.com/research/topics/multi-tenant-cloud-orchestration.html"
+    }
+  ]
+}

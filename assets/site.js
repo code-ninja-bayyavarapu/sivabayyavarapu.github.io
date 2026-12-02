@@ -1,7 +1,9 @@
 /** Shared navigation, theme, and accessible disclosure state. */
 (function () {
   var path = window.location.pathname || "";
-  var base = path.indexOf("/blog/") !== -1 || path.indexOf("/research/") !== -1 ? "../" : "";
+  var base = "";
+  if (path.indexOf("/research/topics/") !== -1) base = "../../";
+  else if (path.indexOf("/blog/") !== -1 || path.indexOf("/research/") !== -1) base = "../";
 
   function initNav() {
     var nav = document.querySelector(".main-nav");
@@ -52,24 +54,23 @@
 
 
   function initCitationCopy() {
-    var actions = document.querySelector(".paper-actions");
-    var citation = document.querySelector(".citation-panel > p");
-    if (!actions || !citation || !navigator.clipboard) return;
+    var panel = document.querySelector("[data-citation-panel]");
+    if (!panel || !navigator.clipboard) return;
 
-    var button = document.createElement("button");
-    button.className = "btn btn-secondary copy-citation";
-    button.type = "button";
-    button.textContent = "Copy citation";
-    actions.appendChild(button);
-
-    button.addEventListener("click", function () {
-      navigator.clipboard.writeText(citation.textContent.trim()).then(function () {
-        button.textContent = "Citation copied";
-        window.setTimeout(function () {
-          button.textContent = "Copy citation";
-        }, 1800);
-      }).catch(function () {
-        button.textContent = "Copy unavailable";
+    panel.querySelectorAll("[data-copy-cite]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var block = button.closest("[data-cite-format]");
+        var textNode = block ? block.querySelector("[data-cite-text]") : null;
+        if (!textNode) return;
+        var label = button.textContent;
+        navigator.clipboard.writeText(textNode.textContent.trim()).then(function () {
+          button.textContent = "Copied";
+          window.setTimeout(function () {
+            button.textContent = label;
+          }, 1800);
+        }).catch(function () {
+          button.textContent = "Copy unavailable";
+        });
       });
     });
   }

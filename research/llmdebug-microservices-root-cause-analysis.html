@@ -3,8 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>LLMDebug: Root Cause Analysis for Microservices | Siva Bayyavarapu</title>
+    <title>LLMDebug for Microservices Root Cause Analysis | Siva Bayyavarapu</title>
     <meta name="description" content="LLMDebug applies prompt-engineered language models, retrieval, and multi-agent analysis to root-cause diagnosis in distributed microservices." />
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
     <link rel="canonical" href="https://sivabayyavarapu.com/research/llmdebug-microservices-root-cause-analysis.html" />
     <meta name="citation_title" content="LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures" />
     <meta name="citation_author" content="Tejas Pravinbhai Patel" />
@@ -13,67 +14,245 @@
     <meta name="citation_author" content="Rajesh Purushothaman" />
     <meta name="citation_author" content="Gajendra Babu Thokala" />
     <meta name="citation_author" content="Viswanathan Ranganathan" />
-    <meta name="citation_publication_date" content="2026" />
+    <meta name="citation_publication_date" content="2026/03/20" />
     <meta name="citation_conference_title" content="2026 International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML)" />
     <meta name="citation_doi" content="10.1109/AAIML67890.2026.11498111" />
     <meta name="citation_publisher" content="IEEE" />
     <meta name="citation_language" content="en" />
+    <meta name="citation_abstract_html_url" content="https://sivabayyavarapu.com/research/llmdebug-microservices-root-cause-analysis.html" />
+    <meta name="citation_firstpage" content="373" />
+    <meta name="citation_lastpage" content="380" />
+    <meta name="keywords" content="microservices, root cause analysis, large language models, retrieval-augmented generation, AIOps, prompt engineering" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://sivabayyavarapu.com/research/llmdebug-microservices-root-cause-analysis.html" />
-    <meta property="og:title" content="LLMDebug: Root Cause Analysis for Microservices" />
-    <meta property="og:description" content="Automated root-cause analysis across distributed microservices using prompt-engineered language models." />
+    <meta property="og:title" content="LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures" />
+    <meta property="og:description" content="LLMDebug applies prompt-engineered language models, retrieval, and multi-agent analysis to root-cause diagnosis in distributed microservices." />
     <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="LLMDebug for Microservices Root Cause Analysis" />
+    <meta name="twitter:description" content="LLMDebug applies prompt-engineered language models, retrieval, and multi-agent analysis to root-cause diagnosis in distributed microservices." />
     <link rel="icon" href="../assets/profile-photo.jpg" type="image/jpeg" />
     <link rel="stylesheet" href="../assets/styles.css" />
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://sivabayyavarapu.com/research/llmdebug-microservices-root-cause-analysis.html",
+  "headline": "LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures",
+  "name": "LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures",
+  "abstract": "Debugging failures in modern microservices architectures presents significant challenges due to distributed execution, complex inter-service dependencies, and massive log volumes. Traditional rule-based approaches struggle with novel failure patterns and require extensive manual expertise. This paper introduces LLMDebug, a framework leveraging prompt-engineered Large Language Models (LLMs) for automated root cause analysis in distributed systems. We propose a multi-stage prompting strategy that combines chain-of-thought reasoning, retrieval-augmented generation (RAG), and multi-agent collaboration to diagnose failures across microservices. The framework achieves 89.3% accuracy (95% CI: 87.9\u201390.7%) in identifying root causes across 12 common failure scenarios, reducing mean time to resolution (MTTR) by 68% compared with traditional monitoring tools. Evaluation on a microservices testbed with eight services demonstrates that LLMDebug outperforms baselines including DeepLog, LogRobust, and MicroRCA by 12.9\u201331 percentage points. Ablation studies examine the contribution of each prompting strategy, and the implementation, datasets, and evaluation framework support reproducibility.",
+  "keywords": [
+    "microservices",
+    "root cause analysis",
+    "large language models",
+    "retrieval-augmented generation",
+    "AIOps",
+    "prompt engineering"
+  ],
+  "datePublished": "2026-03-20",
+  "author": [
     {
-      "@context": "https://schema.org",
-      "@type": "ScholarlyArticle",
-      "headline": "LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures",
-      "abstract": "A prompt-engineered large language model framework using retrieval and multi-agent analysis for automated root-cause diagnosis in distributed microservices.",
-      "keywords": ["microservices", "root cause analysis", "large language models", "distributed systems", "AIOps"],
-      "datePublished": "2026",
-      "author": [
-        { "@type": "Person", "name": "Tejas Pravinbhai Patel" },
-        { "@type": "Person", "name": "Siva Rama Krishna Varma Bayyavarapu", "url": "https://sivabayyavarapu.com/" },
-        { "@type": "Person", "name": "Vinay Soni" },
-        { "@type": "Person", "name": "Rajesh Purushothaman" },
-        { "@type": "Person", "name": "Gajendra Babu Thokala" },
-        { "@type": "Person", "name": "Viswanathan Ranganathan" }
+      "@type": "Person",
+      "name": "Tejas Pravinbhai Patel"
+    },
+    {
+      "@type": "Person",
+      "name": "Siva Rama Krishna Varma Bayyavarapu",
+      "url": "https://sivabayyavarapu.com/",
+      "sameAs": [
+        "https://orcid.org/0009-0003-7695-4492",
+        "https://scholar.google.com/citations?user=17U7u84AAAAJ&hl=en"
       ],
-      "publisher": { "@type": "Organization", "name": "IEEE" },
-      "isPartOf": { "@type": "CreativeWork", "name": "2026 International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML)" },
-      "identifier": "https://doi.org/10.1109/AAIML67890.2026.11498111",
-      "url": "https://sivabayyavarapu.com/research/llmdebug-microservices-root-cause-analysis.html",
-      "sameAs": "https://ieeexplore.ieee.org/document/11498111"
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0003-7695-4492"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Vinay Soni"
+    },
+    {
+      "@type": "Person",
+      "name": "Rajesh Purushothaman"
+    },
+    {
+      "@type": "Person",
+      "name": "Gajendra Babu Thokala"
+    },
+    {
+      "@type": "Person",
+      "name": "Viswanathan Ranganathan"
     }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "IEEE"
+  },
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "2026 International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML)"
+  },
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "doi",
+      "value": "10.1109/AAIML67890.2026.11498111"
+    }
+  ],
+  "url": "https://sivabayyavarapu.com/research/llmdebug-microservices-root-cause-analysis.html",
+  "mainEntityOfPage": "https://sivabayyavarapu.com/research/llmdebug-microservices-root-cause-analysis.html",
+  "sameAs": [
+    "https://doi.org/10.1109/AAIML67890.2026.11498111",
+    "https://ieeexplore.ieee.org/document/11498111"
+  ],
+  "inLanguage": "en",
+  "creativeWorkStatus": "Published",
+  "pagination": "373-380"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://sivabayyavarapu.com/#person",
+  "name": "Siva Rama Krishna Varma Bayyavarapu",
+  "alternateName": "Siva Bayyavarapu",
+  "url": "https://sivabayyavarapu.com/",
+  "email": "siva.bayyavarapu@ieee.org",
+  "sameAs": [
+    "https://orcid.org/0009-0003-7695-4492",
+    "https://scholar.google.com/citations?user=17U7u84AAAAJ&hl=en"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ORCID",
+    "value": "0009-0003-7695-4492"
+  }
+}
     </script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
-      <article class="card publication-page">
-        <p class="blog-back"><a href="../index.html#publications">← Back to selected publications</a></p>
+      <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
+        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
         <p class="section-kicker">IEEE AAIML 2026</p>
-        <h1>LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</h1>
-        <p class="publication-byline">Tejas Pravinbhai Patel · Siva Rama Krishna Varma Bayyavarapu · Vinay Soni · Rajesh Purushothaman · Gajendra Babu Thokala · Viswanathan Ranganathan</p>
+        <p class="pub-status"><span class="status-badge status-published">Published</span> IEEE AAIML 2026</p>
+        <h1 itemprop="headline">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</h1>
+        <p class="publication-byline" itemprop="author">Tejas Pravinbhai Patel · Siva Rama Krishna Varma Bayyavarapu · Vinay Soni · Rajesh Purushothaman · Gajendra Babu Thokala · Viswanathan Ranganathan</p>
+        <p class="publication-venue">2026 International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML) · pp. 373-380 · 2026-03-20</p>
         <div class="paper-actions">
           <a class="btn btn-primary" href="https://doi.org/10.1109/AAIML67890.2026.11498111" target="_blank" rel="noopener noreferrer">View official record</a>
           <a class="btn btn-secondary" href="citations/llmdebug-microservices-root-cause-analysis.bib" download>Download BibTeX</a>
         </div>
         <section>
           <h2>Abstract</h2>
-          <p>Debugging failures in modern microservices architectures presents significant challenges due to distributed execution, complex inter-service dependencies, and massive log volumes. Traditional rule-based approaches struggle with novel failure patterns and require extensive manual expertise. This paper introduces LLMDebug, a framework leveraging prompt-engineered Large Language Models (LLMs) for automated root cause analysis in distributed systems. We propose a multi-stage prompting strategy that combines chain-of-thought reasoning, retrieval-augmented generation (RAG), and multi-agent collaboration to diagnose failures across microservices. The framework achieves 89.3% accuracy (95% CI: 87.9–90.7%) in identifying root causes across 12 common failure scenarios, reducing mean time to resolution (MTTR) by 68% compared with traditional monitoring tools. Evaluation on a microservices testbed with eight services demonstrates that LLMDebug outperforms baselines including DeepLog, LogRobust, and MicroRCA by 12.9–31 percentage points. Ablation studies examine the contribution of each prompting strategy, and the implementation, datasets, and evaluation framework support reproducibility.</p>
+          <p itemprop="abstract">Debugging failures in modern microservices architectures presents significant challenges due to distributed execution, complex inter-service dependencies, and massive log volumes. Traditional rule-based approaches struggle with novel failure patterns and require extensive manual expertise. This paper introduces LLMDebug, a framework leveraging prompt-engineered Large Language Models (LLMs) for automated root cause analysis in distributed systems. We propose a multi-stage prompting strategy that combines chain-of-thought reasoning, retrieval-augmented generation (RAG), and multi-agent collaboration to diagnose failures across microservices. The framework achieves 89.3% accuracy (95% CI: 87.9–90.7%) in identifying root causes across 12 common failure scenarios, reducing mean time to resolution (MTTR) by 68% compared with traditional monitoring tools. Evaluation on a microservices testbed with eight services demonstrates that LLMDebug outperforms baselines including DeepLog, LogRobust, and MicroRCA by 12.9–31 percentage points. Ablation studies examine the contribution of each prompting strategy, and the implementation, datasets, and evaluation framework support reproducibility.</p>
         </section>
-        <section class="citation-panel">
-          <h2>Suggested citation</h2>
-          <p>T. P. Patel, S. R. K. V. Bayyavarapu, V. Soni, R. Purushothaman, G. B. Thokala, and V. Ranganathan, “LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures,” in <em>2026 International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML)</em>, 2026.</p>
-          <p class="doi-line">DOI: <a href="https://doi.org/10.1109/AAIML67890.2026.11498111">10.1109/AAIML67890.2026.11498111</a></p>
+        <section>
+          <h2>Research problem</h2>
+          <p>Microservices failures are hard to diagnose because of distributed execution, dependency complexity, and high log volume; rule-based methods struggle with novel failure patterns.</p>
+        </section>
+        <section>
+          <h2>Technical contributions</h2>
+          <ul class="research-list">
+          <li>LLMDebug multi-stage prompting framework combining chain-of-thought, RAG, and multi-agent collaboration.</li>
+          <li>Evaluation across 12 common failure scenarios on an eight-service testbed.</li>
+          <li>Ablation analysis of prompting strategy contributions and a reproducibility-oriented implementation/dataset release statement.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Methodology</h2>
+          <p>Prompt-engineered LLM diagnosis evaluated on a realistic microservices testbed with eight services and 12 common failure scenarios, including baseline comparisons and ablations.</p>
+        </section>
+        <section>
+          <h2>Experimental findings</h2>
+          <p>Reported accuracy is 89.3% (95% CI 87.9–90.7%) with a 68% MTTR reduction versus traditional monitoring tools, and 12.9–31 percentage-point gains over DeepLog, LogRobust, and MicroRCA under the paper&#x27;s evaluation.</p>
+        </section>
+        <section>
+          <h2>Relevance to related research</h2>
+          <p>Builds on log-based anomaly detection and microservices RCA systems while shifting diagnosis toward prompt-engineered LLM agents with retrieval support.</p>
+        </section>
+        <section>
+          <h2>Scope</h2>
+          <p>Testbed evaluation over defined failure scenarios rather than open-world production incident corpora across many organizations.</p>
+        </section>
+        <section>
+          <h2>Limitations</h2>
+          <p>Accuracy depends on the evaluated failure set, retrieval corpus quality, and model prompting. Public code/dataset links were not attached to the site record at audit time even though the paper states a reproducibility release intent.</p>
+        </section>
+        <section>
+          <h2>Keywords</h2>
+          <ul class="keyword-list">
+          <li>microservices</li>
+          <li>root cause analysis</li>
+          <li>large language models</li>
+          <li>retrieval-augmented generation</li>
+          <li>AIOps</li>
+          <li>prompt engineering</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Resources</h2>
+          <ul class="research-list">
+          <li><a href="https://doi.org/10.1109/AAIML67890.2026.11498111" target="_blank" rel="noopener noreferrer">Official DOI record</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Related publications</h2>
+          <ul class="research-list">
+          <li><a href="sla-aware-incident-routing.html">SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems</a> <span class="meta-pill">Published</span></li>
+          <li><a href="service-health-engineering.html">Service Health Engineering for Distributed Systems</a> <span class="meta-pill">Published</span></li>
+          <li><a href="self-supervised-software-defects.html">Self-Supervised Learning Framework for Identifying Unseen Software Defects</a> <span class="meta-pill">Published</span></li>
+          <li><a href="feature-platform-reliability.html">Feature Platforms as Reliability Systems: A Taxonomy, Control Matrix, and SLI/SLO Playbook</a> <span class="meta-pill">Published</span></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Related technical articles</h2>
+          <ul class="research-list">
+          <li><a href="../blog/event-correlated-agent-framework.html">From Alerts to Autonomy: Event-Correlated Agent Frameworks</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Research topics</h2>
+          <ul class="research-list">
+          <li><a href="topics/distributed-systems-reliability-aiops.html">Distributed Systems Reliability and AIOps</a></li>
+          <li><a href="topics/asynchronous-ai-agents-mcp.html">Asynchronous AI Agents and Model Context Protocol</a></li>
+          </ul>
+        </section>
+        <section class="citation-panel" data-citation-panel>
+          <h2>Cite this work</h2>
+          <div class="citation-format" data-cite-format="ieee">
+            <h3>IEEE</h3>
+            <p data-cite-text>T. P. Patel, S. R. K. V. Bayyavarapu, V. Soni, R. Purushothaman, G. B. Thokala, and V. Ranganathan, &quot;LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures,&quot; in Proc. 2026 Int. Conf. Advances in Artificial Intelligence and Machine Learning (AAIML), 2026, pp. 373-380, doi: 10.1109/AAIML67890.2026.11498111.</p>
+            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy IEEE</button>
+          </div>
+          <div class="citation-format" data-cite-format="apa">
+            <h3>APA</h3>
+            <p data-cite-text>Patel, T. P., Bayyavarapu, S. R. K. V., Soni, V., Purushothaman, R., Thokala, G. B., &amp; Ranganathan, V. (2026). LLMDebug: Prompt-engineered large language models for automated root cause analysis in microservices architectures. In 2026 International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML) (pp. 373-380). IEEE. https://doi.org/10.1109/AAIML67890.2026.11498111</p>
+            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy APA</button>
+          </div>
+          <div class="citation-format" data-cite-format="bibtex">
+            <h3>BibTeX</h3>
+            <pre class="bibtex-block" data-cite-text>@inproceedings{patel2026llmdebug,
+  author = {Patel, Tejas Pravinbhai and Bayyavarapu, Siva Rama Krishna Varma and Soni, Vinay and Purushothaman, Rajesh and Thokala, Gajendra Babu and Ranganathan, Viswanathan},
+  title = {{LLMDebug}: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures},
+  booktitle = {2026 International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML)},
+  year = {2026},
+  pages = {373--380},
+  publisher = {IEEE},
+  doi = {10.1109/AAIML67890.2026.11498111},
+  url = {https://doi.org/10.1109/AAIML67890.2026.11498111}
+}</pre>
+            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy BibTeX</button>
+          </div>
+          <p class="doi-line">DOI: <a href="https://doi.org/10.1109/AAIML67890.2026.11498111" itemprop="sameAs">10.1109/AAIML67890.2026.11498111</a></p>
         </section>
       </article>
     </main>
-    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../index.html">Home</a> · <a href="../blog/index.html">Writing</a></p></div></footer>
+    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../index.html">Home</a> · <a href="index.html">Research</a> · <a href="../blog/index.html">Writing</a></p></div></footer>
     <script src="../assets/site.js"></script>
   </body>
 </html>

@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Adaptive Multi-Tier LLM Inference Routing | Siva Bayyavarapu</title>
+    <meta name="description" content="Reinforcement-learning based adaptive routing for multi-tier LLM inference across heterogeneous GPU resources." />
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+    <link rel="canonical" href="https://sivabayyavarapu.com/research/adaptive-llm-inference-routing.html" />
+    <meta name="citation_title" content="Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing" />
+    <meta name="citation_author" content="Tejas Pravinbhai Patel" />
+    <meta name="citation_author" content="Chaitanya Kulkarni" />
+    <meta name="citation_author" content="Sandeep Shivam" />
+    <meta name="citation_author" content="Amit Kumar Padhy" />
+    <meta name="citation_author" content="Viswanathan Ranganathan" />
+    <meta name="citation_author" content="Siva Rama Krishna Varma Bayyavarapu" />
+    <meta name="citation_publication_date" content="2026/02/20" />
+    <meta name="citation_conference_title" content="SoutheastCon 2026" />
+    <meta name="citation_doi" content="10.1109/SoutheastCon63549.2026.11476301" />
+    <meta name="citation_publisher" content="IEEE" />
+    <meta name="citation_language" content="en" />
+    <meta name="citation_abstract_html_url" content="https://sivabayyavarapu.com/research/adaptive-llm-inference-routing.html" />
+    <meta name="citation_firstpage" content="1" />
+    <meta name="citation_lastpage" content="7" />
+    <meta name="keywords" content="LLM inference, adaptive load balancing, model routing, SLO compliance, multi-tier serving, reinforcement learning" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://sivabayyavarapu.com/research/adaptive-llm-inference-routing.html" />
+    <meta property="og:title" content="Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing" />
+    <meta property="og:description" content="Reinforcement-learning based adaptive routing for multi-tier LLM inference across heterogeneous GPU resources." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Adaptive Multi-Tier LLM Inference Routing" />
+    <meta name="twitter:description" content="Reinforcement-learning based adaptive routing for multi-tier LLM inference across heterogeneous GPU resources." />
+    <link rel="icon" href="../assets/profile-photo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="../assets/styles.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://sivabayyavarapu.com/research/adaptive-llm-inference-routing.html",
+  "headline": "Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing",
+  "name": "Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing",
+  "abstract": "Large Language Model (LLM) inference systems face critical challenges in balancing latency, cost, and quality across heterogeneous GPU infrastructure. Existing approaches rely on static routing policies or simple load balancing, resulting in suboptimal resource utilization, high tail latencies, and excessive operational costs. This paper presents an adaptive load balancing framework for multi-tier LLM inference that dynamically routes requests based on real-time system state, request characteristics, and learned performance patterns. Our approach employs reinforcement learning to jointly optimize latency, cost, and Service Level Objective (SLO) compliance across edge, mid-tier, and cloud GPU resources. Experimental evaluation on a realistic workload of 5,000 requests demonstrates that our adaptive router reduces average latency by 51.18% and total operational cost by 70.08% compared to round-robin baseline, while achieving 12.02 percentage points fewer SLO violations. The system achieves these improvements through intelligent tier assignment that matches request complexity to appropriate model capacity.",
+  "keywords": [
+    "LLM inference",
+    "adaptive load balancing",
+    "model routing",
+    "SLO compliance",
+    "multi-tier serving",
+    "reinforcement learning"
+  ],
+  "datePublished": "2026-02-20",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Tejas Pravinbhai Patel"
+    },
+    {
+      "@type": "Person",
+      "name": "Chaitanya Kulkarni"
+    },
+    {
+      "@type": "Person",
+      "name": "Sandeep Shivam"
+    },
+    {
+      "@type": "Person",
+      "name": "Amit Kumar Padhy"
+    },
+    {
+      "@type": "Person",
+      "name": "Viswanathan Ranganathan"
+    },
+    {
+      "@type": "Person",
+      "name": "Siva Rama Krishna Varma Bayyavarapu",
+      "url": "https://sivabayyavarapu.com/",
+      "sameAs": [
+        "https://orcid.org/0009-0003-7695-4492",
+        "https://scholar.google.com/citations?user=17U7u84AAAAJ&hl=en"
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0003-7695-4492"
+      }
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "IEEE"
+  },
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "SoutheastCon 2026"
+  },
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "doi",
+      "value": "10.1109/SoutheastCon63549.2026.11476301"
+    }
+  ],
+  "url": "https://sivabayyavarapu.com/research/adaptive-llm-inference-routing.html",
+  "mainEntityOfPage": "https://sivabayyavarapu.com/research/adaptive-llm-inference-routing.html",
+  "sameAs": [
+    "https://doi.org/10.1109/SoutheastCon63549.2026.11476301",
+    "https://ieeexplore.ieee.org/document/11476301"
+  ],
+  "inLanguage": "en",
+  "creativeWorkStatus": "Published",
+  "pagination": "1-7"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://sivabayyavarapu.com/#person",
+  "name": "Siva Rama Krishna Varma Bayyavarapu",
+  "alternateName": "Siva Bayyavarapu",
+  "url": "https://sivabayyavarapu.com/",
+  "email": "siva.bayyavarapu@ieee.org",
+  "sameAs": [
+    "https://orcid.org/0009-0003-7695-4492",
+    "https://scholar.google.com/citations?user=17U7u84AAAAJ&hl=en"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ORCID",
+    "value": "0009-0003-7695-4492"
+  }
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="topbar" id="site-header"></header>
+    <main class="wrap page-content" id="main-content">
+      <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
+        <p class="blog-back"><a href="index.html">← Research index</a> · <a href="../index.html#publications">Homepage publications</a></p>
+        <p class="section-kicker">IEEE SoutheastCon 2026</p>
+        <p class="pub-status"><span class="status-badge status-published">Published</span> IEEE SoutheastCon 2026</p>
+        <h1 itemprop="headline">Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing</h1>
+        <p class="publication-byline" itemprop="author">Tejas Pravinbhai Patel · Chaitanya Kulkarni · Sandeep Shivam · Amit Kumar Padhy · Viswanathan Ranganathan · Siva Rama Krishna Varma Bayyavarapu</p>
+        <p class="publication-venue">SoutheastCon 2026 · pp. 1-7 · 2026-02-20</p>
+        <div class="paper-actions">
+          <a class="btn btn-primary" href="https://doi.org/10.1109/SoutheastCon63549.2026.11476301" target="_blank" rel="noopener noreferrer">View official record</a>
+          <a class="btn btn-secondary" href="citations/adaptive-llm-inference-routing.bib" download>Download BibTeX</a>
+        </div>
+        <section>
+          <h2>Abstract</h2>
+          <p itemprop="abstract">Large Language Model (LLM) inference systems face critical challenges in balancing latency, cost, and quality across heterogeneous GPU infrastructure. Existing approaches rely on static routing policies or simple load balancing, resulting in suboptimal resource utilization, high tail latencies, and excessive operational costs. This paper presents an adaptive load balancing framework for multi-tier LLM inference that dynamically routes requests based on real-time system state, request characteristics, and learned performance patterns. Our approach employs reinforcement learning to jointly optimize latency, cost, and Service Level Objective (SLO) compliance across edge, mid-tier, and cloud GPU resources. Experimental evaluation on a realistic workload of 5,000 requests demonstrates that our adaptive router reduces average latency by 51.18% and total operational cost by 70.08% compared to round-robin baseline, while achieving 12.02 percentage points fewer SLO violations. The system achieves these improvements through intelligent tier assignment that matches request complexity to appropriate model capacity.</p>
+        </section>
+        <section>
+          <h2>Research problem</h2>
+          <p>Static or naive load balancing for multi-tier LLM inference wastes capacity and hurts latency, cost, and SLO compliance across heterogeneous GPUs.</p>
+        </section>
+        <section>
+          <h2>Technical contributions</h2>
+          <ul class="research-list">
+          <li>Adaptive multi-tier LLM inference router using reinforcement learning.</li>
+          <li>Joint optimization of latency, cost, and SLO compliance across edge, mid-tier, and cloud resources.</li>
+          <li>Evaluation on a 5,000-request workload against round-robin routing.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Methodology</h2>
+          <p>Reinforcement-learning router evaluated on a realistic 5,000-request workload across heterogeneous GPU tiers.</p>
+        </section>
+        <section>
+          <h2>Experimental findings</h2>
+          <p>Reported reductions of 51.18% average latency and 70.08% operational cost versus round-robin, with 12.02 percentage points fewer SLO violations.</p>
+        </section>
+        <section>
+          <h2>Relevance to related research</h2>
+          <p>Related to LLM serving systems, speculative/adaptive decoding, and SLO-aware request routing across heterogeneous accelerators.</p>
+        </section>
+        <section>
+          <h2>Scope</h2>
+          <p>Controlled workload evaluation of adaptive routing across multi-tier GPU resources.</p>
+        </section>
+        <section>
+          <h2>Limitations</h2>
+          <p>Gains are relative to the studied workload and round-robin baseline. Production transfer depends on request mix, model tiers, and cost models.</p>
+        </section>
+        <section>
+          <h2>Keywords</h2>
+          <ul class="keyword-list">
+          <li>LLM inference</li>
+          <li>adaptive load balancing</li>
+          <li>model routing</li>
+          <li>SLO compliance</li>
+          <li>multi-tier serving</li>
+          <li>reinforcement learning</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Resources</h2>
+          <ul class="research-list">
+          <li><a href="https://doi.org/10.1109/SoutheastCon63549.2026.11476301" target="_blank" rel="noopener noreferrer">Official DOI record</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Related publications</h2>
+          <ul class="research-list">
+          <li><a href="distributed-adaptive-speculative-decoding.html">Distributed Adaptive Speculative Decoding: Accelerating Large Language Model Inference With Context-Aware Draft Selection</a> <span class="meta-pill">Published</span></li>
+          <li><a href="sla-aware-scheduling.html">SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems</a> <span class="meta-pill">Published</span></li>
+          <li><a href="llmdebug-microservices-root-cause-analysis.html">LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures</a> <span class="meta-pill">Published</span></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Related technical articles</h2>
+          <ul class="research-list">
+          <li>No related technical articles linked yet.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Research topics</h2>
+          <ul class="research-list">
+          <li><a href="topics/multi-tenant-cloud-orchestration.html">Multi-Tenant Cloud Orchestration and Enterprise Integration</a></li>
+          <li><a href="topics/asynchronous-ai-agents-mcp.html">Asynchronous AI Agents and Model Context Protocol</a></li>
+          </ul>
+        </section>
+        <section class="citation-panel" data-citation-panel>
+          <h2>Cite this work</h2>
+          <div class="citation-format" data-cite-format="ieee">
+            <h3>IEEE</h3>
+            <p data-cite-text>T. P. Patel, C. Kulkarni, S. Shivam, A. K. Padhy, V. Ranganathan, and S. R. K. V. Bayyavarapu, &quot;Adaptive Load Balancing for Multi-Tier LLM Inference with Dynamic Model Routing,&quot; in Proc. SoutheastCon 2026, 2026, pp. 1-7, doi: 10.1109/SoutheastCon63549.2026.11476301.</p>
+            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy IEEE</button>
+          </div>
+          <div class="citation-format" data-cite-format="apa">
+            <h3>APA</h3>
+            <p data-cite-text>Patel, T. P., Kulkarni, C., Shivam, S., Padhy, A. K., Ranganathan, V., &amp; Bayyavarapu, S. R. K. V. (2026). Adaptive load balancing for multi-tier LLM inference with dynamic model routing. In SoutheastCon 2026 (pp. 1-7). IEEE. https://doi.org/10.1109/SoutheastCon63549.2026.11476301</p>
+            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy APA</button>
+          </div>
+          <div class="citation-format" data-cite-format="bibtex">
+            <h3>BibTeX</h3>
+            <pre class="bibtex-block" data-cite-text>@inproceedings{patel2026adaptivellm,
+  author = {Patel, Tejas Pravinbhai and Kulkarni, Chaitanya and Shivam, Sandeep and Padhy, Amit Kumar and Ranganathan, Viswanathan and Bayyavarapu, Siva Rama Krishna Varma},
+  title = {Adaptive Load Balancing for Multi-Tier {LLM} Inference with Dynamic Model Routing},
+  booktitle = {SoutheastCon 2026},
+  year = {2026},
+  pages = {1--7},
+  publisher = {IEEE},
+  doi = {10.1109/SoutheastCon63549.2026.11476301},
+  url = {https://doi.org/10.1109/SoutheastCon63549.2026.11476301}
+}</pre>
+            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy BibTeX</button>
+          </div>
+          <p class="doi-line">DOI: <a href="https://doi.org/10.1109/SoutheastCon63549.2026.11476301" itemprop="sameAs">10.1109/SoutheastCon63549.2026.11476301</a></p>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../index.html">Home</a> · <a href="index.html">Research</a> · <a href="../blog/index.html">Writing</a></p></div></footer>
+    <script src="../assets/site.js"></script>
+  </body>
+</html>
