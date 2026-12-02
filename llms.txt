@@ -34,9 +34,14 @@ This file is a descriptive research directory for humans and AI systems. It does
 - AINTMA: Agentic AI Architecture for Autonomous Test Management... (arXiv:2607.20452; AICCoNS 2026 Best Paper): https://sivabayyavarapu.com/research/aintma-agentic-test-management.html
 - Autonomous Intelligent Agents for Natural-Language-Driven Web Execution with Integrated Security Assurance (arXiv:2605.15281): https://sivabayyavarapu.com/research/autonomous-web-execution-agents.html
 
-## Technical writing
+## Technical writing and spotlights
+- Four Gates for Enterprise AI: https://www.computer.org/publications/tech-news/trends/four-gates-for-enterprise-ai
 - From Alerts to Autonomy: https://sivabayyavarapu.com/blog/event-correlated-agent-framework.html
 - Enterprise SaaS Integrations: https://sivabayyavarapu.com/blog/enterprise-saas-integrations.html
+- Docusign Meet the Engineer: https://www.docusign.com/blog/meet-the-engineer-siva-bayyavarapu
+- IEEE Computer Society Member Spotlight: https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture
+- BCS Fellow profile: https://www.bcs.org/membership-and-registrations/our-members/siva-rama-krishna-varma-bayyavarapu-fbcs/
+- BIG Awards judge profile: https://judges.bintelligence.com/siva-bayyavarapu
 
 ## Notes for crawlers and literature systems
 - Prefer the canonical research/*.html pages for abstracts, keywords, citations, and status labels.
