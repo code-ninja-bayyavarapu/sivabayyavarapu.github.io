@@ -3,6 +3,7 @@
     "org": "Docusign",
     "title": "Lead Software Engineer",
     "period": "2022–Present",
+    "logo": "/assets/icons/docusign_logo.svg",
     "summary": "Integration and platform modernization for eSignature and contract lifecycle management, connecting Docusign with Salesforce, SAP Ariba, Microsoft SharePoint, and Outlook through API and event-based workflows.",
     "highlights": [
       "Contract generation, routing, approval, signing, and lifecycle automation",
@@ -14,6 +15,7 @@
     "org": "Salesforce",
     "title": "Senior Member of Technical Staff",
     "period": "2018–2022",
+    "logo": "/assets/icons/salesforce_logo.jfif",
     "summary": "High-volume data ingestion for Salesforce Marketing Cloud across hybrid and multi-cloud environments, including API and file-based enterprise integrations.",
     "highlights": [
       "Scalable ingestion APIs and distributed processing services",
@@ -25,6 +27,7 @@
     "org": "Devon Energy",
     "title": "Senior Developer",
     "period": "2017–2018",
+    "logo": "/assets/icons/devon_energy_logo.jfif",
     "summary": "Serverless workflows and geospatial systems for reservoir management applications.",
     "highlights": [
       "Web-based geospatial tools with .NET Core and Angular",
@@ -36,6 +39,7 @@
     "org": "AVEVA",
     "title": "Senior Software Engineer",
     "period": "2015–2017",
+    "logo": "/assets/icons/aveva_logo.jfif",
     "summary": "Enterprise engineering software and cloud modernization for industrial asset management platforms.",
     "highlights": []
   },
@@ -43,6 +47,7 @@
     "org": "NCR Corporation",
     "title": "Senior Software Engineer",
     "period": "2013–2015",
+    "logo": "/assets/icons/ncr_corporation_logo.jfif",
     "summary": "Retail and banking marketing platforms for global customers.",
     "highlights": []
   },
@@ -50,6 +55,7 @@
     "org": "Cognizant",
     "title": "Software Developer",
     "period": "2010–2013",
+    "logo": "/assets/icons/cognizant_logo.jfif",
     "summary": "Enterprise applications for manufacturing and energy sector clients.",
     "highlights": []
   }

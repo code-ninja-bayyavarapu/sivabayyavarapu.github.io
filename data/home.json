@@ -1,77 +1,33 @@
 {
-  "selected_publications": [
+  "research_overview": "My research focuses on distributed systems reliability, multi-tenant cloud orchestration, asynchronous AI agents, and trustworthy AI, especially where these ideas meet practical enterprise software challenges.",
+  "featured_publications": [
     {
       "title": "SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems",
-      "authors": "Siva Rama Krishna Varma Bayyavarapu et al.",
       "venue": "IEEE AIC 2026",
-      "href": "/research/sla-aware-scheduling.html",
-      "doi": "https://doi.org/10.1109/aic70896.2026.11717059"
-    },
-    {
-      "title": "AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics",
-      "authors": "Vinil Pasupuleti et al.",
-      "venue": "AICCoNS 2026 Best Paper · arXiv preprint",
-      "href": "/research/aintma-agentic-test-management.html",
-      "doi": "https://doi.org/10.48550/arXiv.2607.20452"
-    },
-    {
-      "title": "Event-Correlated MCP Agents for Asynchronous Enterprise Systems",
-      "authors": "Siva Rama Krishna Varma Bayyavarapu et al.",
-      "venue": "IEEE IRI 2026",
-      "href": "/research/event-correlated-mcp-agents.html",
-      "doi": "https://doi.org/10.1109/IRI69576.2026.00011"
+      "href": "/research/sla-aware-scheduling.html"
     },
     {
       "title": "Service Health Engineering for Distributed Systems",
-      "authors": "Siva Rama Krishna Varma Bayyavarapu",
       "venue": "IEEE Reliability Magazine, 2026",
-      "href": "/research/service-health-engineering.html",
-      "doi": "https://doi.org/10.1109/MRL.2026.3727928"
-    },
-    {
-      "title": "TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange",
-      "authors": "Siva Rama Krishna Varma Bayyavarapu et al.",
-      "venue": "IEEE ICAISET 2026",
-      "href": "/research/tbivl-identity-verification.html",
-      "doi": "https://doi.org/10.1109/ICAISET66439.2026.11541308"
+      "href": "/research/service-health-engineering.html"
     }
   ],
-  "leadership_highlights": [
+  "service_overview": "I currently serve as Vice Chair of the IEEE P7022 TrustGenAI Working Group. I also hold IEEE and ACM leadership roles, contribute as a conference chair and TPC member, review for journals and conferences, and mentor through ADPList and community outreach.",
+  "featured_articles": [
     {
-      "label": "Vice Chair, IEEE P7022 TrustGenAI Working Group",
-      "href": "https://sagroups.ieee.org/p7022/"
+      "title": "AI Code Generation: How to Build a Human-in-the-Loop Workflow",
+      "source": "BCS ITNOW",
+      "href": "https://doi.org/10.1093/itnow/bwag125"
     },
     {
-      "label": "Student Activities Committee Chair, IEEE Central Indiana Section",
-      "href": "https://ieeecentralindiana.org/officers.php"
+      "title": "Four Gates for Enterprise AI",
+      "source": "IEEE Computer Society",
+      "href": "https://www.computer.org/publications/tech-news/trends/four-gates-for-enterprise-ai"
     },
     {
-      "label": "Secretary, IEEE Computer Society Central Indiana Chapter",
-      "href": "https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture"
-    }
-  ],
-  "selected_honors": [
-    {
-      "label": "BCS Fellow (FBCS)",
-      "href": "https://www.bcs.org/membership-and-registrations/our-members/siva-rama-krishna-varma-bayyavarapu-fbcs/"
-    },
-    {
-      "label": "Best Paper Award, IEEE AIC 2026",
-      "href": "https://doi.org/10.1109/aic70896.2026.11717059"
-    },
-    {
-      "label": "Best Paper Award, AICCoNS 2026",
-      "href": "https://aiccons.com/awards/awardees/"
-    }
-  ],
-  "activities": [
-    {
-      "label": "IEEE Central Indiana Section STEM Exploration Day",
-      "detail": "Community STEM outreach with IEEE Central Indiana Section"
-    },
-    {
-      "label": "IEEE Central Indiana Section SAC annual meeting",
-      "detail": "Student Activities Committee leadership and program engagement"
+      "title": "Meet the Engineer",
+      "source": "Docusign",
+      "href": "https://www.docusign.com/blog/meet-the-engineer-siva-bayyavarapu"
     }
   ]
 }

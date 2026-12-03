@@ -2,7 +2,7 @@
   {
     "title": "AI Code Generation: How to Build a Human-in-the-Loop Workflow",
     "source": "BCS ITNOW",
-    "detail": "Winter 2026 · Vol. 68, Issue 4 · pp. 58–59",
+    "detail": "Winter 2026 · Vol. 68, Issue 4 · pp. 58-59",
     "summary": "A short piece on keeping human review in the loop when teams use AI to write code.",
     "href": "https://doi.org/10.1093/itnow/bwag125",
     "details_href": "/research/ai-code-generation-hitl-workflow.html",
@@ -48,5 +48,15 @@
     "details_href": null,
     "year": "2026",
     "kind": "interview"
+  },
+  {
+    "title": "IEEE Central Indiana Section awards coverage",
+    "source": "TechPoint",
+    "detail": "Independent coverage · 2026",
+    "summary": "Coverage of IEEE Central Indiana Section awards and community recognition.",
+    "href": "https://techpoint.org/digital-innovation/ieee-central-indiana-2026-awards-banquet/",
+    "details_href": null,
+    "year": "2026",
+    "kind": "media"
   }
 ]

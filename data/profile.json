@@ -1,14 +1,15 @@
 {
   "full_name": "Siva Rama Krishna Varma Bayyavarapu",
   "short_name": "Siva Bayyavarapu",
+  "sidebar_name": "Siva Bayyavarapu, FBCS",
   "role": "Lead Software Engineer · Researcher",
-  "location": "Indianapolis, Indiana, USA",
+  "location": "Indianapolis, USA",
   "email": "siva.bayyavarapu@ieee.org",
   "employer": "Docusign",
   "photo": "/assets/profile-photo.jpg",
   "credentials": [
     {
-      "label": "BCS Fellow (FBCS)",
+      "label": "BCS Fellow",
       "href": "https://www.bcs.org/membership-and-registrations/our-members/siva-rama-krishna-varma-bayyavarapu-fbcs/"
     },
     {
@@ -17,7 +18,8 @@
     }
   ],
   "affiliation": {
-    "label": "Vice Chair, IEEE P7022 TrustGenAI Working Group",
+    "label": "Vice Chair, IEEE P7022",
+    "full_label": "Vice Chair, IEEE P7022 TrustGenAI Working Group",
     "href": "https://sagroups.ieee.org/p7022/"
   },
   "profiles": [
