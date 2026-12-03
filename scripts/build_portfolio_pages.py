@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "home10"
+ASSET_V = "home11"
 
 
 def load(name: str):
@@ -73,7 +73,7 @@ def sidebar(profile: dict) -> str:
         for p in profile["profiles"]
     )
     profiles += (
-        f'<li><a href="mailto:{esc(profile["email"])}">Email</a></li>'
+        '<li><a href="/contact/">Contact</a></li>'
     )
     m = profile["mentorship"]
     return f"""
