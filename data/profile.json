@@ -6,7 +6,6 @@
   "email": "siva.bayyavarapu@ieee.org",
   "employer": "Docusign",
   "photo": "/assets/profile-photo.jpg",
-  "philosophy": "I believe we learn more when we share what we know.",
   "credentials": [
     {
       "label": "BCS Fellow (FBCS)",
@@ -18,7 +17,7 @@
     }
   ],
   "affiliation": {
-    "label": "Vice Chair, IEEE P7022 TrustGenAI Standard Working Group",
+    "label": "Vice Chair, IEEE P7022 TrustGenAI Working Group",
     "href": "https://sagroups.ieee.org/p7022/"
   },
   "profiles": [
@@ -35,5 +34,5 @@
     "book_label": "Book a session",
     "book_href": "https://adplist.org/mentors/siva-bayyavarapu"
   },
-  "about": "I am a Lead Software Engineer at Docusign with more than 16 years of software engineering experience across enterprise integration, distributed platforms, and cloud architecture. My work focuses on reliable APIs, event-driven systems, and governed automation. My research and standards work address software reliability, multi-tenant cloud orchestration, asynchronous AI agents, and trustworthy AI. I believe we learn more when we share what we know."
+  "about": "I am a Lead Software Engineer at Docusign with over 16 years of experience in software development. My work has largely focused on enterprise integrations, distributed systems, and building reliable software at scale.\n\nOver the years, I've developed an interest in software reliability, cloud architecture, and AI. Alongside my engineering work, I contribute to research, IEEE standards development, professional communities, and mentoring.\n\nI enjoy learning from others and sharing what I've learned through my work, research, and technical talks. I believe we learn more when we share what we know."
 }

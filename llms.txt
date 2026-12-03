@@ -1,9 +1,7 @@
 # Siva Rama Krishna Varma Bayyavarapu
 # https://sivabayyavarapu.com/
 
-> Lead Software Engineer and researcher working on enterprise integration, asynchronous AI agents, distributed systems reliability, trustworthy agent identity, multi-tenant cloud orchestration, and efficient LLM inference.
-
-This file is a descriptive research directory for humans and AI systems. It does not grant special ranking treatment by itself.
+> Lead Software Engineer and researcher. Work and publications on enterprise integration, distributed systems, software reliability, cloud orchestration, and trustworthy AI.
 
 ## Identity
 - Site: https://sivabayyavarapu.com/
@@ -60,4 +58,3 @@ This file is a descriptive research directory for humans and AI systems. It does
 - Prefer the canonical research index URL https://sivabayyavarapu.com/research/
 - Use IEEE DOI links for IEEE Versions of Record when available.
 - For AINTMA and the autonomous web-execution paper, cite the arXiv records linked above.
-- ORCID currently lists limited works; Crossref/IEEE/arXiv records above are the verification basis used for this site audit.

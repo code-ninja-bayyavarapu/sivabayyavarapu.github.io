@@ -15,7 +15,7 @@
     {
       "title": "Fellow",
       "organization": "IETE",
-      "year": "Verified",
+      "year": "2026",
       "href": null
     }
   ],
@@ -23,7 +23,7 @@
     {
       "title": "Senior Member",
       "organization": "IEEE",
-      "year": "Verified",
+      "year": "2025",
       "href": "https://ieee-collabratec.ieee.org/app/p/SivaBayyavarapu1177978"
     }
   ],
@@ -31,7 +31,7 @@
     {
       "title": "Best Paper Award",
       "organization": "IEEE AIC 2026",
-      "detail": "Lead author, SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems",
+      "detail": "SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems",
       "href": "https://doi.org/10.1109/aic70896.2026.11717059"
     },
     {
@@ -43,13 +43,13 @@
     {
       "title": "Best Paper Award",
       "organization": "AICCoNS 2026",
-      "detail": "Co-author, AINTMA: Agentic AI Architecture for Autonomous Test Management",
+      "detail": "AINTMA: Agentic AI Architecture for Autonomous Test Management",
       "href": "https://aiccons.com/awards/awardees/"
     },
     {
       "title": "SPARK Award",
       "organization": "AICCoNS 2026",
-      "detail": "Conference recognition award",
+      "detail": null,
       "href": null
     }
   ],
@@ -73,7 +73,7 @@
       "href": "https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture"
     },
     {
-      "title": "IEEE Central Indiana 2026 Awards Banquet coverage",
+      "title": "IEEE Central Indiana Section awards coverage",
       "organization": "TechPoint",
       "href": "https://techpoint.org/digital-innovation/ieee-central-indiana-2026-awards-banquet/"
     }

@@ -27,7 +27,8 @@ PUBLICATIONS = [
         "slug": "ai-code-generation-hitl-workflow",
         "status": "Published",
         "record_label": "BCS magazine article",
-        "status_note": "ITNOW (BCS / Oxford University Press); publisher abstract available; full text may require subscription",
+        "status_note": "ITNOW · BCS / Oxford University Press",
+        "page_layout": "magazine",
         "findings_heading": "Key insights",
         "title": "AI Code Generation: How to Build a Human-in-the-Loop Workflow",
         "short_title": "AI Code Generation: How to Build a Human-in-the-Loop Workflow",
@@ -53,18 +54,17 @@ PUBLICATIONS = [
             "enterprise software",
         ],
         "abstract": "The goal of human-in-the-loop development is not to slow AI down. Rather, Siva Bayyavarapu FBCS, Lead Engineer, Docusign Inc, explains why the goal is to achieve trustworthy acceleration.",
-        "problem": "Teams adopting AI code generation need ways to keep human judgment in the loop so delivery can accelerate without sacrificing trustworthiness.",
-        "contributions": [
-            "Frames human-in-the-loop AI code generation as a route to trustworthy acceleration rather than slower delivery.",
-        ],
-        "methodology": "Professional magazine article published in ITNOW (BCS, The Chartered Institute for IT) via Oxford University Press. Full-text access is controlled by the publisher; only the publisher abstract is used on this site.",
-        "findings": "The publisher abstract states that the goal of human-in-the-loop development is trustworthy acceleration, not slowing AI down.",
-        "related_research": "Connects to site work on trustworthy AI, policy-compliant multi-agent systems, and governed enterprise AI practice.",
-        "scope": "A short BCS ITNOW magazine article (pp. 58–59). It is not classified here as a peer-reviewed conference or journal research paper.",
-        "limitations": "Full article text is publisher-restricted. This page uses only verified bibliographic metadata and the publicly available publisher abstract, and does not reconstruct unpublished technical detail.",
+        "overview": "A short BCS ITNOW magazine article on keeping human review in the loop when teams use AI to write code.",
+        "problem": "",
+        "contributions": [],
+        "methodology": "",
+        "findings": "How human review can improve the reliability of AI-generated code without turning the process into a bottleneck.",
+        "related_research": "Related to work on trustworthy AI practice and governed enterprise AI systems.",
+        "scope": "",
+        "limitations": "",
         "resources": [
-            {"label": "Official publisher abstract (Oxford Academic)", "href": "https://academic.oup.com/itnow/article-abstract/68/4/58/9090191"},
-            {"label": "DOI record", "href": "https://doi.org/10.1093/itnow/bwag125"},
+            {"label": "Publication", "href": "https://academic.oup.com/itnow/article-abstract/68/4/58/9090191"},
+            {"label": "DOI", "href": "https://doi.org/10.1093/itnow/bwag125"},
         ],
         "related_pubs": [
             "policy-compliant-multi-agent-orchestration",
@@ -95,7 +95,7 @@ PUBLICATIONS = [
             "url": "https://doi.org/10.1093/itnow/bwag125",
             "note": "BCS, The Chartered Institute for IT; Winter 2026",
         },
-        "description": "BCS ITNOW article on human-in-the-loop AI code generation and trustworthy acceleration.",
+        "description": "BCS ITNOW article on human-in-the-loop workflows for AI code generation.",
     },
     {
         "slug": "service-health-engineering",
@@ -1375,7 +1375,7 @@ def related_pub_links(slugs: list[str], pubs_by_slug: dict) -> str:
 
 def related_article_links(items: list[dict]) -> str:
     if not items:
-        return "          <li>No related technical articles linked yet.</li>"
+        return ""
     return "\n".join(
         f'          <li><a href="{esc(i["href"])}">{esc(i["label"])}</a></li>' for i in items
     )
@@ -1383,7 +1383,7 @@ def related_article_links(items: list[dict]) -> str:
 
 def resource_links(items: list[dict]) -> str:
     if not items:
-        return "          <li>No authorized public manuscript, code, or dataset URL is attached to this record yet.</li>"
+        return ""
     return "\n".join(
         f'          <li><a href="{esc(i["href"])}" target="_blank" rel="noopener noreferrer">{esc(i["label"])}</a></li>'
         for i in items
@@ -1509,9 +1509,9 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
     elif findings_heading == "Key Insights and Practical Implications":
         findings_heading = "Key insights"
 
-    limitations_text = pub["limitations"]
+    limitations_text = (pub.get("limitations") or "").strip()
     if pub.get("scope"):
-        limitations_text = f'{pub["scope"]} {pub["limitations"]}'
+        limitations_text = f'{pub["scope"]} {limitations_text}'.strip()
 
     related_articles_html = ""
     if pub.get("related_articles"):
@@ -1530,6 +1530,68 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
         status_line = f'<p class="pub-status-quiet">{esc(pub["status_note"])}</p>'
 
     keyword_line = " · ".join(pub["keywords"])
+
+    if pub.get("page_layout") == "magazine":
+        body_sections = f"""
+        <section>
+          <h2>Abstract</h2>
+          <p itemprop="abstract">{esc(pub["abstract"])}</p>
+        </section>
+        <section>
+          <h2>Overview</h2>
+          <p>{esc(pub.get("overview") or pub.get("problem") or "")}</p>
+        </section>
+        <section>
+          <h2>{esc(findings_heading)}</h2>
+          <p>{esc(pub["findings"])}</p>
+        </section>
+        <section>
+          <h2>Related work</h2>
+          <p>{esc(pub["related_research"])}</p>
+        </section>"""
+    else:
+        contributions = pub.get("contributions") or []
+        contrib_html = (
+            f"""
+        <section>
+          <h2>Contributions</h2>
+          <ul class="research-list">
+{list_items(contributions)}
+          </ul>
+        </section>"""
+            if contributions
+            else ""
+        )
+        limitations_html = (
+            f"""
+        <section>
+          <h2>Limitations</h2>
+          <p>{esc(limitations_text)}</p>
+        </section>"""
+            if limitations_text
+            else ""
+        )
+        body_sections = f"""
+        <section>
+          <h2>Abstract</h2>
+          <p itemprop="abstract">{esc(pub["abstract"])}</p>
+        </section>
+        <section>
+          <h2>Problem</h2>
+          <p>{esc(pub.get("problem") or "")}</p>
+        </section>{contrib_html}
+        <section>
+          <h2>Approach</h2>
+          <p>{esc(pub.get("methodology") or "")}</p>
+        </section>
+        <section>
+          <h2>{esc(findings_heading)}</h2>
+          <p>{esc(pub["findings"])}</p>
+        </section>
+        <section>
+          <h2>Related work</h2>
+          <p>{esc(pub["related_research"])}</p>
+        </section>{limitations_html}"""
 
     return f"""<!doctype html>
 <html lang="en">
@@ -1579,44 +1641,14 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
         <div class="paper-actions">
           <a class="btn btn-primary" href="{esc(official_href)}" target="_blank" rel="noopener noreferrer">{esc(official_btn)}</a>
           <a class="btn btn-secondary" href="citations/{esc(pub["slug"])}.bib" download>BibTeX</a>{pdf_btn}
-        </div>
-        <section>
-          <h2>Abstract</h2>
-          <p itemprop="abstract">{esc(pub["abstract"])}</p>
-        </section>
-        <section>
-          <h2>Problem</h2>
-          <p>{esc(pub["problem"])}</p>
-        </section>
-        <section>
-          <h2>Contributions</h2>
-          <ul class="research-list">
-{list_items(pub["contributions"])}
-          </ul>
-        </section>
-        <section>
-          <h2>Approach</h2>
-          <p>{esc(pub["methodology"])}</p>
-        </section>
-        <section>
-          <h2>{esc(findings_heading)}</h2>
-          <p>{esc(pub["findings"])}</p>
-        </section>
-        <section>
-          <h2>Related work</h2>
-          <p>{esc(pub["related_research"])}</p>
-        </section>
-        <section>
-          <h2>Limitations</h2>
-          <p>{esc(limitations_text)}</p>
-        </section>
+        </div>{body_sections}
         <p class="keyword-line"><span>Keywords</span> {esc(keyword_line)}</p>
-        <section>
+        {f'''<section>
           <h2>Resources</h2>
           <ul class="research-list">
 {resource_links(pub["resources"])}
           </ul>
-        </section>
+        </section>''' if pub.get("resources") else ""}
         <section>
           <h2>Related publications</h2>
           <ul class="research-list">
@@ -1784,7 +1816,7 @@ def render_research_index(pubs_by_slug: dict) -> str:
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Research | Siva Bayyavarapu</title>
-    <meta name="description" content="Research by Siva Rama Krishna Varma Bayyavarapu on asynchronous AI agents, distributed systems reliability, trustworthy AI governance, multi-tenant cloud orchestration, and efficient LLM inference." />
+    <meta name="description" content="Research by Siva Rama Krishna Varma Bayyavarapu on distributed systems, software reliability, cloud orchestration, and trustworthy AI." />
     <meta name="robots" content="index,follow" />
     <script>
       (function () {{
@@ -1798,7 +1830,7 @@ def render_research_index(pubs_by_slug: dict) -> str:
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://sivabayyavarapu.com/research/" />
     <meta property="og:title" content="Research | Siva Bayyavarapu" />
-    <meta property="og:description" content="Publications on enterprise AI agents, reliability, identity governance, and cloud orchestration." />
+    <meta property="og:description" content="Publications on distributed systems, software reliability, cloud orchestration, and trustworthy AI." />
     <link rel="icon" href="../assets/profile-photo.jpg" type="image/jpeg" />
     <link rel="stylesheet" href="../assets/styles.css" />
     <script type="application/ld+json">
@@ -1830,7 +1862,7 @@ def render_research_index(pubs_by_slug: dict) -> str:
       <section class="card publication-page research-index-page">
         <p class="blog-back"><a href="/#publications">← Homepage</a></p>
         <h1>Research</h1>
-        <p class="lead-muted">I study how enterprise integration and cloud platforms behave under asynchronous work, multi-tenant load, and agent-mediated automation. Current themes include MCP-style agents, service health and AIOps, identity and policy for agent-to-service calls, SLA-aware scheduling, and efficient LLM inference.</p>
+        <p class="lead-muted">My research focuses on distributed systems, software reliability, cloud orchestration, and trustworthy AI. I'm particularly interested in how these areas address practical challenges in enterprise software.</p>
         <div class="research-profiles research-profiles-quiet">
           <div>
             <a href="{esc(PERSON["scholar"])}" target="_blank" rel="noopener noreferrer">Google Scholar</a>

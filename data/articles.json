@@ -3,18 +3,50 @@
     "title": "AI Code Generation: How to Build a Human-in-the-Loop Workflow",
     "source": "BCS ITNOW",
     "detail": "Winter 2026 · Vol. 68, Issue 4 · pp. 58–59",
-    "summary": "On human-in-the-loop AI code generation as a path to trustworthy acceleration.",
+    "summary": "A short piece on keeping human review in the loop when teams use AI to write code.",
     "href": "https://doi.org/10.1093/itnow/bwag125",
     "details_href": "/research/ai-code-generation-hitl-workflow.html",
-    "year": "2026"
+    "year": "2026",
+    "kind": "article"
   },
   {
     "title": "Four Gates for Enterprise AI",
     "source": "IEEE Computer Society",
     "detail": "Technical article · 2026",
-    "summary": "A practical framework for responsible and reliable enterprise AI adoption.",
+    "summary": "A practical framing for bringing AI into enterprise systems with clearer review and delivery practices.",
     "href": "https://www.computer.org/publications/tech-news/trends/four-gates-for-enterprise-ai",
     "details_href": null,
-    "year": "2026"
+    "year": "2026",
+    "kind": "article"
+  },
+  {
+    "title": "Meet the Engineer",
+    "source": "Docusign",
+    "detail": "Engineer interview",
+    "summary": "A conversation about my work on integration architecture and engineering practice at Docusign.",
+    "href": "https://www.docusign.com/blog/meet-the-engineer-siva-bayyavarapu",
+    "details_href": null,
+    "year": "2026",
+    "kind": "interview"
+  },
+  {
+    "title": "Member Spotlight",
+    "source": "IEEE Computer Society",
+    "detail": "Community Voices interview",
+    "summary": "An interview on software architecture, research, and IEEE community work.",
+    "href": "https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture",
+    "details_href": null,
+    "year": "2026",
+    "kind": "interview"
+  },
+  {
+    "title": "Siva Rama Krishna Varma Bayyavarapu FBCS",
+    "source": "BCS, The Chartered Institute for IT",
+    "detail": "Fellowship profile",
+    "summary": "My BCS Fellowship profile and reflections on professional practice.",
+    "href": "https://www.bcs.org/membership-and-registrations/our-members/siva-rama-krishna-varma-bayyavarapu-fbcs/",
+    "details_href": null,
+    "year": "2026",
+    "kind": "interview"
   }
 ]

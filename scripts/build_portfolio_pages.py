@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "redesign1"
+ASSET_V = "editorial1"
 
 
 def load(name: str):
@@ -19,15 +19,22 @@ def esc(s: str | None) -> str:
     return html.escape(s or "", quote=True)
 
 
+def text(s: str | None) -> str:
+    return html.escape(s or "", quote=False)
+
+
 def link_or_text(label: str, href: str | None) -> str:
     if href:
-        return f'<a href="{esc(href)}" target="_blank" rel="noopener noreferrer">{esc(label)}</a>'
-    return esc(label)
+        return f'<a href="{esc(href)}" target="_blank" rel="noopener noreferrer">{text(label)}</a>'
+    return text(label)
+
+
+def paragraphs(raw: str) -> str:
+    parts = [p.strip() for p in (raw or "").split("\n\n") if p.strip()]
+    return "".join(f'<p class="intro-text">{text(p)}</p>' for p in parts)
 
 
 def nav(active: str, depth: int = 0) -> str:
-    prefix = "../" * depth if depth else "/"
-    # Use absolute paths for clarity on GitHub Pages custom domain
     items = [
         ("/", "Home", "home"),
         ("/research/", "Research", "research"),
@@ -70,26 +77,26 @@ def nav(active: str, depth: int = 0) -> str:
 
 def sidebar(profile: dict) -> str:
     creds = " · ".join(
-        f'<a href="{esc(c["href"])}" target="_blank" rel="noopener noreferrer">{esc(c["label"])}</a>'
+        f'<a href="{esc(c["href"])}" target="_blank" rel="noopener noreferrer">{text(c["label"])}</a>'
         for c in profile["credentials"]
     )
     profiles = "".join(
-        f'<li><a href="{esc(p["href"])}" target="_blank" rel="me noopener noreferrer">{esc(p["label"])}</a></li>'
+        f'<li><a href="{esc(p["href"])}" target="_blank" rel="me noopener noreferrer">{text(p["label"])}</a></li>'
         for p in profile["profiles"]
     )
     m = profile["mentorship"]
     return f"""
     <aside class="profile-sidebar" aria-label="Professional profile">
-      <img class="sidebar-photo" src="{esc(profile["photo"])}" alt="Portrait of {esc(profile["short_name"])}" width="180" height="180" />
-      <p class="sidebar-name">{esc(profile["full_name"])}</p>
-      <p class="sidebar-role">{esc(profile["role"])}</p>
+      <img class="sidebar-photo" src="{esc(profile["photo"])}" alt="Portrait of {text(profile["short_name"])}" width="180" height="180" />
+      <p class="sidebar-name">{text(profile["full_name"])}</p>
+      <p class="sidebar-role">{text(profile["role"])}</p>
       <p class="sidebar-creds">{creds}</p>
-      <p class="sidebar-affiliation"><a href="{esc(profile["affiliation"]["href"])}" target="_blank" rel="noopener noreferrer">{esc(profile["affiliation"]["label"])}</a></p>
-      <p class="sidebar-location">{esc(profile["location"])}</p>
+      <p class="sidebar-affiliation"><a href="{esc(profile["affiliation"]["href"])}" target="_blank" rel="noopener noreferrer">{text(profile["affiliation"]["label"])}</a></p>
+      <p class="sidebar-location">{text(profile["location"])}</p>
       <ul class="sidebar-profiles">{profiles}</ul>
       <div class="sidebar-mentor">
-        <a class="sidebar-mentor-title" href="{esc(m["cert_href"])}" target="_blank" rel="noopener noreferrer">{esc(m["title"])}<span>{esc(m["subtitle"])}</span></a>
-        <a class="sidebar-book" href="{esc(m["book_href"])}" target="_blank" rel="noopener noreferrer">{esc(m["book_label"])}</a>
+        <a class="sidebar-mentor-title" href="{esc(m["cert_href"])}" target="_blank" rel="noopener noreferrer">{text(m["title"])}<span>{text(m["subtitle"])}</span></a>
+        <a class="sidebar-book" href="{esc(m["book_href"])}" target="_blank" rel="noopener noreferrer">{text(m["book_label"])}</a>
       </div>
     </aside>"""
 
@@ -168,36 +175,42 @@ def table(headers: list[str], rows: list[list[str]]) -> str:
 def build_home(profile, home, articles) -> str:
     pubs = "".join(
         f"""<article class="list-card">
-          <h3><a href="{esc(p["href"])}">{esc(p["title"])}</a></h3>
-          <p class="meta">{esc(p["authors"])}</p>
-          <p class="meta">{esc(p["venue"])}</p>
+          <h3><a href="{esc(p["href"])}">{text(p["title"])}</a></h3>
+          <p class="meta">{text(p["authors"])}</p>
+          <p class="meta">{text(p["venue"])}</p>
           <p class="actions"><a href="{esc(p["href"])}">Details</a> · <a href="{esc(p["doi"])}" target="_blank" rel="noopener noreferrer">DOI</a></p>
         </article>"""
         for p in home["selected_publications"]
     )
     leads = "".join(
-        f'<li><a href="{esc(i["href"])}" target="_blank" rel="noopener noreferrer">{esc(i["label"])}</a></li>'
+        f'<li><a href="{esc(i["href"])}" target="_blank" rel="noopener noreferrer">{text(i["label"])}</a></li>'
         for i in home["leadership_highlights"]
     )
     honors = "".join(
-        f'<li><a href="{esc(i["href"])}" target="_blank" rel="noopener noreferrer">{esc(i["label"])}</a></li>'
+        f'<li><a href="{esc(i["href"])}" target="_blank" rel="noopener noreferrer">{text(i["label"])}</a></li>'
         for i in home["selected_honors"]
     )
+    featured_articles = [a for a in articles if a.get("kind") == "article"][:2]
     arts = "".join(
         f"""<article class="list-card">
-          <h3><a href="{esc(a["href"])}" target="_blank" rel="noopener noreferrer">{esc(a["title"])}</a></h3>
-          <p class="meta">{esc(a["source"])} · {esc(a["detail"])}</p>
-          <p>{esc(a["summary"])}</p>
+          <h3><a href="{esc(a["href"])}" target="_blank" rel="noopener noreferrer">{text(a["title"])}</a></h3>
+          <p class="meta">{text(a["source"])} · {text(a["detail"])}</p>
+          <p>{text(a["summary"])}</p>
         </article>"""
-        for a in articles[:2]
+        for a in featured_articles
     )
+    about_html = paragraphs(profile["about"])
     content = f"""
         <header class="page-intro">
-          <p class="eyebrow">Professional overview</p>
-          <h1>{esc(profile["full_name"])}</h1>
-          <p class="lede">{esc(profile["role"])}</p>
-          <p class="intro-text">{esc(profile["about"])}</p>
+          <h1>{text(profile["full_name"])}</h1>
+          <p class="lede">{text(profile["role"])}</p>
+          <p class="meta">{text(profile["credentials"][0]["label"])} · {text(profile["credentials"][1]["label"])}</p>
+          <p class="meta"><a href="{esc(profile["affiliation"]["href"])}" target="_blank" rel="noopener noreferrer">{text(profile["affiliation"]["label"])}</a></p>
         </header>
+        <section class="content-section" id="about">
+          <h2>About</h2>
+          {about_html}
+        </section>
         <section class="content-section">
           <div class="section-head">
             <h2>Selected publications</h2>
@@ -207,8 +220,8 @@ def build_home(profile, home, articles) -> str:
         </section>
         <section class="content-section">
           <div class="section-head">
-            <h2>Professional leadership</h2>
-            <a class="section-link" href="/service/">View professional service</a>
+            <h2>Professional service</h2>
+            <a class="section-link" href="/service/">View all service</a>
           </div>
           <ul class="plain-list">{leads}</ul>
         </section>
@@ -221,7 +234,7 @@ def build_home(profile, home, articles) -> str:
         </section>
         <section class="content-section">
           <div class="section-head">
-            <h2>Recent technical articles</h2>
+            <h2>Recent articles</h2>
             <a class="section-link" href="/articles/">View articles</a>
           </div>
           <div class="stack-list">{arts}</div>
@@ -249,8 +262,8 @@ def build_home(profile, home, articles) -> str:
     }
     extra = f'<script type="application/ld+json">{json.dumps(person_ld, indent=2)}</script>'
     return page_shell(
-        title="Siva Bayyavarapu | Enterprise Integration & Cloud Systems",
-        description="Lead Software Engineer and researcher working on enterprise integration, cloud systems, distributed platforms, and trustworthy AI.",
+        title="Siva Bayyavarapu | Lead Software Engineer and Researcher",
+        description="Lead Software Engineer at Docusign. Research, IEEE standards work, and mentoring in enterprise software and AI.",
         canonical="https://sivabayyavarapu.com/",
         active="home",
         content=content,
@@ -264,23 +277,22 @@ def build_experience(profile, experience) -> str:
     for job in experience:
         highlights = ""
         if job.get("highlights"):
-            highlights = "<ul>" + "".join(f"<li>{esc(h)}</li>" for h in job["highlights"]) + "</ul>"
+            highlights = "<ul>" + "".join(f"<li>{text(h)}</li>" for h in job["highlights"]) + "</ul>"
         blocks.append(
             f"""<article class="experience-item">
-            <div class="experience-head"><h2>{esc(job["org"])}</h2><time>{esc(job["period"])}</time></div>
-            <p class="meta">{esc(job["title"])}</p>
-            <p>{esc(job["summary"])}</p>
+            <div class="experience-head"><h2>{text(job["org"])}</h2><time>{text(job["period"])}</time></div>
+            <p class="meta">{text(job["title"])}</p>
+            <p>{text(job["summary"])}</p>
             {highlights}
           </article>"""
         )
     content = f"""
-        <header class="page-intro"><h1>Professional experience</h1>
-        <p class="intro-text">Employment history in reverse chronological order, focused on enterprise platforms, integration, and distributed systems.</p></header>
+        <header class="page-intro"><h1>Experience</h1></header>
         <div class="stack-list">{''.join(blocks)}</div>
 """
     return page_shell(
-        title="Professional Experience | Siva Bayyavarapu",
-        description="Professional experience of Siva Bayyavarapu across Docusign, Salesforce, and prior engineering roles.",
+        title="Experience | Siva Bayyavarapu",
+        description="Professional experience across Docusign, Salesforce, and earlier engineering roles.",
         canonical="https://sivabayyavarapu.com/experience/",
         active="experience",
         content=content,
@@ -293,71 +305,56 @@ def build_service(profile, service) -> str:
     standards = "".join(
         f"""<article class="list-card">
           <h3>{link_or_text(s["role"] + ", " + s["body"], s.get("href"))}</h3>
-          <p class="meta">{esc(s["organization"])} · {esc(s["period"])} · {esc(s["status"])}</p>
-          <p>{esc(s["description"])}</p>
+          <p class="meta">{text(s["organization"])} · {text(s["period"])}</p>
+          <p>{text(s["description"])}</p>
         </article>"""
         for s in service["standards"]
     )
     society = "".join(
-        f"<li><strong>{esc(s['role'])}</strong> — {link_or_text(s['organization'], s.get('href'))} <span class=\"meta\">({esc(s['period'])} · {esc(s.get('status', 'verified'))})</span></li>"
+        f"<li><strong>{text(s['role'])}</strong> — {link_or_text(s['organization'], s.get('href'))} <span class=\"meta\">({text(s['period'])})</span></li>"
         for s in service["society_leadership"]
     )
     chair_rows = [
         [
-            esc(r["conference"]),
-            esc(r["year"]),
-            esc(r["role"]),
-            link_or_text("Reference", r["href"]) if r.get("href") else "—",
+            link_or_text(r["conference"], r.get("href")),
+            text(r["year"]),
+            text(r["role"]),
         ]
         for r in service["chair_appointments"]
     ]
     tpc_rows = [
         [
-            esc(r["name"]),
-            esc(r["acronym"]),
-            esc(r["year"]),
-            esc(r["role"]),
-            link_or_text("Reference", r["href"]) if r.get("href") else "—",
+            link_or_text(r["name"], r.get("href")),
+            text(r["year"]),
+            text(r["role"]),
         ]
         for r in service["tpc"]
     ]
     journal_rows = [
-        [esc(r["journal"]), esc(r["publisher"]), esc(r["role"]), esc(r["period"])]
+        [text(r["journal"]), text(r["publisher"]), text(r["role"]), text(r["period"])]
         for r in service["journal_review"]
     ]
-    conf_rev = "".join(f"<li>{esc(r['venue'])} ({esc(r['year'])})</li>" for r in service["conference_review"] if "CONFIRM" not in (r.get("notes") or ""))
+    conf_rev = "".join(f"<li>{text(r['venue'])} ({text(r['year'])})</li>" for r in service["conference_review"])
     judging = "".join(
-        f"<li><strong>{esc(j['role'])}</strong> — {link_or_text(j['activity'], j.get('href'))} <span class=\"meta\">({esc(j['period'])})</span></li>"
+        f"<li><strong>{text(j['role'])}</strong> — {link_or_text(j['activity'], j.get('href'))} <span class=\"meta\">({text(j['period'])})</span></li>"
         for j in service["judging"]
     )
-    m = service["summary_metrics"]
     content = f"""
-        <header class="page-intro"><h1>Professional service</h1>
-        <p class="intro-text">Standards development, society leadership, conference appointments, peer review, and independent evaluation. Public references are linked where available.</p></header>
-        <section class="content-section"><h2>Standards development</h2><div class="stack-list">{standards}</div></section>
-        <section class="content-section"><h2>Professional society leadership</h2><ul class="plain-list">{society}</ul></section>
-        <section class="content-section"><h2>Conference leadership and chair appointments</h2>
-        {table(["Conference", "Year", "Role", "Official reference"], chair_rows)}</section>
-        <section class="content-section"><h2>Technical program committees</h2>
-        {table(["Conference", "Acronym", "Year", "Role", "Official reference"], tpc_rows)}</section>
-        <section class="content-section"><h2>Journal peer review</h2>
-        {table(["Journal", "Publisher", "Role", "Period"], journal_rows)}
-        <p class="note">Review counts are held privately to preserve reviewer confidentiality. Web of Science records a substantial verified reviewing profile.</p></section>
-        <section class="content-section"><h2>Conference peer review</h2><ul class="compact-columns">{conf_rev}</ul></section>
-        <section class="content-section"><h2>Independent judging and evaluation</h2><ul class="plain-list">{judging}</ul></section>
-        <section class="content-section"><h2>Service summary</h2>
-        <ul class="plain-list">
-          <li>Conference chair appointments listed: {m["chair_appointments"]}</li>
-          <li>TPC appointments listed: {m["tpc_appointments"]}</li>
-          <li>Conference reviewing venues listed: {m["conference_review_venues"]}</li>
-          <li>Journal reviewing venues listed: {m["journal_review_venues"]}</li>
-          <li>Independent judging activities listed: {m["judging_activities"]}</li>
-        </ul>
-        <p class="note">{esc(m["notes"])}</p></section>
+        <header class="page-intro"><h1>Professional service</h1></header>
+        <section class="content-section"><h2>Standards Development</h2><div class="stack-list">{standards}</div></section>
+        <section class="content-section"><h2>Professional Society Leadership</h2><ul class="plain-list">{society}</ul></section>
+        <section class="content-section"><h2>Conference Leadership</h2>
+        {table(["Conference", "Year", "Role"], chair_rows)}</section>
+        <section class="content-section"><h2>Technical Program Committees</h2>
+        {table(["Conference", "Year", "Role"], tpc_rows)}</section>
+        <section class="content-section"><h2>Journal Peer Review</h2>
+        {table(["Journal", "Publisher", "Role", "Period"], journal_rows)}</section>
+        <section class="content-section"><h2>Conference Peer Review</h2><ul class="compact-columns">{conf_rev}</ul></section>
+        <section class="content-section"><h2>Judging</h2><ul class="plain-list">{judging}</ul></section>
 """
     return page_shell(
         title="Professional Service | Siva Bayyavarapu",
-        description="IEEE standards leadership, society roles, conference chairs, TPC service, peer review, and judging.",
+        description="IEEE standards work, society roles, conference chairs, TPC service, peer review, and judging.",
         canonical="https://sivabayyavarapu.com/service/",
         active="service",
         content=content,
@@ -368,25 +365,29 @@ def build_service(profile, service) -> str:
 
 def build_speaking(profile, speaking) -> str:
     def items(rows):
-        return "".join(
-            f"""<article class="list-card">
-              <h3>{esc(r["title"])}</h3>
-              <p class="meta">{esc(r["type"])} · {esc(r["event"])} · {esc(r["year"])}</p>
-              <p class="actions">{link_or_text("Event page", r.get("href")) if r.get("href") else "—"}</p>
+        out = []
+        for r in rows:
+            actions = ""
+            if r.get("href"):
+                actions = f'<p class="actions">{link_or_text("Event details", r.get("href"))}</p>'
+            out.append(
+                f"""<article class="list-card">
+              <h3>{text(r["title"])}</h3>
+              <p class="meta">{text(r["type"])} · {text(r["event"])} · {text(r["year"])}</p>
+              {actions}
             </article>"""
-            for r in rows
-        )
+            )
+        return "".join(out)
 
     content = f"""
-        <header class="page-intro"><h1>Speaking and presentations</h1>
-        <p class="intro-text">Keynotes, invited talks, and community technical presentations. Talk types follow the verified program role.</p></header>
+        <header class="page-intro"><h1>Speaking</h1></header>
         <section class="content-section"><h2>Keynotes</h2><div class="stack-list">{items(speaking["keynotes"])}</div></section>
-        <section class="content-section"><h2>Invited and industry talks</h2><div class="stack-list">{items(speaking["invited_talks"])}</div></section>
-        <section class="content-section"><h2>Community technical talks</h2><div class="stack-list">{items(speaking["community_talks"])}</div></section>
+        <section class="content-section"><h2>Invited Talks</h2><div class="stack-list">{items(speaking["invited_talks"])}</div></section>
+        <section class="content-section"><h2>Technical Talks</h2><div class="stack-list">{items(speaking["community_talks"])}</div></section>
 """
     return page_shell(
         title="Speaking | Siva Bayyavarapu",
-        description="Keynotes, invited talks, and technical presentations by Siva Bayyavarapu.",
+        description="Keynotes, invited talks, and technical presentations.",
         canonical="https://sivabayyavarapu.com/speaking/",
         active="speaking",
         content=content,
@@ -396,10 +397,10 @@ def build_speaking(profile, speaking) -> str:
 
 
 def build_recognition(profile, recognition) -> str:
-    def bullets(rows, title_key="title"):
+    def bullets(rows):
         out = []
         for r in rows:
-            label = r[title_key]
+            label = r["title"]
             org = r.get("organization", "")
             detail = r.get("detail") or r.get("year") or ""
             text = f"{label} — {org}"
@@ -409,17 +410,16 @@ def build_recognition(profile, recognition) -> str:
         return "".join(out)
 
     content = f"""
-        <header class="page-intro"><h1>Honors and recognition</h1>
-        <p class="intro-text">Fellowships, professional grades, research awards, mentorship recognition, and selected external profiles.</p></header>
+        <header class="page-intro"><h1>Honors and recognition</h1></header>
         <section class="content-section"><h2>Fellowships</h2><ul class="plain-list">{bullets(recognition["fellowships"])}</ul></section>
         <section class="content-section"><h2>Professional grades</h2><ul class="plain-list">{bullets(recognition["professional_grades"])}</ul></section>
         <section class="content-section"><h2>Research awards</h2><ul class="plain-list">{bullets(recognition["research_awards"])}</ul></section>
         <section class="content-section"><h2>Mentorship recognition</h2><ul class="plain-list">{bullets(recognition["mentorship_recognition"])}</ul></section>
-        <section class="content-section"><h2>External profiles and media</h2><ul class="plain-list">{bullets(recognition["media"])}</ul></section>
+        <section class="content-section"><h2>Articles and interviews</h2><ul class="plain-list">{bullets(recognition["media"])}</ul></section>
 """
     return page_shell(
         title="Honors and Recognition | Siva Bayyavarapu",
-        description="Fellowships, awards, and professional recognition for Siva Bayyavarapu.",
+        description="Fellowships, awards, and professional recognition.",
         canonical="https://sivabayyavarapu.com/recognition/",
         active="recognition",
         content=content,
@@ -429,24 +429,29 @@ def build_recognition(profile, recognition) -> str:
 
 
 def build_articles(profile, articles) -> str:
-    cards = "".join(
-        f"""<article class="list-card">
-          <h2><a href="{esc(a["href"])}" target="_blank" rel="noopener noreferrer">{esc(a["title"])}</a></h2>
-          <p class="meta">{esc(a["source"])} · {esc(a["detail"])}</p>
-          <p>{esc(a["summary"])}</p>
-          <p class="actions"><a href="{esc(a["href"])}" target="_blank" rel="noopener noreferrer">Read article</a>
+    authored = [a for a in articles if a.get("kind") == "article"]
+    interviews = [a for a in articles if a.get("kind") != "article"]
+
+    def cards(rows):
+        return "".join(
+            f"""<article class="list-card">
+          <h2><a href="{esc(a["href"])}" target="_blank" rel="noopener noreferrer">{text(a["title"])}</a></h2>
+          <p class="meta">{text(a["source"])} · {text(a["detail"])}</p>
+          <p>{text(a["summary"])}</p>
+          <p class="actions"><a href="{esc(a["href"])}" target="_blank" rel="noopener noreferrer">{'Publication' if a.get('kind') == 'article' else 'Profile'}</a>
           {f' · <a href="{esc(a["details_href"])}">Details</a>' if a.get("details_href") else ""}</p>
         </article>"""
-        for a in articles
-    )
+            for a in rows
+        )
+
     content = f"""
-        <header class="page-intro"><h1>Technical articles</h1>
-        <p class="intro-text">Independently published professional articles. Magazine pieces are listed separately from peer-reviewed research papers.</p></header>
-        <div class="stack-list">{cards}</div>
+        <header class="page-intro"><h1>Articles and interviews</h1></header>
+        <section class="content-section"><h2>Articles</h2><div class="stack-list">{cards(authored)}</div></section>
+        <section class="content-section"><h2>Interviews and profiles</h2><div class="stack-list">{cards(interviews)}</div></section>
 """
     return page_shell(
-        title="Technical Articles | Siva Bayyavarapu",
-        description="BCS ITNOW and IEEE Computer Society technical articles by Siva Bayyavarapu.",
+        title="Articles and Interviews | Siva Bayyavarapu",
+        description="Technical articles and professional interviews.",
         canonical="https://sivabayyavarapu.com/articles/",
         active="articles",
         content=content,
@@ -458,26 +463,27 @@ def build_articles(profile, articles) -> str:
 def build_mentorship(profile) -> str:
     m = profile["mentorship"]
     content = f"""
-        <header class="page-intro"><h1>Mentorship and community outreach</h1>
-        <p class="intro-text">Mentoring, student engagement, and community technical outreach. This page is not a commercial coaching service.</p></header>
-        <section class="content-section"><h2>ADPList mentoring</h2>
-          <p><a href="{esc(m["cert_href"])}" target="_blank" rel="noopener noreferrer">{esc(m["title"])} — {esc(m["subtitle"])}</a></p>
-          <p><a href="{esc(m["book_href"])}" target="_blank" rel="noopener noreferrer">{esc(m["book_label"])}</a></p>
+        <header class="page-intro"><h1>Mentorship</h1>
+        <p class="intro-text">I enjoy mentoring engineers and sharing what I've learned throughout my career. Through ADPList and my involvement with professional communities, I get to meet people at different stages of their careers and learn from their experiences as well.</p></header>
+        <section class="content-section"><h2>ADPList</h2>
+          <p><a href="{esc(m["cert_href"])}" target="_blank" rel="noopener noreferrer">{text(m["title"])}</a></p>
+          <p class="meta">{text(m["subtitle"])}</p>
+          <p><a href="{esc(m["book_href"])}" target="_blank" rel="noopener noreferrer">{text(m["book_label"])}</a></p>
         </section>
-        <section class="content-section"><h2>SCORE mentoring</h2>
-          <p><a href="https://www.score.org/in/indianapolis/mentors/siva-rama-krishna-varma-bayyavarapu/" target="_blank" rel="noopener noreferrer">SCORE Indianapolis mentor</a></p>
+        <section class="content-section"><h2>SCORE</h2>
+          <p><a href="https://www.score.org/in/indianapolis/mentors/siva-rama-krishna-varma-bayyavarapu/" target="_blank" rel="noopener noreferrer">SCORE Indianapolis mentor profile</a></p>
         </section>
-        <section class="content-section"><h2>IEEE student and STEM outreach</h2>
+        <section class="content-section"><h2>IEEE community outreach</h2>
           <ul class="plain-list">
-            <li>IEEE Central Indiana Section Student Activities Committee leadership and annual student branch engagement</li>
-            <li>STEM Exploration Day outreach with IEEE Central Indiana Section</li>
-            <li>IEEE Central Indiana Tech Talk Series presentations on governed agentic systems</li>
+            <li>Student Activities Committee work with IEEE Central Indiana Section</li>
+            <li>STEM Exploration Day with IEEE Central Indiana Section</li>
+            <li>IEEE Central Indiana Tech Talk Series</li>
           </ul>
         </section>
 """
     return page_shell(
         title="Mentorship | Siva Bayyavarapu",
-        description="ADPList and SCORE mentoring plus IEEE student and STEM outreach.",
+        description="Mentoring through ADPList, SCORE, and IEEE community outreach.",
         canonical="https://sivabayyavarapu.com/mentorship/",
         active="mentorship",
         content=content,
@@ -487,17 +493,18 @@ def build_mentorship(profile) -> str:
 
 
 def build_contact(profile) -> str:
+    m = profile["mentorship"]
     content = f"""
         <header class="page-intro"><h1>Contact</h1>
-        <p class="intro-text">Research collaboration, speaking, reviewing, and technical discussion.</p></header>
+        <p class="intro-text">Feel free to reach out if you'd like to discuss research, collaborate on a project, or invite me to speak at an event.</p></header>
         <section class="content-section">
-          <p><a class="btn btn-primary" href="mailto:{esc(profile["email"])}">{esc(profile["email"])}</a></p>
-          <p class="meta">Prefer email for professional and research correspondence.</p>
+          <p>Email: <a href="mailto:{esc(profile["email"])}">{text(profile["email"])}</a></p>
+          <p>For mentorship, you can <a href="{esc(m["book_href"])}" target="_blank" rel="noopener noreferrer">book a session through ADPList</a>.</p>
         </section>
 """
     return page_shell(
         title="Contact | Siva Bayyavarapu",
-        description="Contact Siva Bayyavarapu for research collaboration, speaking, and technical discussion.",
+        description="Contact Siva Bayyavarapu.",
         canonical="https://sivabayyavarapu.com/contact/",
         active="contact",
         content=content,
@@ -524,7 +531,6 @@ def main() -> None:
     (ROOT / "mentorship" / "index.html").write_text(build_mentorship(profile), encoding="utf-8")
     (ROOT / "contact" / "index.html").write_text(build_contact(profile), encoding="utf-8")
 
-    # Shared header for research pages that inject navigation via JS (no active state).
     (ROOT / "includes" / "header.html").write_text(nav("").strip() + "\n", encoding="utf-8")
     print("Generated portfolio pages.")
 

@@ -5,7 +5,6 @@
       "event": "AICCoNS 2026",
       "type": "Keynote",
       "year": "2026",
-      "status": "completed",
       "href": "https://2026.aiccons.com/keynote_speakers/bayyavarapu-siva-rama-krishna-varma/"
     },
     {
@@ -13,7 +12,6 @@
       "event": "EAMCON 2026",
       "type": "Keynote",
       "year": "2026",
-      "status": "completed",
       "href": "https://2026.eamcon.in/keynote_speakers/siva-rama-krishna-varma-bayyavarapu-2/"
     },
     {
@@ -21,7 +19,6 @@
       "event": "CISCom 2026",
       "type": "Keynote",
       "year": "2026",
-      "status": "completed",
       "href": "https://2026oct.ciscom.org/keynote_speakers/siva-rama-krishna-varma-bayyavarapu/"
     },
     {
@@ -29,7 +26,6 @@
       "event": "ICCIDC",
       "type": "Keynote",
       "year": "2026",
-      "status": "completed",
       "href": "https://iccidc.com/keynote_speakers/siva-rama-krishna-varma-bayyavarapu/"
     }
   ],
@@ -39,15 +35,13 @@
       "event": "IEEE AIC 2026",
       "type": "Invited talk",
       "year": "2026",
-      "status": "completed",
       "href": "https://www.scrs.in/conference/aic2026/speaker/talk/22725"
     },
     {
       "title": "The Promise of Intelligent Architecture & Emerging Technology",
       "event": "ACM Fremont Professional Chapter",
-      "type": "Industry technical talk",
+      "type": "Technical talk",
       "year": "2026",
-      "status": "completed",
       "href": null
     }
   ],
@@ -57,7 +51,6 @@
       "event": "IEEE Central Indiana Tech Talk Series",
       "type": "Technical talk",
       "year": "2026",
-      "status": "completed",
       "href": null
     },
     {
@@ -65,7 +58,6 @@
       "event": "IEEE Central Indiana Tech Talk Series",
       "type": "Technical talk",
       "year": "2026",
-      "status": "completed",
       "href": null
     },
     {
@@ -73,15 +65,7 @@
       "event": "IEEE Central Indiana Tech Talk Series",
       "type": "Technical talk",
       "year": "2026",
-      "status": "completed",
       "href": null
-    }
-  ],
-  "upcoming_notes": [
-    {
-      "item": "RTC 2026 accepted speaker (CQR track)",
-      "status": "CONFIRMED_ACCEPTANCE",
-      "notes": "Accepted speaker proposal on non-human identity lifecycle governance; confirm final program before listing as completed."
     }
   ]
 }
