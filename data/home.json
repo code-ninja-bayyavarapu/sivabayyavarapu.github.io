@@ -18,14 +18,14 @@
       "href": "https://sagroups.ieee.org/p7022/"
     },
     {
-      "label": "Best Paper Award, AICCoNS 2026",
-      "detail": "Automated Compliance Drift Detection in Enterprise Agreements",
-      "href": "https://aiccons.com/awards/awardees/"
+      "label": "Keynote, CISCom 2026",
+      "detail": "University of Malta · Reliability Patterns for Enterprise Integrations",
+      "href": "https://2026oct.ciscom.org/keynote_speakers/siva-rama-krishna-varma-bayyavarapu/"
     },
     {
-      "label": "Keynote, AICCoNS 2026",
-      "detail": "From Alerts to Autonomy: Event-Correlated Agent Frameworks for Self-Healing Enterprises",
-      "href": "https://2026.aiccons.com/keynote_speakers/bayyavarapu-siva-rama-krishna-varma/"
+      "label": "Presented paper at IEEE IRI 2026",
+      "detail": "Acceptance rate under 30%",
+      "href": "/research/event-correlated-mcp-agents.html"
     }
   ],
   "featured_articles": [
