@@ -261,7 +261,13 @@ html.dark .theme-toggle::before { content: "☀"; }
 .card-eyebrow { color: var(--accent); }
 
 .gallery-section { padding-bottom: clamp(2.5rem, 2rem + 1.5vw, 4rem); }
-.content-section .gallery-carousel { margin-top: 18px; }
+.content-section .gallery-carousel { margin-top: 12px; }
+.gallery-heading {
+  margin: 22px 0 0;
+  font-size: clamp(1.05rem, 1rem + 0.25vw, 1.2rem);
+  letter-spacing: -.015em;
+  font-weight: 700;
+}
 .gallery-carousel {
   overflow: hidden;
   border: 1px solid var(--border);

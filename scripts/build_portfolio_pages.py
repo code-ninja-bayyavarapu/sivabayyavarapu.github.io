@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "photos7"
+ASSET_V = "photos8"
 
 
 def load(name: str):
@@ -165,7 +165,11 @@ def table(headers: list[str], rows: list[list[str]]) -> str:
     return f'<div class="table-scroll"><table class="data-table"><thead><tr>{th}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
 
 
-def photo_carousel(items: list[dict], label: str = "Photo gallery") -> str:
+def photo_carousel(
+    items: list[dict],
+    label: str = "Photo gallery",
+    heading: str | None = None,
+) -> str:
     if not items:
         return ""
     slides = "".join(
@@ -175,7 +179,8 @@ def photo_carousel(items: list[dict], label: str = "Photo gallery") -> str:
         </figure>"""
         for item in items
     )
-    return f"""<div class="gallery-carousel" data-gallery data-autoplay="5000" aria-roledescription="carousel" aria-label="{esc(label)}">
+    title = f'<h3 class="gallery-heading">{text(heading)}</h3>' if heading else ""
+    return f"""{title}<div class="gallery-carousel" data-gallery data-autoplay="5000" aria-roledescription="carousel" aria-label="{esc(label)}">
           <div class="gallery-frame">
             <div class="gallery-viewport">
               <div class="gallery-track">{slides}</div>
@@ -370,7 +375,7 @@ def build_service(profile, service) -> str:
                   "alt": "Organized annual SAC meeting as SAC Chair, IEEE Central Indiana",
                   "caption": "Organized annual SAC meeting as SAC Chair",
               },
-          ], "Community service photos")}
+          ], "Community service photos", heading="From the community")}
         </section>
 """
     return page_shell(
@@ -421,7 +426,7 @@ def build_speaking(profile, speaking) -> str:
                   "alt": "Panel member at the IEEE Central Indiana Student Activities annual meeting",
                   "caption": "Panel member at the IEEE Central Indiana Student Activities annual meeting",
               },
-          ], "Speaking event photos")}
+          ], "Speaking event photos", heading="From recent talks")}
         </section>
 """
     return page_shell(
