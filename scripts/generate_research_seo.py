@@ -24,6 +24,80 @@ PERSON = {
 # arXiv/Semantic Scholar records already mirrored on existing pages or indexes.
 PUBLICATIONS = [
     {
+        "slug": "ai-code-generation-hitl-workflow",
+        "status": "Published",
+        "record_label": "BCS magazine article",
+        "status_note": "ITNOW (BCS / Oxford University Press); publisher abstract available; full text may require subscription",
+        "findings_heading": "Key insights",
+        "title": "AI Code Generation: How to Build a Human-in-the-Loop Workflow",
+        "short_title": "AI Code Generation: How to Build a Human-in-the-Loop Workflow",
+        "authors": ["Siva Bayyavarapu"],
+        "venue_type": "journal",
+        "venue": "ITNOW",
+        "venue_short": "ITNOW",
+        "publisher": "Oxford University Press",
+        "date": "Winter 2026",
+        "date_iso": "2026-11-18",
+        "pages": "58-59",
+        "doi": "10.1093/itnow/bwag125",
+        "same_as": [
+            "https://doi.org/10.1093/itnow/bwag125",
+            "https://academic.oup.com/itnow/article-abstract/68/4/58/9090191",
+        ],
+        "keywords": [
+            "AI code generation",
+            "human-in-the-loop",
+            "software engineering workflow",
+            "trustworthy AI",
+            "developer productivity",
+            "enterprise software",
+        ],
+        "abstract": "The goal of human-in-the-loop development is not to slow AI down. Rather, Siva Bayyavarapu FBCS, Lead Engineer, Docusign Inc, explains why the goal is to achieve trustworthy acceleration.",
+        "problem": "Teams adopting AI code generation need ways to keep human judgment in the loop so delivery can accelerate without sacrificing trustworthiness.",
+        "contributions": [
+            "Frames human-in-the-loop AI code generation as a route to trustworthy acceleration rather than slower delivery.",
+        ],
+        "methodology": "Professional magazine article published in ITNOW (BCS, The Chartered Institute for IT) via Oxford University Press. Full-text access is controlled by the publisher; only the publisher abstract is used on this site.",
+        "findings": "The publisher abstract states that the goal of human-in-the-loop development is trustworthy acceleration, not slowing AI down.",
+        "related_research": "Connects to site work on trustworthy AI, policy-compliant multi-agent systems, and governed enterprise AI practice.",
+        "scope": "A short BCS ITNOW magazine article (pp. 58–59). It is not classified here as a peer-reviewed conference or journal research paper.",
+        "limitations": "Full article text is publisher-restricted. This page uses only verified bibliographic metadata and the publicly available publisher abstract, and does not reconstruct unpublished technical detail.",
+        "resources": [
+            {"label": "Official publisher abstract (Oxford Academic)", "href": "https://academic.oup.com/itnow/article-abstract/68/4/58/9090191"},
+            {"label": "DOI record", "href": "https://doi.org/10.1093/itnow/bwag125"},
+        ],
+        "related_pubs": [
+            "policy-compliant-multi-agent-orchestration",
+            "tbivl-identity-verification",
+            "event-correlated-mcp-agents",
+            "service-health-engineering",
+        ],
+        "related_articles": [
+            {"label": "Four Gates for Enterprise AI", "href": "https://www.computer.org/publications/tech-news/trends/four-gates-for-enterprise-ai"},
+        ],
+        "topics": [
+            "trustworthy-ai-agent-identity-governance",
+        ],
+        "ieee_cite": 'S. Bayyavarapu, "AI Code Generation: How to Build a Human-in-the-Loop Workflow," ITNOW, vol. 68, no. 4, pp. 58-59, Winter 2026, doi: 10.1093/itnow/bwag125.',
+        "apa_cite": "Bayyavarapu, S. (2026). AI code generation: How to build a human-in-the-loop workflow. ITNOW, 68(4), 58-59. https://doi.org/10.1093/itnow/bwag125",
+        "bibtex_key": "bayyavarapu2026aitnowhitl",
+        "bibtex_type": "article",
+        "bibtex_fields": {
+            "author": "Bayyavarapu, Siva",
+            "title": "AI Code Generation: How to Build a Human-in-the-Loop Workflow",
+            "journal": "ITNOW",
+            "year": "2026",
+            "volume": "68",
+            "number": "4",
+            "pages": "58--59",
+            "publisher": "Oxford University Press",
+            "doi": "10.1093/itnow/bwag125",
+            "url": "https://doi.org/10.1093/itnow/bwag125",
+            "note": "BCS, The Chartered Institute for IT; Winter 2026",
+        },
+        "description": "BCS ITNOW article on human-in-the-loop AI code generation and trustworthy acceleration.",
+    },
+    {
         "slug": "service-health-engineering",
         "status": "Published",
         "record_label": "IEEE published",
@@ -1171,6 +1245,7 @@ TOPIC_HUBS = [
             "How should audit trails represent negotiated multi-agent decisions for regulated environments?",
         ],
         "pubs": [
+            "ai-code-generation-hitl-workflow",
             "tbivl-identity-verification",
             "policy-compliant-multi-agent-orchestration",
             "aintma-agentic-test-management",
@@ -1683,9 +1758,11 @@ def render_research_index(pubs_by_slug: dict) -> str:
                 ext = f'<a href="https://doi.org/{esc(doi)}" target="_blank" rel="noopener noreferrer">DOI</a>'
             authors = ", ".join(pub["authors"])
             venue_line = pub["venue_short"]
-            year = (pub.get("date") or "")[:4]
-            if year and year not in venue_line:
+            year = (pub.get("date_iso") or pub.get("date") or "")[:4]
+            if year.isdigit() and year not in venue_line:
                 venue_line = f"{venue_line}, {year}"
+            elif pub.get("date") and pub["date"] not in venue_line and not year.isdigit():
+                venue_line = f"{venue_line}, {pub['date']}"
             out.append(
                 f"""          <li class="academic-pub">
             <p class="academic-pub-title"><a href="{esc(pub["slug"])}.html">{esc(pub["title"])}</a></p>

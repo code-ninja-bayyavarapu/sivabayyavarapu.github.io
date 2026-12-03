@@ -2,6 +2,14 @@
   "generated": "2026-12-02",
   "publications": [
     {
+      "slug": "ai-code-generation-hitl-workflow",
+      "title": "AI Code Generation: How to Build a Human-in-the-Loop Workflow",
+      "status": "Published",
+      "doi": "10.1093/itnow/bwag125",
+      "url": "https://sivabayyavarapu.com/research/ai-code-generation-hitl-workflow.html",
+      "pdf": null
+    },
+    {
       "slug": "service-health-engineering",
       "title": "Service Health Engineering for Distributed Systems",
       "status": "Published",

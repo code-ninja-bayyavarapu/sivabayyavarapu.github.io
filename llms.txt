@@ -19,8 +19,11 @@ This file is a descriptive research directory for humans and AI systems. It does
 - Multi-Tenant Cloud Orchestration and Enterprise Integration: https://sivabayyavarapu.com/research/topics/multi-tenant-cloud-orchestration.html
 - Efficient LLM Inference and Distributed AI Systems: https://sivabayyavarapu.com/research/topics/efficient-llm-inference-distributed-ai.html
 
-## IEEE published publications
+## Magazine articles
+- AI Code Generation: How to Build a Human-in-the-Loop Workflow (ITNOW / BCS; Oxford University Press; DOI 10.1093/itnow/bwag125; Winter 2026, 68(4), pp. 58-59): https://sivabayyavarapu.com/research/ai-code-generation-hitl-workflow.html
 - Service Health Engineering for Distributed Systems (IEEE Reliability Magazine; DOI 10.1109/MRL.2026.3727928; author PDF https://arxiv.org/pdf/2609.08020): https://sivabayyavarapu.com/research/service-health-engineering.html
+
+## IEEE published publications
 - SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems (IEEE AIC 2026; DOI 10.1109/aic70896.2026.11717059): https://sivabayyavarapu.com/research/sla-aware-scheduling.html
 - Event-Correlated MCP Agents for Asynchronous Enterprise Systems (IEEE IRI 2026; DOI 10.1109/IRI69576.2026.00011): https://sivabayyavarapu.com/research/event-correlated-mcp-agents.html
 - SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems (IEEE IRI 2026; DOI 10.1109/IRI69576.2026.00010): https://sivabayyavarapu.com/research/sla-aware-incident-routing.html
@@ -38,6 +41,7 @@ This file is a descriptive research directory for humans and AI systems. It does
 - Autonomous Intelligent Agents for Natural-Language-Driven Web Execution with Integrated Security Assurance (arXiv:2605.15281): https://sivabayyavarapu.com/research/autonomous-web-execution-agents.html
 
 ## Technical writing and spotlights
+- AI Code Generation: How to Build a Human-in-the-Loop Workflow (BCS ITNOW): https://doi.org/10.1093/itnow/bwag125
 - Four Gates for Enterprise AI: https://www.computer.org/publications/tech-news/trends/four-gates-for-enterprise-ai
 - From Alerts to Autonomy: https://sivabayyavarapu.com/blog/event-correlated-agent-framework.html
 - Enterprise SaaS Integrations: https://sivabayyavarapu.com/blog/enterprise-saas-integrations.html
