@@ -126,6 +126,7 @@ html.dark .theme-toggle::before { content: "☀"; }
 .hero-portrait-note { margin: 6px 0 0; max-width: 210px; color: var(--hero-muted); font-size: .82rem; line-height: 1.35; }
 .hero-portrait-note .text-link { display: inline-block; }
 .hero-portrait .text-link, .hero-book-link { color: #74c8f3; font-size: .86rem; font-weight: 650; }
+.hero-portrait-sub { display: block; margin-top: 2px; font-size: .72rem; font-weight: 550; letter-spacing: .01em; opacity: .9; }
 .hero-book-link { margin-top: 2px; }
 .featured-article { padding: 4px 0 0; max-width: 720px; }
 .featured-article-source { margin: 0 0 8px; color: var(--accent); font-size: .74rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
