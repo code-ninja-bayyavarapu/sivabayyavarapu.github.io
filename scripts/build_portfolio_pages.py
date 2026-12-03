@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "photos4"
+ASSET_V = "photos5"
 
 
 def load(name: str):
