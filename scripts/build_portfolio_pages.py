@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "home9"
+ASSET_V = "home10"
 
 
 def load(name: str):
@@ -362,6 +362,11 @@ def build_service(profile, service) -> str:
                   "src": "/assets/pics/community/cis-annual-awards.jpg",
                   "alt": "Presenting the Outstanding Student Award at the IEEE Central Indiana Section annual awards event",
                   "caption": "Presenting an award at the IEEE Central Indiana Section annual awards event",
+              },
+              {
+                  "src": "/assets/pics/recognition/cis-awards-recognition.jpg",
+                  "alt": "At an IEEE Central Indiana Section awards event beside the IEEE USA banner",
+                  "caption": "IEEE events leadership, Central Indiana Section awards",
               },
               {
                   "src": "/assets/pics/community/stem-exploration-day.jpg",
