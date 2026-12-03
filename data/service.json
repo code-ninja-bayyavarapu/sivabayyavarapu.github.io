@@ -7,7 +7,7 @@
       "role": "Vice Chair",
       "period": "2026–Present",
       "status": "current",
-      "description": "Working on requirements and evaluation criteria for trustworthy generative and agentic AI in enterprise applications.",
+      "description": "I help draft requirements and evaluation criteria for trustworthy generative and agentic AI used in enterprise systems.",
       "href": "https://sagroups.ieee.org/p7022/"
     }
   ],
@@ -18,7 +18,8 @@
       "role": "Student Activities Committee Chair",
       "period": "2026–Present",
       "status": "current",
-      "href": "https://ieeecentralindiana.org/officers.php"
+      "href": "https://ieeecentralindiana.org/officers.php",
+      "description": "I organize student programs for the section, including the annual SAC meeting and student awards."
     },
     {
       "id": "cis-cs-sec",
@@ -26,7 +27,8 @@
       "role": "Secretary",
       "period": "2026–Present",
       "status": "current",
-      "href": "https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture"
+      "href": "https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture",
+      "description": "I support chapter operations and organize the Tech Talk Series with industry speakers for engineers and students in the region."
     },
     {
       "id": "cis-sight",
@@ -34,7 +36,8 @@
       "role": "Vice Chair",
       "period": "2026–Present",
       "status": "current",
-      "href": "https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture"
+      "href": "https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture",
+      "description": "I help guide local humanitarian technology projects and outreach with the section SIGHT group."
     },
     {
       "id": "acm-charlotte-treasurer",
@@ -54,61 +57,287 @@
     }
   ],
   "chair_appointments": [
-    { "conference": "EAMCON", "year": "2026", "role": "Industry Chair", "href": "https://2026.eamcon.in/" },
-    { "conference": "EAMCON", "year": "2026", "role": "Session Chair", "href": "https://2026.eamcon.in/" },
-    { "conference": "AICCoNS", "year": "2026", "role": "Session Chair", "href": "https://2026.aiccons.com/" },
-    { "conference": "IEEE ICAISET", "year": "2026", "role": "Session Chair", "href": null },
-    { "conference": "IEEE IRI", "year": "2026", "role": "Session Chair", "href": null },
-    { "conference": "IJCACI", "year": "2026", "role": "Session Chair", "href": null },
-    { "conference": "ITAI", "year": "2026", "role": "Session Chair", "href": null },
-    { "conference": "IEEE MCSoC", "year": "2026", "role": "Session Chair", "href": null },
-    { "conference": "GICITE", "year": "2026", "role": "Session Chair", "href": null }
+    {
+      "conference": "EAMCON",
+      "year": "2026",
+      "role": "Industry Chair",
+      "href": "https://2026.eamcon.in/"
+    },
+    {
+      "conference": "EAMCON",
+      "year": "2026",
+      "role": "Session Chair",
+      "href": "https://2026.eamcon.in/"
+    },
+    {
+      "conference": "AICCoNS",
+      "year": "2026",
+      "role": "Session Chair",
+      "href": "https://2026.aiccons.com/"
+    },
+    {
+      "conference": "IEEE ICAISET",
+      "year": "2026",
+      "role": "Session Chair",
+      "href": null
+    },
+    {
+      "conference": "IEEE IRI",
+      "year": "2026",
+      "role": "Session Chair",
+      "href": null
+    },
+    {
+      "conference": "IJCACI",
+      "year": "2026",
+      "role": "Session Chair",
+      "href": null
+    },
+    {
+      "conference": "ITAI",
+      "year": "2026",
+      "role": "Session Chair",
+      "href": null
+    },
+    {
+      "conference": "IEEE MCSoC",
+      "year": "2026",
+      "role": "Session Chair",
+      "href": null
+    },
+    {
+      "conference": "GICITE",
+      "year": "2026",
+      "role": "Session Chair",
+      "href": null
+    }
   ],
   "tpc": [
-    { "name": "IEEE ICAISET", "acronym": "ICAISET", "year": "2026", "role": "TPC Member", "href": null },
-    { "name": "SCRS AIC", "acronym": "AIC", "year": "2026", "role": "TPC Member", "href": "https://www.scrs.in/conference/aic2026" },
-    { "name": "CCNCPS", "acronym": "CCNCPS", "year": "2026", "role": "TPC Member", "href": null },
-    { "name": "CISCom", "acronym": "CISCom", "year": "2026", "role": "TPC Member", "href": "https://2026oct.ciscom.org/" },
-    { "name": "EAMCON", "acronym": "EAMCON", "year": "2026", "role": "TPC Member", "href": "https://2026.eamcon.in/" },
-    { "name": "IEEE MCSoC", "acronym": "MCSoC", "year": "2026", "role": "TPC Member", "href": null },
-    { "name": "LACCEI", "acronym": "LACCEI", "year": "2026", "role": "TPC Member", "href": null },
-    { "name": "SASIGD", "acronym": "SASIGD", "year": "2026", "role": "TPC Member", "href": null },
-    { "name": "AIR", "acronym": "AIR", "year": "2026", "role": "TPC Member", "href": null },
-    { "name": "EEEiC", "acronym": "EEEiC", "year": "2026", "role": "TPC Member", "href": null },
-    { "name": "ICCIDC", "acronym": "ICCIDC", "year": "2026", "role": "TPC Member", "href": "https://iccidc.com/" },
-    { "name": "ISDFS", "acronym": "ISDFS", "year": "2027", "role": "TPC Member", "href": null },
-    { "name": "IEEE MCSoC", "acronym": "MCSoC", "year": "2027", "role": "TPC Member", "href": null }
+    {
+      "name": "IEEE ICAISET",
+      "acronym": "ICAISET",
+      "year": "2026",
+      "role": "TPC Member",
+      "href": null
+    },
+    {
+      "name": "SCRS AIC",
+      "acronym": "AIC",
+      "year": "2026",
+      "role": "TPC Member",
+      "href": "https://www.scrs.in/conference/aic2026"
+    },
+    {
+      "name": "CCNCPS",
+      "acronym": "CCNCPS",
+      "year": "2026",
+      "role": "TPC Member",
+      "href": null
+    },
+    {
+      "name": "CISCom",
+      "acronym": "CISCom",
+      "year": "2026",
+      "role": "TPC Member",
+      "href": "https://2026oct.ciscom.org/"
+    },
+    {
+      "name": "EAMCON",
+      "acronym": "EAMCON",
+      "year": "2026",
+      "role": "TPC Member",
+      "href": "https://2026.eamcon.in/"
+    },
+    {
+      "name": "IEEE MCSoC",
+      "acronym": "MCSoC",
+      "year": "2026",
+      "role": "TPC Member",
+      "href": null
+    },
+    {
+      "name": "LACCEI",
+      "acronym": "LACCEI",
+      "year": "2026",
+      "role": "TPC Member",
+      "href": null
+    },
+    {
+      "name": "SASIGD",
+      "acronym": "SASIGD",
+      "year": "2026",
+      "role": "TPC Member",
+      "href": null
+    },
+    {
+      "name": "AIR",
+      "acronym": "AIR",
+      "year": "2026",
+      "role": "TPC Member",
+      "href": null
+    },
+    {
+      "name": "EEEiC",
+      "acronym": "EEEiC",
+      "year": "2026",
+      "role": "TPC Member",
+      "href": null
+    },
+    {
+      "name": "ICCIDC",
+      "acronym": "ICCIDC",
+      "year": "2026",
+      "role": "TPC Member",
+      "href": "https://iccidc.com/"
+    },
+    {
+      "name": "ISDFS",
+      "acronym": "ISDFS",
+      "year": "2027",
+      "role": "TPC Member",
+      "href": null
+    },
+    {
+      "name": "IEEE MCSoC",
+      "acronym": "MCSoC",
+      "year": "2027",
+      "role": "TPC Member",
+      "href": null
+    }
   ],
   "journal_review": [
-    { "journal": "IEEE Access", "publisher": "IEEE", "role": "Reviewer", "period": "2026" },
-    { "journal": "Data in Brief", "publisher": "Elsevier", "role": "Reviewer", "period": "2026" },
-    { "journal": "MethodsX", "publisher": "Elsevier", "role": "Reviewer", "period": "2026" },
-    { "journal": "International Journal of Communication Systems", "publisher": "Wiley", "role": "Reviewer", "period": "2026" }
+    {
+      "journal": "IEEE Access",
+      "publisher": "IEEE",
+      "role": "Reviewer",
+      "period": "2026"
+    },
+    {
+      "journal": "Data in Brief",
+      "publisher": "Elsevier",
+      "role": "Reviewer",
+      "period": "2026"
+    },
+    {
+      "journal": "MethodsX",
+      "publisher": "Elsevier",
+      "role": "Reviewer",
+      "period": "2026"
+    },
+    {
+      "journal": "International Journal of Communication Systems",
+      "publisher": "Wiley",
+      "role": "Reviewer",
+      "period": "2026"
+    }
   ],
   "conference_review": [
-    { "venue": "AICCoNS", "year": "2026" },
-    { "venue": "SCRS AIC", "year": "2026" },
-    { "venue": "IEEE ICAISET", "year": "2026" },
-    { "venue": "CCNCPS", "year": "2026" },
-    { "venue": "CISCom", "year": "2026" },
-    { "venue": "EAMCON", "year": "2026" },
-    { "venue": "LACCEI", "year": "2026" },
-    { "venue": "IEEE MCSoC", "year": "2026" },
-    { "venue": "SASIGD", "year": "2026" },
-    { "venue": "AIR", "year": "2026" },
-    { "venue": "EEEiC", "year": "2026" },
-    { "venue": "ICCIDC", "year": "2026" },
-    { "venue": "INDISCON", "year": "2026" },
-    { "venue": "PCCDA", "year": "2026" },
-    { "venue": "ROBOTHIA", "year": "2026" }
+    {
+      "venue": "AICCoNS",
+      "year": "2026"
+    },
+    {
+      "venue": "SCRS AIC",
+      "year": "2026"
+    },
+    {
+      "venue": "IEEE ICAISET",
+      "year": "2026"
+    },
+    {
+      "venue": "CCNCPS",
+      "year": "2026"
+    },
+    {
+      "venue": "CISCom",
+      "year": "2026"
+    },
+    {
+      "venue": "EAMCON",
+      "year": "2026"
+    },
+    {
+      "venue": "LACCEI",
+      "year": "2026"
+    },
+    {
+      "venue": "IEEE MCSoC",
+      "year": "2026"
+    },
+    {
+      "venue": "SASIGD",
+      "year": "2026"
+    },
+    {
+      "venue": "AIR",
+      "year": "2026"
+    },
+    {
+      "venue": "EEEiC",
+      "year": "2026"
+    },
+    {
+      "venue": "ICCIDC",
+      "year": "2026"
+    },
+    {
+      "venue": "INDISCON",
+      "year": "2026"
+    },
+    {
+      "venue": "PCCDA",
+      "year": "2026"
+    },
+    {
+      "venue": "ROBOTHIA",
+      "year": "2026"
+    }
   ],
   "judging": [
-    { "activity": "Business Intelligence Group Awards", "role": "Judge", "period": "2025–2026", "href": "https://judges.bintelligence.com/siva-bayyavarapu" },
-    { "activity": "CES Innovation Awards", "role": "Judge", "period": "2026", "href": "https://cta.secure-platform.com/ces-judging-application/gallery" },
-    { "activity": "IEEE Senior Member Review Panel", "role": "Evaluator", "period": "2026", "href": null },
-    { "activity": "MakeOHI/O", "role": "Hackathon judge", "period": "2026", "href": null },
-    { "activity": "SCRS Fellow nomination", "role": "Assessor", "period": "2026", "href": null },
-    { "activity": "Docusign Hack to the Future", "role": "Judge", "period": "2026", "href": null },
-    { "activity": "IEEE Response Quest Challenge", "role": "Judge", "period": "2026", "href": null }
+    {
+      "activity": "Business Intelligence Group Awards",
+      "role": "Judge",
+      "period": "2025–2026",
+      "href": "https://judges.bintelligence.com/siva-bayyavarapu",
+      "description": "I review nominations across business intelligence and analytics award categories."
+    },
+    {
+      "activity": "CES Innovation Awards",
+      "role": "Judge",
+      "period": "2026",
+      "href": "https://cta.secure-platform.com/ces-judging-application/gallery",
+      "description": "I evaluate consumer technology products submitted for the CES Innovation Awards."
+    },
+    {
+      "activity": "IEEE Senior Member Review Panel",
+      "role": "Evaluator",
+      "period": "2026",
+      "href": null,
+      "description": "I review elevation applications for IEEE Senior Member grade."
+    },
+    {
+      "activity": "MakeOHI/O",
+      "role": "Hackathon judge",
+      "period": "2026",
+      "href": null
+    },
+    {
+      "activity": "SCRS Fellow nomination",
+      "role": "Assessor",
+      "period": "2026",
+      "href": null
+    },
+    {
+      "activity": "Docusign Hack to the Future",
+      "role": "Judge",
+      "period": "2026",
+      "href": null
+    },
+    {
+      "activity": "IEEE Response Quest Challenge",
+      "role": "Judge",
+      "period": "2026",
+      "href": null
+    }
   ]
 }

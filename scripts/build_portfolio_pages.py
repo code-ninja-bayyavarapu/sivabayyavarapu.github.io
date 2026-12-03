@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "home11"
+ASSET_V = "home12"
 
 
 def load(name: str):
@@ -316,8 +316,12 @@ def build_service(profile, service) -> str:
         </article>"""
         for s in service["standards"]
     )
+    def role_note(item: dict) -> str:
+        note = (item.get("description") or "").strip()
+        return f'<p class="role-note">{text(note)}</p>' if note else ""
+
     society = "".join(
-        f"<li><strong>{text(s['role'])}</strong>, {link_or_text(s['organization'], s.get('href'))} <span class=\"meta\">({text(s['period'])})</span></li>"
+        f"<li><strong>{text(s['role'])}</strong>, {link_or_text(s['organization'], s.get('href'))} <span class=\"meta\">({text(s['period'])})</span>{role_note(s)}</li>"
         for s in service["society_leadership"]
     )
     chair_rows = [
@@ -334,7 +338,7 @@ def build_service(profile, service) -> str:
     ]
     conf_rev = "".join(f"<li>{text(r['venue'])}</li>" for r in service["conference_review"])
     judging = "".join(
-        f"<li><strong>{text(j['role'])}</strong>, {link_or_text(j['activity'], j.get('href'))}</li>"
+        f"<li><strong>{text(j['role'])}</strong>, {link_or_text(j['activity'], j.get('href'))}{role_note(j)}</li>"
         for j in service["judging"]
     )
     content = f"""
@@ -352,10 +356,10 @@ def build_service(profile, service) -> str:
         <section class="content-section" id="mentorship-community"><h2>Mentorship and Community Service</h2>
           <p class="intro-text">I enjoy mentoring engineers and sharing what I've learned throughout my career. Through ADPList and professional communities, I meet people at different stages of their careers and learn from their experiences as well.</p>
           <ul class="plain-list">
-            <li><a href="{esc(m["cert_href"])}" target="_blank" rel="noopener noreferrer">{text(m["title"])}</a> · {text(m["subtitle"])} · <a href="{esc(m["book_href"])}" target="_blank" rel="noopener noreferrer">{text(m["book_label"])}</a></li>
-            <li><a href="https://www.score.org/in/indianapolis/mentors/siva-rama-krishna-varma-bayyavarapu/" target="_blank" rel="noopener noreferrer">SCORE Indianapolis mentor</a></li>
-            <li>IEEE Central Indiana STEM Exploration Day</li>
-            <li>Organizer, <a href="https://spectrum.ieee.org/ieee-industry-experts-webinar" target="_blank" rel="noopener noreferrer">IEEE Computer Society Central Indiana Tech Talk Series</a></li>
+            <li><a href="{esc(m["cert_href"])}" target="_blank" rel="noopener noreferrer">{text(m["title"])}</a> · {text(m["subtitle"])} · <a href="{esc(m["book_href"])}" target="_blank" rel="noopener noreferrer">{text(m["book_label"])}</a><p class="role-note">I mentor engineers on architecture, career growth, and practical delivery through one-on-one sessions.</p></li>
+            <li><a href="https://www.score.org/in/indianapolis/mentors/siva-rama-krishna-varma-bayyavarapu/" target="_blank" rel="noopener noreferrer">SCORE Indianapolis mentor</a><p class="role-note">I advise small businesses and nonprofit leaders on technology decisions.</p></li>
+            <li>IEEE Central Indiana STEM Exploration Day<p class="role-note">I join section outreach events that introduce students to engineering and computing.</p></li>
+            <li>Organizer, <a href="https://spectrum.ieee.org/ieee-industry-experts-webinar" target="_blank" rel="noopener noreferrer">IEEE Computer Society Central Indiana Tech Talk Series</a><p class="role-note">I organize the webinar series that brings industry practitioners to engineers and students across the region.</p></li>
           </ul>
           {photo_carousel([
               {

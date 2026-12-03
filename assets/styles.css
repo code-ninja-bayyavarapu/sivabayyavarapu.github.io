@@ -653,9 +653,16 @@ html.dark .experience-with-logo .company-mark {
 .actions a { color: var(--accent); font-weight: 650; text-decoration: none; }
 .actions a:hover { text-decoration: underline; }
 .plain-list { margin: 0; padding-left: 1.15rem; }
-.plain-list li { margin: 0 0 8px; }
+.plain-list li { margin: 0 0 12px; }
 .plain-list a { color: var(--accent); text-decoration: none; }
 .plain-list a:hover { text-decoration: underline; }
+.role-note {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.45;
+  max-width: 62ch;
+}
 .experience-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; }
 .experience-head time { color: var(--muted); font-size: .9rem; }
 .experience-copy > p { margin: 10px 0 0; color: var(--muted); }
