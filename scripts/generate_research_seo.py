@@ -1859,13 +1859,6 @@ def render_research_index(pubs_by_slug: dict) -> str:
           <h1>Research</h1>
           <p class="intro-text">My research focuses on distributed systems, software reliability, cloud orchestration, and trustworthy AI. I'm particularly interested in how these areas address practical challenges in enterprise software.</p>
         </header>
-        <div class="research-profiles research-profiles-quiet">
-          <div>
-            <a href="{esc(PERSON["scholar"])}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-            <a href="{esc(PERSON["orcid"])}" target="_blank" rel="noopener noreferrer">ORCID</a>
-            <a href="https://www.researchgate.net/profile/Siva-Rama-Krishna-Varma-Bayyavarapu?ev=prf_overview" target="_blank" rel="noopener noreferrer">ResearchGate</a>
-          </div>
-        </div>
         <div class="research-index-page">
           <section class="content-section">
             <h2>Topics</h2>
