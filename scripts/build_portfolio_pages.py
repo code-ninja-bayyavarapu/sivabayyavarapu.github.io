@@ -81,7 +81,7 @@ def sidebar(profile: dict) -> str:
     return f"""
     <aside class="profile-sidebar" aria-label="Professional profile">
       <img class="sidebar-photo" src="{esc(profile["photo"])}" alt="Portrait of {esc(profile["short_name"])}" width="180" height="180" />
-      <h1 class="sidebar-name">{esc(profile["full_name"])}</h1>
+      <p class="sidebar-name">{esc(profile["full_name"])}</p>
       <p class="sidebar-role">{esc(profile["role"])}</p>
       <p class="sidebar-creds">{creds}</p>
       <p class="sidebar-affiliation"><a href="{esc(profile["affiliation"]["href"])}" target="_blank" rel="noopener noreferrer">{esc(profile["affiliation"]["label"])}</a></p>
