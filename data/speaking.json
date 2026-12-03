@@ -1,0 +1,79 @@
+{
+  "keynotes": [
+    {
+      "title": "Event-correlated agents for self-healing enterprises",
+      "event": "AICCoNS 2026",
+      "type": "Keynote",
+      "year": "2026",
+      "status": "completed",
+      "href": "https://2026.aiccons.com/keynote_speakers/bayyavarapu-siva-rama-krishna-varma/"
+    },
+    {
+      "title": "Enterprise integration and intelligent ecosystems",
+      "event": "EAMCON 2026",
+      "type": "Keynote",
+      "year": "2026",
+      "status": "completed",
+      "href": "https://2026.eamcon.in/keynote_speakers/siva-rama-krishna-varma-bayyavarapu-2/"
+    },
+    {
+      "title": "Keynote address",
+      "event": "CISCom 2026",
+      "type": "Keynote",
+      "year": "2026",
+      "status": "completed",
+      "href": "https://2026oct.ciscom.org/keynote_speakers/siva-rama-krishna-varma-bayyavarapu/"
+    },
+    {
+      "title": "Keynote address",
+      "event": "ICCIDC",
+      "type": "Keynote",
+      "year": "2026",
+      "status": "completed",
+      "href": "https://iccidc.com/keynote_speakers/siva-rama-krishna-varma-bayyavarapu/"
+    }
+  ],
+  "invited_talks": [
+    {
+      "title": "Enterprise integration in the AI era",
+      "event": "IEEE AIC 2026",
+      "type": "Invited talk",
+      "year": "2026",
+      "status": "completed",
+      "href": "https://www.scrs.in/conference/aic2026/speaker/talk/22725"
+    },
+    {
+      "title": "The Promise of Intelligent Architecture & Emerging Technology",
+      "event": "ACM Fremont Professional Chapter",
+      "type": "Industry technical talk",
+      "year": "2026",
+      "status": "completed",
+      "href": null
+    }
+  ],
+  "community_talks": [
+    {
+      "title": "Feeding and Fencing AI Agents: Engineering Governed Agentic Systems on Real-Time Data",
+      "event": "IEEE Central Indiana Tech Talk Series",
+      "type": "Technical talk",
+      "year": "2026",
+      "status": "completed",
+      "href": null
+    },
+    {
+      "title": "Securing Agentic AI with Context Graphs",
+      "event": "IEEE Central Indiana Tech Talk Series",
+      "type": "Technical talk",
+      "year": "2026",
+      "status": "completed",
+      "href": null
+    }
+  ],
+  "upcoming_notes": [
+    {
+      "item": "RTC 2026 speaker proposal accepted",
+      "status": "CONFIRMED_ACCEPTANCE",
+      "notes": "Listed as accepted speaker proposal; confirm final program listing before promoting as delivered keynote."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "org": "Docusign",
+    "title": "Lead Software Engineer",
+    "period": "2022–Present",
+    "summary": "Integration and platform modernization for eSignature and contract lifecycle management, connecting Docusign with Salesforce, SAP Ariba, Microsoft SharePoint, and Outlook through API and event-based workflows.",
+    "highlights": [
+      "Contract generation, routing, approval, signing, and lifecycle automation",
+      "Event-driven orchestration with Azure Service Bus and cloud-native services",
+      "API modernization, reliability work, and engineering mentorship"
+    ]
+  },
+  {
+    "org": "Salesforce",
+    "title": "Senior Member of Technical Staff",
+    "period": "2018–2022",
+    "summary": "High-volume data ingestion for Salesforce Marketing Cloud across hybrid and multi-cloud environments, including API and file-based enterprise integrations.",
+    "highlights": [
+      "Scalable ingestion APIs and distributed processing services",
+      "Connectivity across FTP, AWS, Azure, and enterprise data pipelines",
+      "Performance, telemetry, and production reliability"
+    ]
+  },
+  {
+    "org": "Devon Energy",
+    "title": "Senior Developer",
+    "period": "2017–2018",
+    "summary": "Serverless workflows and geospatial systems for reservoir management applications.",
+    "highlights": [
+      "Web-based geospatial tools with .NET Core and Angular",
+      "Azure Functions for automated data processing",
+      "CI/CD and deployment automation"
+    ]
+  },
+  {
+    "org": "AVEVA",
+    "title": "Senior Software Engineer",
+    "period": "2015–2017",
+    "summary": "Enterprise engineering software and cloud modernization for industrial asset management platforms.",
+    "highlights": []
+  },
+  {
+    "org": "NCR Corporation",
+    "title": "Senior Software Engineer",
+    "period": "2013–2015",
+    "summary": "Retail and banking marketing platforms for global customers.",
+    "highlights": []
+  },
+  {
+    "org": "Cognizant",
+    "title": "Software Developer",
+    "period": "2010–2013",
+    "summary": "Enterprise applications for manufacturing and energy sector clients.",
+    "highlights": []
+  }
+]

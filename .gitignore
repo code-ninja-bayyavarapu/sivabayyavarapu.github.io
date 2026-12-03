@@ -1,0 +1,8 @@
+# Private local evidence and generated audit artifacts (never deploy)
+_private/
+Siva Bayyavarapu Resume.pdf
+scripts/__pycache__/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

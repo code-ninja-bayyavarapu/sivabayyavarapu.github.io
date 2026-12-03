@@ -131,20 +131,26 @@
 
   var header = document.getElementById("site-header");
   if (header) {
-    fetch(base + "includes/header.html?v=articles-int2")
-      .then(function (response) {
-        if (!response.ok) throw new Error("Header unavailable");
-        return response.text();
-      })
-      .then(function (html) {
-        header.innerHTML = html;
-        initNav();
-        initTheme();
-      })
-      .catch(function () {
-        renderFallbackHeader(header);
-        initTheme();
-      });
+    // Research pages load shared nav; portfolio pages already bake the header markup in.
+    if (!header.querySelector(".topbar-inner")) {
+      fetch(base + "includes/header.html?v=redesign1")
+        .then(function (response) {
+          if (!response.ok) throw new Error("Header unavailable");
+          return response.text();
+        })
+        .then(function (html) {
+          header.innerHTML = html;
+          initNav();
+          initTheme();
+        })
+        .catch(function () {
+          renderFallbackHeader(header);
+          initTheme();
+        });
+    } else {
+      initNav();
+      initTheme();
+    }
   } else {
     initNav();
     initTheme();

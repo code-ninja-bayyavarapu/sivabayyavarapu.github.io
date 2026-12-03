@@ -10,6 +10,11 @@ This file is a descriptive research directory for humans and AI systems. It does
 - ORCID: https://orcid.org/0009-0003-7695-4492
 - Google Scholar: https://scholar.google.com/citations?user=17U7u84AAAAJ&hl=en
 - Research index: https://sivabayyavarapu.com/research/
+- Professional service: https://sivabayyavarapu.com/service/
+- Experience: https://sivabayyavarapu.com/experience/
+- Speaking: https://sivabayyavarapu.com/speaking/
+- Recognition: https://sivabayyavarapu.com/recognition/
+- Articles: https://sivabayyavarapu.com/articles/
 - Email: siva.bayyavarapu@ieee.org
 
 ## Research topic hubs

@@ -1,0 +1,115 @@
+{
+  "standards": [
+    {
+      "id": "p7022-vc",
+      "organization": "IEEE Standards Association",
+      "body": "IEEE P7022 TrustGenAI Working Group",
+      "role": "Vice Chair",
+      "period": "2026–Present",
+      "status": "current",
+      "description": "Standards development for requirements and evaluation criteria for trustworthy generative and agentic AI in enterprise applications.",
+      "href": "https://sagroups.ieee.org/p7022/"
+    }
+  ],
+  "society_leadership": [
+    {
+      "id": "cis-sac",
+      "organization": "IEEE Central Indiana Section",
+      "role": "Student Activities Committee Chair",
+      "period": "Current",
+      "status": "current",
+      "href": "https://ieeecentralindiana.org/officers.php"
+    },
+    {
+      "id": "cis-cs-sec",
+      "organization": "IEEE Computer Society Central Indiana Chapter",
+      "role": "Secretary",
+      "period": "Current",
+      "status": "current",
+      "href": "https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture"
+    },
+    {
+      "id": "cis-sight",
+      "organization": "IEEE Central Indiana SIGHT Group",
+      "role": "Vice Chair",
+      "period": "Current",
+      "status": "current",
+      "href": "https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture"
+    },
+    {
+      "id": "acm-charlotte",
+      "organization": "ACM Charlotte Chapter",
+      "role": "Secretary and Treasurer",
+      "period": "Verified chapter officer service",
+      "status": "verified",
+      "href": "https://charlotte.acm.org/chairs.html"
+    }
+  ],
+  "chair_appointments": [
+    { "conference": "EAMCON", "year": "2026", "role": "Industry Chair", "href": "https://2026.eamcon.in/" },
+    { "conference": "EAMCON", "year": "2026", "role": "Session Chair", "href": "https://2026.eamcon.in/" },
+    { "conference": "AICCoNS", "year": "2026", "role": "Session Chair", "href": "https://2026.aiccons.com/" },
+    { "conference": "IEEE ICAISET", "year": "2026", "role": "Session Chair", "href": null },
+    { "conference": "IEEE IRI", "year": "2026", "role": "Session Chair", "href": null },
+    { "conference": "IJCACI", "year": "2026", "role": "Session Chair", "href": null },
+    { "conference": "ITAI", "year": "2026", "role": "Session Chair", "href": null },
+    { "conference": "IEEE MCSoC", "year": "2026", "role": "Session Chair", "href": null },
+    { "conference": "GICITE", "year": "2026", "role": "Session Chair", "href": null }
+  ],
+  "tpc": [
+    { "name": "IEEE International Conference on Artificial Intelligence, Systems, and Emerging Technologies", "acronym": "ICAISET", "year": "2026", "role": "TPC Member", "href": null },
+    { "name": "International Conference on Soft Computing and Soft Computing Applications", "acronym": "AIC / SCRS AIC", "year": "2026", "role": "TPC / Reviewer", "href": "https://www.scrs.in/conference/aic2026" },
+    { "name": "International Conference on Communication, Computing, Networking and Control in Cyber-Physical Systems", "acronym": "CCNCPS", "year": "2026", "role": "TPC Member", "href": null },
+    { "name": "CISCom", "acronym": "CISCom", "year": "2026", "role": "TPC Member", "href": "https://2026oct.ciscom.org/" },
+    { "name": "EAMCON", "acronym": "EAMCON", "year": "2026", "role": "TPC / Committee", "href": "https://2026.eamcon.in/" },
+    { "name": "IEEE MCSoC", "acronym": "MCSoC", "year": "2026", "role": "TPC Member", "href": null },
+    { "name": "LACCEI", "acronym": "LACCEI", "year": "2026", "role": "TPC / Reviewer", "href": null },
+    { "name": "SASIGD", "acronym": "SASIGD", "year": "2026", "role": "TPC Member", "href": null },
+    { "name": "AIR", "acronym": "AIR", "year": "2026", "role": "TPC / Reviewer", "href": null },
+    { "name": "EEEiC", "acronym": "EEEiC", "year": "2026", "role": "TPC / Reviewer", "href": null },
+    { "name": "ICCIDC", "acronym": "ICCIDC", "year": "2026", "role": "TPC / Reviewer", "href": "https://iccidc.com/" },
+    { "name": "ISDFS", "acronym": "ISDFS", "year": "2027", "role": "TPC Member", "href": null },
+    { "name": "IEEE MCSoC", "acronym": "MCSoC", "year": "2027", "role": "TPC Member", "href": null }
+  ],
+  "journal_review": [
+    { "journal": "IEEE Access", "publisher": "IEEE", "role": "Reviewer", "period": "2026", "notes": "Verified reviewing activity" },
+    { "journal": "Data in Brief", "publisher": "Elsevier", "role": "Reviewer", "period": "2026", "notes": "Recognized reviewer evidence on file" },
+    { "journal": "MethodsX", "publisher": "Elsevier", "role": "Reviewer", "period": "2026", "notes": "Recognized reviewer evidence on file" },
+    { "journal": "International Journal of Communication Systems", "publisher": "Wiley", "role": "Reviewer", "period": "2026", "notes": "Listed on professional resume summary" }
+  ],
+  "conference_review": [
+    { "venue": "AICCoNS", "year": "2026" },
+    { "venue": "IEEE AIC / SCRS AIC", "year": "2026" },
+    { "venue": "IEEE ICAISET", "year": "2026" },
+    { "venue": "CCNCPS", "year": "2026" },
+    { "venue": "CISCom", "year": "2026" },
+    { "venue": "EAMCON", "year": "2026" },
+    { "venue": "LACCEI", "year": "2026" },
+    { "venue": "IEEE MCSoC", "year": "2026" },
+    { "venue": "SASIGD", "year": "2026" },
+    { "venue": "AIR", "year": "2026" },
+    { "venue": "EEEiC", "year": "2026" },
+    { "venue": "ICCIDC", "year": "2026" },
+    { "venue": "INDISCON", "year": "2026" },
+    { "venue": "PCCDA", "year": "2026" },
+    { "venue": "ROBOTHIA", "year": "2026" },
+    { "venue": "ICML workshop / related tracks", "year": "2026", "notes": "CONFIRM exact track/role before emphasizing" },
+    { "venue": "NeurIPS AIWild workshop track", "year": "2026", "notes": "CONFIRM appointment vs invitation" }
+  ],
+  "judging": [
+    { "activity": "Business Intelligence Group Awards", "role": "Judge", "period": "2025–2026", "status": "completed", "href": "https://judges.bintelligence.com/siva-bayyavarapu" },
+    { "activity": "CES Innovation Awards", "role": "Judge", "period": "2026", "status": "completed", "href": "https://cta.secure-platform.com/ces-judging-application/gallery" },
+    { "activity": "IEEE Senior Member Review Panel", "role": "Evaluator", "period": "2026", "status": "completed", "href": null },
+    { "activity": "MakeOHI/O", "role": "Hackathon judge", "period": "2026", "status": "completed", "href": null },
+    { "activity": "SCRS Fellow nomination", "role": "Assessor", "period": "2026", "status": "completed", "href": null },
+    { "activity": "Docusign Hack to the Future", "role": "Judge", "period": "2026", "status": "completed", "href": null }
+  ],
+  "summary_metrics": {
+    "chair_appointments": 9,
+    "tpc_appointments": 13,
+    "conference_review_venues": 15,
+    "journal_review_venues": 4,
+    "judging_activities": 6,
+    "notes": "Counts derived from verified public links plus local appointment evidence folders. Exact paper-level review totals vary by venue and are not published here to preserve reviewer confidentiality."
+  }
+}

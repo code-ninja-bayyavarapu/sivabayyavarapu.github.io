@@ -1,0 +1,75 @@
+{
+  "fellowships": [
+    {
+      "title": "Fellow (FBCS)",
+      "organization": "BCS, The Chartered Institute for IT",
+      "year": "2026",
+      "href": "https://www.bcs.org/membership-and-registrations/our-members/siva-rama-krishna-varma-bayyavarapu-fbcs/"
+    },
+    {
+      "title": "Distinguished Fellow",
+      "organization": "SCRS",
+      "year": "2026",
+      "href": "https://scrs.in/scrs-fellow/1409"
+    },
+    {
+      "title": "Fellow",
+      "organization": "IETE",
+      "year": "Verified",
+      "href": null
+    }
+  ],
+  "professional_grades": [
+    {
+      "title": "Senior Member",
+      "organization": "IEEE",
+      "year": "Verified",
+      "href": "https://ieee-collabratec.ieee.org/app/p/SivaBayyavarapu1177978"
+    }
+  ],
+  "research_awards": [
+    {
+      "title": "Best Paper Award",
+      "organization": "IEEE AIC 2026",
+      "detail": "Lead author, SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems",
+      "href": "https://doi.org/10.1109/aic70896.2026.11717059"
+    },
+    {
+      "title": "Best Paper Award",
+      "organization": "AICCoNS 2026",
+      "detail": "Co-author, AINTMA: Agentic AI Architecture for Autonomous Test Management",
+      "href": "https://aiccons.com/awards/awardees/"
+    },
+    {
+      "title": "SPARK Award",
+      "organization": "AICCoNS 2026",
+      "detail": "Conference recognition award",
+      "href": null
+    }
+  ],
+  "mentorship_recognition": [
+    {
+      "title": "ADPList Top 10 Mentor — Architectural Engineering",
+      "organization": "ADPList",
+      "year": "2026",
+      "href": "https://adplist.org/community-certifications/top10fresh-mar-2026-architectural-engineering-1981cb"
+    }
+  ],
+  "media": [
+    {
+      "title": "Meet the Engineer",
+      "organization": "Docusign",
+      "href": "https://www.docusign.com/blog/meet-the-engineer-siva-bayyavarapu"
+    },
+    {
+      "title": "Member Spotlight",
+      "organization": "IEEE Computer Society",
+      "href": "https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture"
+    },
+    {
+      "title": "IEEE Central Indiana 2026 Awards Banquet coverage",
+      "organization": "TechPoint",
+      "href": "https://techpoint.org/digital-innovation/ieee-central-indiana-2026-awards-banquet/"
+    }
+  ]
+}
