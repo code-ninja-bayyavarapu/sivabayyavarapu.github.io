@@ -1860,7 +1860,6 @@ def render_research_index(pubs_by_slug: dict) -> str:
     <header class="topbar" id="site-header"></header>
     <main class="wrap page-content" id="main-content">
       <section class="card publication-page research-index-page">
-        <p class="blog-back"><a href="/#publications">← Homepage</a></p>
         <h1>Research</h1>
         <p class="lead-muted">My research focuses on distributed systems, software reliability, cloud orchestration, and trustworthy AI. I'm particularly interested in how these areas address practical challenges in enterprise software.</p>
         <div class="research-profiles research-profiles-quiet">
