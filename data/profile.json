@@ -18,17 +18,35 @@
     }
   ],
   "affiliation": {
-    "label": "Vice Chair, IEEE P7022 Standards",
+    "label": "Vice Chair, IEEE P7022",
     "full_label": "Vice Chair, IEEE P7022 TrustGenAI Working Group",
     "href": "https://sagroups.ieee.org/p7022/"
   },
   "profiles": [
-    { "label": "Google Scholar", "href": "https://scholar.google.com/citations?user=17U7u84AAAAJ&hl=en" },
-    { "label": "ORCID", "href": "https://orcid.org/0009-0003-7695-4492" },
-    { "label": "ResearchGate", "href": "https://www.researchgate.net/profile/Siva-Rama-Krishna-Varma-Bayyavarapu" },
-    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/siva-varma-bayyavarapu-10794017/" },
-    { "label": "GitHub", "href": "https://github.com/code-ninja-bayyavarapu" },
-    { "label": "Web of Science", "href": "https://www.webofscience.com/wos/author/record/PJS-3182-2026" }
+    {
+      "label": "Google Scholar",
+      "href": "https://scholar.google.com/citations?user=17U7u84AAAAJ&hl=en"
+    },
+    {
+      "label": "ORCID",
+      "href": "https://orcid.org/0009-0003-7695-4492"
+    },
+    {
+      "label": "ResearchGate",
+      "href": "https://www.researchgate.net/profile/Siva-Rama-Krishna-Varma-Bayyavarapu"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/siva-varma-bayyavarapu-10794017/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/code-ninja-bayyavarapu"
+    },
+    {
+      "label": "Web of Science",
+      "href": "https://www.webofscience.com/wos/author/record/PJS-3182-2026"
+    }
   ],
   "mentorship": {
     "title": "ADPList Top 10 Mentor",
@@ -39,4 +57,3 @@
   },
   "about": "I'm a Lead Software Engineer at Docusign with over 16 years of experience in software development. My work has largely focused on enterprise integration, distributed systems, and building reliable cloud platforms.\n\nAlongside my engineering work, I pursue research in software reliability, cloud orchestration, and trustworthy AI. I'm also involved in IEEE standards development, professional communities, and mentoring.\n\nI believe we learn more when we share what we know."
 }
-

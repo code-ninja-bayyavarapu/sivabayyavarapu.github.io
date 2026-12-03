@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "home12"
+ASSET_V = "home13"
 
 
 def load(name: str):
@@ -350,37 +350,38 @@ def build_service(profile, service) -> str:
         <section class="content-section"><h2>Technical Program Committees</h2>
         {table(["Conference", "Role"], tpc_rows)}</section>
         <section class="content-section"><h2>Journal Peer Review</h2>
+          <p class="intro-text">I regularly review research papers in software engineering, artificial intelligence, distributed systems, and cloud computing. My <a href="{esc(next(p["href"] for p in profile["profiles"] if p["label"] == "Web of Science"))}" target="_blank" rel="noopener noreferrer">Web of Science researcher profile</a> lists verified reviewing activity.</p>
         {table(["Journal", "Publisher", "Role"], journal_rows)}</section>
         <section class="content-section"><h2>Conference Peer Review</h2><ul class="compact-columns">{conf_rev}</ul></section>
         <section class="content-section"><h2>Judging</h2><ul class="plain-list">{judging}</ul></section>
         <section class="content-section" id="mentorship-community"><h2>Mentorship and Community Service</h2>
           <p class="intro-text">I enjoy mentoring engineers and sharing what I've learned throughout my career. Through ADPList and professional communities, I meet people at different stages of their careers and learn from their experiences as well.</p>
           <ul class="plain-list">
-            <li><a href="{esc(m["cert_href"])}" target="_blank" rel="noopener noreferrer">{text(m["title"])}</a> · {text(m["subtitle"])} · <a href="{esc(m["book_href"])}" target="_blank" rel="noopener noreferrer">{text(m["book_label"])}</a><p class="role-note">I mentor engineers on architecture, career growth, and practical delivery through one-on-one sessions.</p></li>
-            <li><a href="https://www.score.org/in/indianapolis/mentors/siva-rama-krishna-varma-bayyavarapu/" target="_blank" rel="noopener noreferrer">SCORE Indianapolis mentor</a><p class="role-note">I advise small businesses and nonprofit leaders on technology decisions.</p></li>
-            <li>IEEE Central Indiana STEM Exploration Day<p class="role-note">I join section outreach events that introduce students to engineering and computing.</p></li>
-            <li>Organizer, <a href="https://spectrum.ieee.org/ieee-industry-experts-webinar" target="_blank" rel="noopener noreferrer">IEEE Computer Society Central Indiana Tech Talk Series</a><p class="role-note">I organize the webinar series that brings industry practitioners to engineers and students across the region.</p></li>
+            <li><a href="{esc(m["book_href"])}" target="_blank" rel="noopener noreferrer">ADPList mentoring</a><p class="role-note">I meet engineers one-on-one to talk through architecture choices, delivery practices, and career next steps.</p></li>
+            <li><a href="https://www.score.org/in/indianapolis/mentors/siva-rama-krishna-varma-bayyavarapu/" target="_blank" rel="noopener noreferrer">SCORE Indianapolis mentor</a><p class="role-note">I advise small-business and nonprofit leaders on practical technology decisions.</p></li>
+            <li>IEEE Central Indiana STEM Exploration Day<p class="role-note">I volunteer at section STEM outreach events for students at the children's museum.</p></li>
+            <li>Organizer, <a href="https://spectrum.ieee.org/ieee-industry-experts-webinar" target="_blank" rel="noopener noreferrer">IEEE Computer Society Central Indiana Tech Talk Series</a><p class="role-note">I schedule speakers and host the webinar series for engineers and students across the region.</p></li>
           </ul>
           {photo_carousel([
               {
                   "src": "/assets/pics/community/cis-annual-awards.jpg",
-                  "alt": "Presenting the Outstanding Student Award at the IEEE Central Indiana Section annual awards event",
-                  "caption": "Presenting an award at the IEEE Central Indiana Section annual awards event",
+                  "alt": "Presenting the Outstanding Student Award at the IEEE Central Indiana Section annual awards banquet",
+                  "caption": "Presenting the Outstanding Student Award at the IEEE Central Indiana Section annual awards banquet",
               },
               {
                   "src": "/assets/pics/recognition/cis-awards-recognition.jpg",
-                  "alt": "At an IEEE Central Indiana Section awards event beside the IEEE USA banner",
-                  "caption": "IEEE events leadership, Central Indiana Section awards",
+                  "alt": "At the IEEE Central Indiana Section annual awards banquet beside the IEEE USA banner",
+                  "caption": "IEEE Central Indiana Section annual awards banquet",
               },
               {
                   "src": "/assets/pics/community/stem-exploration-day.jpg",
                   "alt": "IEEE Central Indiana STEM Exploration Day at the children's museum",
-                  "caption": "IEEE Central Indiana STEM Exploration Day",
+                  "caption": "IEEE Central Indiana STEM Exploration Day at the children's museum",
               },
               {
                   "src": "/assets/pics/community/ieee-sac-group.jpg",
-                  "alt": "Organized annual SAC meeting as SAC Chair, IEEE Central Indiana",
-                  "caption": "Organized annual SAC meeting as SAC Chair",
+                  "alt": "IEEE Central Indiana Section annual Student Activities Committee meeting",
+                  "caption": "IEEE Central Indiana Section annual Student Activities Committee meeting",
               },
           ], "Community service photos", heading="From the community")}
         </section>
