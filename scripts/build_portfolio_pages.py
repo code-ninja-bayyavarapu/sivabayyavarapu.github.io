@@ -362,8 +362,8 @@ def build_service(profile, service) -> str:
               },
               {
                   "src": "/assets/pics/community/ieee-sac-group.jpg",
-                  "alt": "IEEE Central Indiana Student Activities annual meeting",
-                  "caption": "IEEE Central Indiana Student Activities annual meeting",
+                  "alt": "Organized annual SAC meeting as SAC Chair, IEEE Central Indiana",
+                  "caption": "Organized annual SAC meeting as SAC Chair",
               },
               {
                   "src": "/assets/pics/community/cis-annual-awards.jpg",
@@ -413,8 +413,8 @@ def build_speaking(profile, speaking) -> str:
               },
               {
                   "src": "/assets/pics/community/acm-fremont-chapter.jpg",
-                  "alt": "ACM Fremont Chapter technical event",
-                  "caption": "ACM Fremont Chapter technical event",
+                  "alt": "Tech talk at ACM Fremont Chapter",
+                  "caption": "Tech talk at ACM Fremont Chapter",
               },
           ], "Speaking event photos")}
         </section>
