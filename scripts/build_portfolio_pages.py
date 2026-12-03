@@ -363,7 +363,6 @@ def build_speaking(profile, speaking) -> str:
         <header class="page-intro"><h1>Speaking</h1></header>
         <section class="content-section"><h2>Keynotes</h2><div class="stack-list">{items(speaking["keynotes"])}</div></section>
         <section class="content-section"><h2>Invited Talks</h2><div class="stack-list">{items(speaking["invited_talks"])}</div></section>
-        <section class="content-section"><h2>Technical Talks</h2><div class="stack-list">{items(speaking["community_talks"])}</div></section>
 """
     return page_shell(
         title="Speaking | Siva Bayyavarapu",

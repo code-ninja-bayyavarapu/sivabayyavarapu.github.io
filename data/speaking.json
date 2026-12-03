@@ -15,14 +15,14 @@
       "href": "https://2026.eamcon.in/keynote_speakers/siva-rama-krishna-varma-bayyavarapu-2/"
     },
     {
-      "title": "Keynote address",
+      "title": "Reliability Patterns for Enterprise Integrations: Building Observable, Governed, and Resilient Platforms",
       "event": "CISCom 2026",
       "type": "Keynote",
       "year": "2026",
       "href": "https://2026oct.ciscom.org/keynote_speakers/siva-rama-krishna-varma-bayyavarapu/"
     },
     {
-      "title": "Keynote address",
+      "title": "From Autocomplete to Pull Requests: Engineering Guardrails for Autonomous Coding Agents",
       "event": "ICCIDC",
       "type": "Keynote",
       "year": "2026",
@@ -43,29 +43,6 @@
       "type": "Technical talk",
       "year": "2026",
       "href": "https://www.techtimes.com/articles/328366/20261001/fremont-acm-chapter-brings-bay-area-technologists-together-explore-next-era-intelligent-systems.htm"
-    }
-  ],
-  "community_talks": [
-    {
-      "title": "Building AI Native Products: A Playbook for Agentic Systems",
-      "event": "IEEE Central Indiana Tech Talk Series",
-      "type": "Technical talk",
-      "year": "2026",
-      "href": null
-    },
-    {
-      "title": "Feeding and Fencing AI Agents: Engineering Governed Agentic Systems on Real-Time Data",
-      "event": "IEEE Central Indiana Tech Talk Series",
-      "type": "Technical talk",
-      "year": "2026",
-      "href": null
-    },
-    {
-      "title": "Securing Agentic AI with Context Graphs",
-      "event": "IEEE Central Indiana Tech Talk Series",
-      "type": "Technical talk",
-      "year": "2026",
-      "href": null
     }
   ]
 }
