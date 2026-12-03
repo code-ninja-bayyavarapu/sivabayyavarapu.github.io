@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "nav2"
+ASSET_V = "photos1"
 
 
 def load(name: str):
@@ -163,6 +163,17 @@ def table(headers: list[str], rows: list[list[str]]) -> str:
     for row in rows:
         body.append("<tr>" + "".join(f"<td>{c}</td>" for c in row) + "</tr>")
     return f'<div class="table-scroll"><table class="data-table"><thead><tr>{th}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
+
+
+def photo_grid(items: list[dict]) -> str:
+    figures = "".join(
+        f"""<figure class="photo-card">
+          <img src="{esc(item["src"])}" alt="{text(item["alt"])}" loading="lazy" width="640" height="420" />
+          <figcaption>{text(item["caption"])}</figcaption>
+        </figure>"""
+        for item in items
+    )
+    return f'<div class="photo-grid">{figures}</div>'
 
 
 def build_home(profile, home, articles) -> str:
@@ -329,6 +340,28 @@ def build_service(profile, service) -> str:
             <li>IEEE Central Indiana STEM Exploration Day</li>
             <li>Organizer, <a href="https://spectrum.ieee.org/ieee-industry-experts-webinar" target="_blank" rel="noopener noreferrer">IEEE Computer Society Central Indiana Tech Talk Series</a></li>
           </ul>
+          {photo_grid([
+              {
+                  "src": "/assets/pics/community/stem-exploration-day.jpg",
+                  "alt": "IEEE Central Indiana STEM Exploration Day at the children's museum",
+                  "caption": "IEEE Central Indiana STEM Exploration Day",
+              },
+              {
+                  "src": "/assets/pics/community/ieee-sac-group.jpg",
+                  "alt": "IEEE Central Indiana Student Activities Committee group photo",
+                  "caption": "IEEE Central Indiana Student Activities Committee",
+              },
+              {
+                  "src": "/assets/pics/community/ieee-sac-panel.jpg",
+                  "alt": "IEEE Central Indiana student activities panel discussion",
+                  "caption": "Student activities panel discussion",
+              },
+              {
+                  "src": "/assets/pics/community/acm-fremont-chapter.jpg",
+                  "alt": "ACM Fremont Chapter technical event",
+                  "caption": "ACM Fremont Chapter technical event",
+              },
+          ])}
         </section>
 """
     return page_shell(
@@ -393,6 +426,20 @@ def build_recognition(profile, recognition) -> str:
         <section class="content-section"><h2>Professional grades</h2><ul class="plain-list">{bullets(recognition["professional_grades"])}</ul></section>
         <section class="content-section"><h2>Research awards</h2><ul class="plain-list">{bullets(recognition["research_awards"])}</ul></section>
         <section class="content-section"><h2>Mentorship recognition</h2><ul class="plain-list">{bullets(recognition["mentorship_recognition"])}</ul></section>
+        <section class="content-section"><h2>Selected moments</h2>
+          {photo_grid([
+              {
+                  "src": "/assets/pics/recognition/cis-awards-presentation.jpg",
+                  "alt": "IEEE Central Indiana Section awards presentation",
+                  "caption": "IEEE Central Indiana Section awards presentation",
+              },
+              {
+                  "src": "/assets/pics/recognition/cis-awards-recognition.jpg",
+                  "alt": "Recognition at the IEEE Central Indiana Section awards",
+                  "caption": "IEEE Central Indiana Section recognition",
+              },
+          ])}
+        </section>
 """
     return page_shell(
         title="Honors and Recognition | Siva Bayyavarapu",
