@@ -350,7 +350,7 @@ def build_service(profile, service) -> str:
         <section class="content-section"><h2>Technical Program Committees</h2>
         {table(["Conference", "Role"], tpc_rows)}</section>
         <section class="content-section"><h2>Journal Peer Review</h2>
-          <p class="intro-text">I regularly review research papers in software engineering, artificial intelligence, distributed systems, and cloud computing. My <a href="{esc(next(p["href"] for p in profile["profiles"] if p["label"] == "Web of Science"))}" target="_blank" rel="noopener noreferrer">Web of Science researcher profile</a> lists verified reviewing activity.</p>
+          <p class="intro-text">I regularly review research papers in software engineering, artificial intelligence, distributed systems, and cloud computing. See also my <a href="{esc(next(p["href"] for p in profile["profiles"] if p["label"] == "Web of Science"))}" target="_blank" rel="noopener noreferrer">Web of Science researcher profile</a>.</p>
         {table(["Journal", "Publisher", "Role"], journal_rows)}</section>
         <section class="content-section"><h2>Conference Peer Review</h2><ul class="compact-columns">{conf_rev}</ul></section>
         <section class="content-section"><h2>Judging</h2><ul class="plain-list">{judging}</ul></section>
