@@ -148,7 +148,7 @@ def page_shell(
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <p>© 2026 Siva Bayyavarapu</p>
-        <p><a href="/research/">Research</a> · <a href="/service/">Service</a> · <a href="/mentorship/">Mentorship</a> · <a href="/contact/">Contact</a></p>
+        <p><a href="/research/">Research</a> · <a href="/service/">Service</a> · <a href="/contact/">Contact</a></p>
       </div>
     </footer>
     <script src="{js_href}"></script>
@@ -321,15 +321,14 @@ def build_service(profile, service) -> str:
         {table(["Journal", "Publisher", "Role"], journal_rows)}</section>
         <section class="content-section"><h2>Conference Peer Review</h2><ul class="compact-columns">{conf_rev}</ul></section>
         <section class="content-section"><h2>Judging</h2><ul class="plain-list">{judging}</ul></section>
-        <section class="content-section"><h2>Community Service</h2>
+        <section class="content-section" id="mentorship-community"><h2>Mentorship and Community Service</h2>
+          <p class="intro-text">I enjoy mentoring engineers and sharing what I've learned throughout my career. Through ADPList and professional communities, I meet people at different stages of their careers and learn from their experiences as well.</p>
           <ul class="plain-list">
             <li><a href="{esc(m["cert_href"])}" target="_blank" rel="noopener noreferrer">{text(m["title"])}</a> · {text(m["subtitle"])} · <a href="{esc(m["book_href"])}" target="_blank" rel="noopener noreferrer">{text(m["book_label"])}</a></li>
             <li><a href="https://www.score.org/in/indianapolis/mentors/siva-rama-krishna-varma-bayyavarapu/" target="_blank" rel="noopener noreferrer">SCORE Indianapolis mentor</a></li>
-            <li>IEEE Central Indiana Section Student Activities Committee outreach</li>
             <li>IEEE Central Indiana STEM Exploration Day</li>
             <li>Organizer, <a href="https://spectrum.ieee.org/ieee-industry-experts-webinar" target="_blank" rel="noopener noreferrer">IEEE Computer Society Central Indiana Tech Talk Series</a></li>
           </ul>
-          <p class="section-cta"><a class="section-link" href="/mentorship/">Mentorship details</a></p>
         </section>
 """
     return page_shell(
@@ -445,36 +444,23 @@ def build_articles(profile, articles) -> str:
 
 
 def build_mentorship(profile) -> str:
-    m = profile["mentorship"]
-    content = f"""
-        <header class="page-intro"><h1>Mentorship</h1>
-        <p class="intro-text">I enjoy mentoring engineers and sharing what I've learned throughout my career. Through ADPList and my involvement with professional communities, I get to meet people at different stages of their careers and learn from their experiences as well.</p></header>
-        <section class="content-section"><h2>ADPList</h2>
-          <p><a href="{esc(m["cert_href"])}" target="_blank" rel="noopener noreferrer">{text(m["title"])}</a></p>
-          <p class="meta">{text(m["subtitle"])}</p>
-          <p><a href="{esc(m["book_href"])}" target="_blank" rel="noopener noreferrer">{text(m["book_label"])}</a></p>
-        </section>
-        <section class="content-section"><h2>SCORE</h2>
-          <p><a href="https://www.score.org/in/indianapolis/mentors/siva-rama-krishna-varma-bayyavarapu/" target="_blank" rel="noopener noreferrer">SCORE Indianapolis mentor profile</a></p>
-        </section>
-        <section class="content-section"><h2>IEEE community outreach</h2>
-          <ul class="plain-list">
-            <li>Student Activities Committee work with IEEE Central Indiana Section</li>
-            <li>STEM Exploration Day with IEEE Central Indiana Section</li>
-            <li>Organizer, <a href="https://spectrum.ieee.org/ieee-industry-experts-webinar" target="_blank" rel="noopener noreferrer">IEEE Computer Society Central Indiana Tech Talk Series</a></li>
-          </ul>
-        </section>
-        <p class="section-cta"><a class="section-link" href="/service/">Back to professional service</a></p>
+    # Keep the indexed URL, but fold mentorship into Professional Service.
+    return """<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mentorship | Siva Bayyavarapu</title>
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://sivabayyavarapu.com/service/#mentorship-community" />
+    <meta http-equiv="refresh" content="0; url=/service/#mentorship-community" />
+    <script>location.replace("/service/#mentorship-community");</script>
+  </head>
+  <body>
+    <p>Mentorship is part of <a href="/service/#mentorship-community">Professional Service</a>.</p>
+  </body>
+</html>
 """
-    return page_shell(
-        title="Mentorship | Siva Bayyavarapu",
-        description="Mentoring through ADPList, SCORE, and IEEE community outreach.",
-        canonical="https://sivabayyavarapu.com/mentorship/",
-        active="service",
-        content=content,
-        profile=profile,
-        depth=1,
-    )
 
 
 def build_contact(profile) -> str:
