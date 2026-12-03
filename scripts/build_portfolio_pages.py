@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "photos3"
+ASSET_V = "photos4"
 
 
 def load(name: str):
@@ -165,15 +165,29 @@ def table(headers: list[str], rows: list[list[str]]) -> str:
     return f'<div class="table-scroll"><table class="data-table"><thead><tr>{th}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
 
 
-def photo_grid(items: list[dict]) -> str:
-    figures = "".join(
-        f"""<figure class="photo-card">
-          <img src="{esc(item["src"])}" alt="{text(item["alt"])}" loading="lazy" width="640" height="420" />
+def photo_carousel(items: list[dict], label: str = "Photo gallery") -> str:
+    if not items:
+        return ""
+    slides = "".join(
+        f"""<figure class="gallery-slide">
+          <img src="{esc(item["src"])}" alt="{text(item["alt"])}" loading="lazy" width="960" height="640" />
           <figcaption>{text(item["caption"])}</figcaption>
         </figure>"""
         for item in items
     )
-    return f'<div class="photo-grid">{figures}</div>'
+    return f"""<div class="gallery-carousel" data-gallery data-autoplay="5000" aria-roledescription="carousel" aria-label="{esc(label)}">
+          <div class="gallery-frame">
+            <div class="gallery-viewport">
+              <div class="gallery-track">{slides}</div>
+            </div>
+            <button class="gallery-nav gallery-prev" type="button" aria-label="Previous photo">‹</button>
+            <button class="gallery-nav gallery-next" type="button" aria-label="Next photo">›</button>
+          </div>
+          <div class="gallery-toolbar">
+            <p class="gallery-status">1 / {len(items)}</p>
+            <div class="gallery-dots" role="tablist" aria-label="{esc(label)} controls"></div>
+          </div>
+        </div>"""
 
 
 def build_home(profile, home, articles) -> str:
@@ -340,7 +354,7 @@ def build_service(profile, service) -> str:
             <li>IEEE Central Indiana STEM Exploration Day</li>
             <li>Organizer, <a href="https://spectrum.ieee.org/ieee-industry-experts-webinar" target="_blank" rel="noopener noreferrer">IEEE Computer Society Central Indiana Tech Talk Series</a></li>
           </ul>
-          {photo_grid([
+          {photo_carousel([
               {
                   "src": "/assets/pics/community/stem-exploration-day.jpg",
                   "alt": "IEEE Central Indiana STEM Exploration Day at the children's museum",
@@ -356,7 +370,7 @@ def build_service(profile, service) -> str:
                   "alt": "Presenting the Outstanding Student Award at the IEEE Central Indiana Section annual awards event",
                   "caption": "Presenting an award at the IEEE Central Indiana Section annual awards event",
               },
-          ])}
+          ], "Community service photos")}
         </section>
 """
     return page_shell(
@@ -391,13 +405,18 @@ def build_speaking(profile, speaking) -> str:
         <section class="content-section"><h2>Keynotes</h2><div class="stack-list">{items(speaking["keynotes"])}</div></section>
         <section class="content-section"><h2>Invited Talks</h2><div class="stack-list">{items(speaking["invited_talks"])}</div></section>
         <section class="content-section"><h2>Events</h2>
-          {photo_grid([
+          {photo_carousel([
+              {
+                  "src": "/assets/pics/speaking/iri-conference-presentation.jpg",
+                  "alt": "Presenting a paper at the IEEE IRI conference",
+                  "caption": "Presenting at IEEE IRI conference",
+              },
               {
                   "src": "/assets/pics/community/acm-fremont-chapter.jpg",
                   "alt": "ACM Fremont Chapter technical event",
                   "caption": "ACM Fremont Chapter technical event",
               },
-          ])}
+          ], "Speaking event photos")}
         </section>
 """
     return page_shell(

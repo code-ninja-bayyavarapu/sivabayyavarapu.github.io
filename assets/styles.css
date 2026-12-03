@@ -261,12 +261,17 @@ html.dark .theme-toggle::before { content: "☀"; }
 .card-eyebrow { color: var(--accent); }
 
 .gallery-section { padding-bottom: clamp(2.5rem, 2rem + 1.5vw, 4rem); }
+.content-section .gallery-carousel { margin-top: 18px; }
 .gallery-carousel {
   overflow: hidden;
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: 12px;
   background: var(--surface);
-  box-shadow: var(--shadow-sm);
+}
+.gallery-slide figcaption {
+  font-weight: 500;
+  color: var(--muted);
+  font-size: .88rem;
 }
 .gallery-frame {
   position: relative;
@@ -734,5 +739,6 @@ html.dark .experience-with-logo .company-mark {
     transform: none !important;
     transition: none !important;
   }
+  .gallery-track { transition: none !important; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
