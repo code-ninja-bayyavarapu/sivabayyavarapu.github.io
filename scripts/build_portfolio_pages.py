@@ -293,20 +293,20 @@ def build_service(profile, service) -> str:
         for s in service["society_leadership"]
     )
     chair_rows = [
-        [link_or_text(r["conference"], r.get("href")), text(r["year"]), text(r["role"])]
+        [link_or_text(r["conference"], r.get("href")), text(r["role"])]
         for r in service["chair_appointments"]
     ]
     tpc_rows = [
-        [link_or_text(r["name"], r.get("href")), text(r["year"]), text(r["role"])]
+        [link_or_text(r["name"], r.get("href")), text(r["role"])]
         for r in service["tpc"]
     ]
     journal_rows = [
-        [text(r["journal"]), text(r["publisher"]), text(r["role"]), text(r["period"])]
+        [text(r["journal"]), text(r["publisher"]), text(r["role"])]
         for r in service["journal_review"]
     ]
-    conf_rev = "".join(f"<li>{text(r['venue'])} ({text(r['year'])})</li>" for r in service["conference_review"])
+    conf_rev = "".join(f"<li>{text(r['venue'])}</li>" for r in service["conference_review"])
     judging = "".join(
-        f"<li><strong>{text(j['role'])}</strong>, {link_or_text(j['activity'], j.get('href'))} <span class=\"meta\">({text(j['period'])})</span></li>"
+        f"<li><strong>{text(j['role'])}</strong>, {link_or_text(j['activity'], j.get('href'))}</li>"
         for j in service["judging"]
     )
     content = f"""
@@ -314,11 +314,11 @@ def build_service(profile, service) -> str:
         <section class="content-section"><h2>Standards Development</h2><div class="stack-list">{standards}</div></section>
         <section class="content-section"><h2>Professional Society Leadership</h2><ul class="plain-list">{society}</ul></section>
         <section class="content-section"><h2>Conference Leadership</h2>
-        {table(["Conference", "Year", "Role"], chair_rows)}</section>
+        {table(["Conference", "Role"], chair_rows)}</section>
         <section class="content-section"><h2>Technical Program Committees</h2>
-        {table(["Conference", "Year", "Role"], tpc_rows)}</section>
+        {table(["Conference", "Role"], tpc_rows)}</section>
         <section class="content-section"><h2>Journal Peer Review</h2>
-        {table(["Journal", "Publisher", "Role", "Period"], journal_rows)}</section>
+        {table(["Journal", "Publisher", "Role"], journal_rows)}</section>
         <section class="content-section"><h2>Conference Peer Review</h2><ul class="compact-columns">{conf_rev}</ul></section>
         <section class="content-section"><h2>Judging</h2><ul class="plain-list">{judging}</ul></section>
         <section class="content-section"><h2>Community Service</h2>
