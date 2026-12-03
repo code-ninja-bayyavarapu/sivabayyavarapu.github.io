@@ -327,7 +327,7 @@ def build_service(profile, service) -> str:
             <li><a href="https://www.score.org/in/indianapolis/mentors/siva-rama-krishna-varma-bayyavarapu/" target="_blank" rel="noopener noreferrer">SCORE Indianapolis mentor</a></li>
             <li>IEEE Central Indiana Section Student Activities Committee outreach</li>
             <li>IEEE Central Indiana STEM Exploration Day</li>
-            <li>IEEE Central Indiana Tech Talk Series</li>
+            <li>Organizer, <a href="https://spectrum.ieee.org/ieee-industry-experts-webinar" target="_blank" rel="noopener noreferrer">IEEE Computer Society Central Indiana Tech Talk Series</a></li>
           </ul>
           <p class="section-cta"><a class="section-link" href="/mentorship/">Mentorship details</a></p>
         </section>
@@ -461,7 +461,7 @@ def build_mentorship(profile) -> str:
           <ul class="plain-list">
             <li>Student Activities Committee work with IEEE Central Indiana Section</li>
             <li>STEM Exploration Day with IEEE Central Indiana Section</li>
-            <li>IEEE Central Indiana Tech Talk Series</li>
+            <li>Organizer, <a href="https://spectrum.ieee.org/ieee-industry-experts-webinar" target="_blank" rel="noopener noreferrer">IEEE Computer Society Central Indiana Tech Talk Series</a></li>
           </ul>
         </section>
         <p class="section-cta"><a class="section-link" href="/service/">Back to professional service</a></p>

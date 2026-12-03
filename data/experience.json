@@ -3,7 +3,7 @@
     "org": "Docusign",
     "title": "Lead Software Engineer",
     "period": "2022–Present",
-    "logo": "/assets/icons/docusign_logo.svg",
+    "logo": "/assets/icons/docusign.svg",
     "summary": "Integration and platform modernization for eSignature and contract lifecycle management, connecting Docusign with Salesforce, SAP Ariba, Microsoft SharePoint, and Outlook through API and event-based workflows.",
     "highlights": [
       "Contract generation, routing, approval, signing, and lifecycle automation",
