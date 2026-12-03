@@ -11,8 +11,6 @@
     <meta property="og:url" content="https://sivabayyavarapu.com/research/topics/distributed-systems-reliability-aiops.html" />
     <meta property="og:title" content="Distributed Systems Reliability and AIOps" />
     <meta property="og:description" content="Research on journey-level reliability, incident correlation, feature-platform health, and AI-assisted operations." />
-    <link rel="icon" href="../../assets/profile-photo.jpg" type="image/jpeg" />
-    <link rel="stylesheet" href="../../assets/styles.css" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,48 +31,77 @@
   }
 }
     </script>
+    <link rel="icon" href="/assets/profile-photo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="/assets/styles.css?v=photos6" />
   </head>
-  <body>
+  <body class="site-shell">
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="topbar" id="site-header"></header>
-    <main class="wrap page-content" id="main-content">
-      <article class="card publication-page topic-hub">
-        <p class="blog-back"><a href="../index.html">← Research index</a></p>
-        <p class="section-kicker">Research topic</p>
-        <h1>Distributed Systems Reliability and AIOps</h1>
-        <p class="lead-muted">Research on journey-level reliability, incident correlation, feature-platform health, and AI-assisted operations.</p>
-        <section>
-          <h2>Research challenges</h2>
-          <ul class="research-list">
+    <header class="topbar" id="site-header">
+  <div class="wrap topbar-inner">
+    <a class="brand brand-mark" href="/">Siva Bayyavarapu</a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="/">Home</a><a href="/research/" class="is-active" aria-current="page">Research</a><a href="/experience/">Experience</a><a href="/service/">Service</a><a href="/speaking/">Speaking</a><a href="/recognition/">Recognition</a><a href="/articles/">Articles & Media</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme"></button>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div></header>
+    <div class="wrap page-frame has-sidebar">
+      
+    <aside class="profile-sidebar" aria-label="Professional profile">
+      <img class="sidebar-photo" src="/assets/profile-photo.jpg" alt="Portrait of Siva Bayyavarapu" width="160" height="160" />
+      <div class="sidebar-copy">
+        <p class="sidebar-name">Siva Bayyavarapu, FBCS</p>
+        <p class="sidebar-role">Lead Software Engineer · Researcher</p>
+        <p class="sidebar-creds"><a href="https://www.bcs.org/membership-and-registrations/our-members/siva-rama-krishna-varma-bayyavarapu-fbcs/" target="_blank" rel="noopener noreferrer">BCS Fellow</a> · <a href="https://ieee-collabratec.ieee.org/app/p/SivaBayyavarapu1177978" target="_blank" rel="noopener noreferrer">IEEE Senior Member</a></p>
+        <p class="sidebar-affiliation"><a href="https://sagroups.ieee.org/p7022/" target="_blank" rel="noopener noreferrer">Vice Chair, IEEE P7022 Standards</a></p>
+        <p class="sidebar-location">Indianapolis, USA</p>
+        <ul class="sidebar-profiles"><li><a href="https://scholar.google.com/citations?user=17U7u84AAAAJ&amp;hl=en" target="_blank" rel="me noopener noreferrer">Google Scholar</a></li><li><a href="https://orcid.org/0009-0003-7695-4492" target="_blank" rel="me noopener noreferrer">ORCID</a></li><li><a href="https://www.linkedin.com/in/siva-varma-bayyavarapu-10794017/" target="_blank" rel="me noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/code-ninja-bayyavarapu" target="_blank" rel="me noopener noreferrer">GitHub</a></li><li><a href="https://www.webofscience.com/wos/author/record/PJS-3182-2026" target="_blank" rel="me noopener noreferrer">Web of Science</a></li><li><a href="mailto:siva.bayyavarapu@ieee.org">siva.bayyavarapu@ieee.org</a></li></ul>
+        <div class="sidebar-mentor">
+          <a class="sidebar-mentor-title" href="https://adplist.org/community-certifications/top10fresh-mar-2026-architectural-engineering-1981cb" target="_blank" rel="noopener noreferrer">ADPList Top 10 Mentor<span>Architectural Engineering · 2026</span></a>
+          <a class="sidebar-book" href="https://adplist.org/mentors/siva-bayyavarapu" target="_blank" rel="noopener noreferrer">Book a session</a>
+        </div>
+      </div>
+    </aside>
+      <main class="page-main" id="main-content">
+                <article class="publication-page topic-hub">
+          <p class="blog-back"><a href="/research/">← Research index</a></p>
+          <p class="section-kicker">Research topic</p>
+          <h1>Distributed Systems Reliability and AIOps</h1>
+          <p class="lead-muted">Research on journey-level reliability, incident correlation, feature-platform health, and AI-assisted operations.</p>
+          <section>
+            <h2>Research challenges</h2>
+            <ul class="research-list">
           <li>Component dashboards can look healthy while user journeys stall in asynchronous systems.</li>
           <li>Alert floods obscure high-impact incidents and delay triage.</li>
           <li>ML feature platforms fail through freshness and correctness faults that ordinary availability metrics miss.</li>
-          </ul>
-        </section>
-        <section>
-          <h2>Relevant literature</h2>
-          <p>This area draws from site reliability engineering and SLO practice, incident management, log-based anomaly detection, microservices RCA, and AIOps. A recurring gap is connecting detection and routing decisions to explicit service-level impact and recovery validation.</p>
-          <ul class="research-list">
+            </ul>
+          </section>
+          <section>
+            <h2>Relevant literature</h2>
+            <p>This area draws from site reliability engineering and SLO practice, incident management, log-based anomaly detection, microservices RCA, and AIOps. A recurring gap is connecting detection and routing decisions to explicit service-level impact and recovery validation.</p>
+            <ul class="research-list">
             <li><a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener noreferrer">Google Site Reliability Engineering</a>: Foundational SLO, error-budget, and operational practice that service health engineering organizes around end-to-end journeys.</li>
             <li><a href="https://opentelemetry.io/docs/" target="_blank" rel="noopener noreferrer">OpenTelemetry documentation</a>: Observability standards underlying incident detection and AIOps evaluation settings.</li>
             <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r2/final" target="_blank" rel="noopener noreferrer">NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide</a>: Incident-handling guidance related to triage, prioritization, and recovery processes.</li>
-          </ul>
-        </section>
-        <section>
-          <h2>Approaches in this work</h2>
-          <p>Applicable work includes service health engineering around end-to-end promises, SLA-aware MCP incident routing, LLMDebug for microservices RCA, feature-platform reliability controls, and self-supervised defect representation learning.</p>
-        </section>
-        <section>
-          <h2>Open questions</h2>
-          <ul class="research-list">
+            </ul>
+          </section>
+          <section>
+            <h2>Approaches in this work</h2>
+            <p>Applicable work includes service health engineering around end-to-end promises, SLA-aware MCP incident routing, LLMDebug for microservices RCA, feature-platform reliability controls, and self-supervised defect representation learning.</p>
+          </section>
+          <section>
+            <h2>Open questions</h2>
+            <ul class="research-list">
           <li>Which journey-level SLIs best capture stranded asynchronous work across heterogeneous enterprise stacks?</li>
           <li>How should human review gates be designed when LLMs assemble incident or service-health narratives?</li>
           <li>Can feature freshness/correctness SLOs be standardized across feature stores without brittle, stack-specific instrumentation?</li>
-          </ul>
-        </section>
-        <section>
-          <h2>Publications</h2>
-          <div class="topic-pub-grid">
+            </ul>
+          </section>
+          <section>
+            <h2>Publications</h2>
+            <div class="topic-pub-grid">
           <article class="topic-pub-card">
             <p class="meta-pill">IEEE Reliability Magazine</p>
             <h3><a href="../service-health-engineering.html">Service Health Engineering for Distributed Systems</a></h3>
@@ -105,11 +132,17 @@
             <h3><a href="../event-correlated-mcp-agents.html">Event-Correlated MCP Agents for Asynchronous Enterprise Systems</a></h3>
             <p>An event-correlated MCP agent architecture for durable context, resumable reasoning, and SLA-aware recovery across asynchronous enterprise systems.</p>
           </article>
-          </div>
-        </section>
-      </article>
-    </main>
-    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../../index.html">Home</a> · <a href="../index.html">Research</a> · <a href="../../blog/index.html">Writing</a></p></div></footer>
-    <script src="../../assets/site.js"></script>
+            </div>
+          </section>
+        </article>
+      </main>
+    </div>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© 2026 Siva Bayyavarapu</p>
+        <p><a href="/research/">Research</a> · <a href="/service/">Service</a> · <a href="/contact/">Contact</a></p>
+      </div>
+    </footer>
+    <script src="/assets/site.js?v=photos6"></script>
   </body>
 </html>

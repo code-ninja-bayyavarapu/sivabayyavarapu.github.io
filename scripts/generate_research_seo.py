@@ -4,12 +4,15 @@ from __future__ import annotations
 
 import html
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT / "research"
 CITATIONS = RESEARCH / "citations"
 TOPICS = RESEARCH / "topics"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_portfolio_pages import ASSET_V, load, nav, sidebar  # noqa: E402
 
 PERSON = {
     "name": "Siva Rama Krishna Varma Bayyavarapu",
@@ -1351,6 +1354,39 @@ def byline(authors: list[str]) -> str:
     return " · ".join(authors)
 
 
+def research_shell(*, title_block: str, body: str) -> str:
+    """Wrap research content in the shared portfolio sidebar layout."""
+    profile = load("profile.json")
+    css_href = f"/assets/styles.css?v={ASSET_V}"
+    js_href = f"/assets/site.js?v={ASSET_V}"
+    return f"""<!doctype html>
+<html lang="en">
+  <head>
+{title_block}
+    <link rel="icon" href="/assets/profile-photo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="{css_href}" />
+  </head>
+  <body class="site-shell">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="topbar" id="site-header">{nav("research")}</header>
+    <div class="wrap page-frame has-sidebar">
+      {sidebar(profile)}
+      <main class="page-main" id="main-content">
+        {body}
+      </main>
+    </div>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© 2026 Siva Bayyavarapu</p>
+        <p><a href="/research/">Research</a> · <a href="/service/">Service</a> · <a href="/contact/">Contact</a></p>
+      </div>
+    </footer>
+    <script src="{js_href}"></script>
+  </body>
+</html>
+"""
+
+
 def list_items(items: list[str]) -> str:
     return "\n".join(f"          <li>{esc(i)}</li>" for i in items)
 
@@ -1593,10 +1629,7 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
           <p>{esc(pub["related_research"])}</p>
         </section>{limitations_html}"""
 
-    return f"""<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
+    title_block = f"""    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{esc(pub["short_title"])} | Siva Bayyavarapu</title>
     <meta name="description" content="{esc(pub["description"])}" />
@@ -1618,75 +1651,63 @@ def render_publication(pub: dict, pubs_by_slug: dict) -> str:
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="{esc(pub["short_title"])}" />
     <meta name="twitter:description" content="{esc(pub["description"])}" />
-    <link rel="icon" href="../assets/profile-photo.jpg" type="image/jpeg" />
-    <link rel="stylesheet" href="../assets/styles.css" />
     <script type="application/ld+json">
 {json.dumps(scholarly, indent=2)}
     </script>
     <script type="application/ld+json">
 {json.dumps(person_ld, indent=2)}
-    </script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="topbar" id="site-header"></header>
-    <main class="wrap page-content" id="main-content">
-      <article class="card publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
-        <p class="blog-back"><a href="index.html">← Research index</a></p>
-        <p class="section-kicker">{esc(pub["venue_short"])}</p>
-        {status_line}
-        <h1 itemprop="headline">{esc(pub["title"])}</h1>
-        <p class="publication-byline" itemprop="author">{esc(byline(pub["authors"]))}</p>
-        <p class="publication-venue">{esc(pub["venue"])}{" · pp. " + esc(pub["pages"]) if pub.get("pages") else ""} · {esc(pub["date"])}</p>
-        <div class="paper-actions">
-          <a class="btn btn-primary" href="{esc(official_href)}" target="_blank" rel="noopener noreferrer">{esc(official_btn)}</a>
-          <a class="btn btn-secondary" href="citations/{esc(pub["slug"])}.bib" download>BibTeX</a>{pdf_btn}
-        </div>{body_sections}
-        <p class="keyword-line"><span>Keywords</span> {esc(keyword_line)}</p>
-        {f'''<section>
-          <h2>Resources</h2>
-          <ul class="research-list">
+    </script>"""
+    body = f"""        <article class="publication-page" itemscope itemtype="https://schema.org/ScholarlyArticle">
+          <p class="blog-back"><a href="/research/">← Research index</a></p>
+          <p class="section-kicker">{esc(pub["venue_short"])}</p>
+          {status_line}
+          <h1 itemprop="headline">{esc(pub["title"])}</h1>
+          <p class="publication-byline" itemprop="author">{esc(byline(pub["authors"]))}</p>
+          <p class="publication-venue">{esc(pub["venue"])}{" · pp. " + esc(pub["pages"]) if pub.get("pages") else ""} · {esc(pub["date"])}</p>
+          <div class="paper-actions">
+            <a class="btn btn-primary" href="{esc(official_href)}" target="_blank" rel="noopener noreferrer">{esc(official_btn)}</a>
+            <a class="btn btn-secondary" href="citations/{esc(pub["slug"])}.bib" download>BibTeX</a>{pdf_btn}
+          </div>{body_sections}
+          <p class="keyword-line"><span>Keywords</span> {esc(keyword_line)}</p>
+          {f'''<section>
+            <h2>Resources</h2>
+            <ul class="research-list">
 {resource_links(pub["resources"])}
-          </ul>
-        </section>''' if pub.get("resources") else ""}
-        <section>
-          <h2>Related publications</h2>
-          <ul class="research-list">
+            </ul>
+          </section>''' if pub.get("resources") else ""}
+          <section>
+            <h2>Related publications</h2>
+            <ul class="research-list">
 {related_pub_links(pub["related_pubs"], pubs_by_slug)}
-          </ul>
-        </section>{related_articles_html}
-        <section>
-          <h2>Topics</h2>
-          <ul class="research-list">
+            </ul>
+          </section>{related_articles_html}
+          <section>
+            <h2>Topics</h2>
+            <ul class="research-list">
 {topic_links(pub["topics"])}
-          </ul>
-        </section>
-        <section class="citation-panel" data-citation-panel>
-          <h2>Cite</h2>
-          <div class="citation-format" data-cite-format="ieee">
-            <h3>IEEE</h3>
-            <p data-cite-text>{esc(pub["ieee_cite"])}</p>
-            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy IEEE</button>
-          </div>
-          <div class="citation-format" data-cite-format="apa">
-            <h3>APA</h3>
-            <p data-cite-text>{esc(pub["apa_cite"])}</p>
-            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy APA</button>
-          </div>
-          <div class="citation-format" data-cite-format="bibtex">
-            <h3>BibTeX</h3>
-            <pre class="bibtex-block" data-cite-text>{esc(bibtex_block(pub))}</pre>
-            <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy BibTeX</button>
-          </div>
-          <p class="doi-line">DOI: <a href="{esc(doi_url)}" itemprop="sameAs">{esc(pub["doi"])}</a></p>
-        </section>
-      </article>
-    </main>
-    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../index.html">Home</a> · <a href="index.html">Research</a> · <a href="../blog/index.html">Writing</a></p></div></footer>
-    <script src="../assets/site.js"></script>
-  </body>
-</html>
-"""
+            </ul>
+          </section>
+          <section class="citation-panel" data-citation-panel>
+            <h2>Cite</h2>
+            <div class="citation-format" data-cite-format="ieee">
+              <h3>IEEE</h3>
+              <p data-cite-text>{esc(pub["ieee_cite"])}</p>
+              <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy IEEE</button>
+            </div>
+            <div class="citation-format" data-cite-format="apa">
+              <h3>APA</h3>
+              <p data-cite-text>{esc(pub["apa_cite"])}</p>
+              <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy APA</button>
+            </div>
+            <div class="citation-format" data-cite-format="bibtex">
+              <h3>BibTeX</h3>
+              <pre class="bibtex-block" data-cite-text>{esc(bibtex_block(pub))}</pre>
+              <button class="btn btn-secondary copy-citation" type="button" data-copy-cite>Copy BibTeX</button>
+            </div>
+            <p class="doi-line">DOI: <a href="{esc(doi_url)}" itemprop="sameAs">{esc(pub["doi"])}</a></p>
+          </section>
+        </article>"""
+    return research_shell(title_block=title_block, body=body)
 
 
 def render_topic(hub: dict, pubs_by_slug: dict) -> str:
@@ -1701,10 +1722,7 @@ def render_topic(hub: dict, pubs_by_slug: dict) -> str:
             <p>{esc(pub["description"])}</p>
           </article>"""
         )
-    return f"""<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
+    title_block = f"""    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{esc(hub["title"])} | Research | Siva Bayyavarapu</title>
     <meta name="description" content="{esc(hub["summary"])}" />
@@ -1714,8 +1732,6 @@ def render_topic(hub: dict, pubs_by_slug: dict) -> str:
     <meta property="og:url" content="{esc(canonical)}" />
     <meta property="og:title" content="{esc(hub["title"])}" />
     <meta property="og:description" content="{esc(hub["summary"])}" />
-    <link rel="icon" href="../../assets/profile-photo.jpg" type="image/jpeg" />
-    <link rel="stylesheet" href="../../assets/styles.css" />
     <script type="application/ld+json">
 {json.dumps({
       "@context": "https://schema.org",
@@ -1726,53 +1742,43 @@ def render_topic(hub: dict, pubs_by_slug: dict) -> str:
       "isPartOf": {"@type": "WebSite", "name": "Siva Bayyavarapu", "url": "https://sivabayyavarapu.com/"},
       "author": {"@type": "Person", "name": PERSON["name"], "url": PERSON["url"], "identifier": PERSON["orcid"]},
     }, indent=2)}
-    </script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="topbar" id="site-header"></header>
-    <main class="wrap page-content" id="main-content">
-      <article class="card publication-page topic-hub">
-        <p class="blog-back"><a href="../index.html">← Research index</a></p>
-        <p class="section-kicker">{esc(hub["kicker"])}</p>
-        <h1>{esc(hub["title"])}</h1>
-        <p class="lead-muted">{esc(hub["summary"])}</p>
-        <section>
-          <h2>Research challenges</h2>
-          <ul class="research-list">
+    </script>"""
+    body = f"""        <article class="publication-page topic-hub">
+          <p class="blog-back"><a href="/research/">← Research index</a></p>
+          <p class="section-kicker">{esc(hub["kicker"])}</p>
+          <h1>{esc(hub["title"])}</h1>
+          <p class="lead-muted">{esc(hub["summary"])}</p>
+          <section>
+            <h2>Research challenges</h2>
+            <ul class="research-list">
 {list_items(hub["challenges"])}
-          </ul>
-        </section>
-        <section>
-          <h2>Relevant literature</h2>
-          <p>{esc(hub["literature"])}</p>
-          <ul class="research-list">
+            </ul>
+          </section>
+          <section>
+            <h2>Relevant literature</h2>
+            <p>{esc(hub["literature"])}</p>
+            <ul class="research-list">
 {chr(10).join(f'            <li><a href="{esc(r["href"])}" target="_blank" rel="noopener noreferrer">{esc(r["label"])}</a>: {esc(r["note"])}</li>' for r in hub.get("external_refs", []))}
-          </ul>
-        </section>
-        <section>
-          <h2>Approaches in this work</h2>
-          <p>{esc(hub["approaches"])}</p>
-        </section>
-        <section>
-          <h2>Open questions</h2>
-          <ul class="research-list">
+            </ul>
+          </section>
+          <section>
+            <h2>Approaches in this work</h2>
+            <p>{esc(hub["approaches"])}</p>
+          </section>
+          <section>
+            <h2>Open questions</h2>
+            <ul class="research-list">
 {list_items(hub["open_questions"])}
-          </ul>
-        </section>
-        <section>
-          <h2>Publications</h2>
-          <div class="topic-pub-grid">
+            </ul>
+          </section>
+          <section>
+            <h2>Publications</h2>
+            <div class="topic-pub-grid">
 {chr(10).join(pub_cards)}
-          </div>
-        </section>
-      </article>
-    </main>
-    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../../index.html">Home</a> · <a href="../index.html">Research</a> · <a href="../../blog/index.html">Writing</a></p></div></footer>
-    <script src="../../assets/site.js"></script>
-  </body>
-</html>
-"""
+            </div>
+          </section>
+        </article>"""
+    return research_shell(title_block=title_block, body=body)
 
 
 def render_research_index(pubs_by_slug: dict) -> str:
@@ -1810,10 +1816,7 @@ def render_research_index(pubs_by_slug: dict) -> str:
         for t in TOPIC_HUBS
     )
 
-    return f"""<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
+    title_block = f"""    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Research | Siva Bayyavarapu</title>
     <meta name="description" content="Research by Siva Rama Krishna Varma Bayyavarapu on distributed systems, software reliability, cloud orchestration, and trustworthy AI." />
@@ -1831,8 +1834,6 @@ def render_research_index(pubs_by_slug: dict) -> str:
     <meta property="og:url" content="https://sivabayyavarapu.com/research/" />
     <meta property="og:title" content="Research | Siva Bayyavarapu" />
     <meta property="og:description" content="Publications on distributed systems, software reliability, cloud orchestration, and trustworthy AI." />
-    <link rel="icon" href="../assets/profile-photo.jpg" type="image/jpeg" />
-    <link rel="stylesheet" href="../assets/styles.css" />
     <script type="application/ld+json">
 {json.dumps({
       "@context": "https://schema.org",
@@ -1853,53 +1854,43 @@ def render_research_index(pubs_by_slug: dict) -> str:
         "sameAs": [PERSON["orcid"], PERSON["scholar"]],
       },
     }, indent=2)}
-    </script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="topbar" id="site-header"></header>
-    <main class="wrap page-content" id="main-content">
-      <section class="card publication-page research-index-page">
-        <h1>Research</h1>
-        <p class="lead-muted">My research focuses on distributed systems, software reliability, cloud orchestration, and trustworthy AI. I'm particularly interested in how these areas address practical challenges in enterprise software.</p>
-        <div class="research-profiles research-profiles-quiet">
-          <div>
-            <a href="{esc(PERSON["scholar"])}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-            <a href="{esc(PERSON["orcid"])}" target="_blank" rel="noopener noreferrer">ORCID</a>
-            <a href="https://www.researchgate.net/profile/Siva-Rama-Krishna-Varma-Bayyavarapu?ev=prf_overview" target="_blank" rel="noopener noreferrer">ResearchGate</a>
+    </script>"""
+    body = f"""        <section class="publication-page research-index-page">
+          <h1>Research</h1>
+          <p class="lead-muted">My research focuses on distributed systems, software reliability, cloud orchestration, and trustworthy AI. I'm particularly interested in how these areas address practical challenges in enterprise software.</p>
+          <div class="research-profiles research-profiles-quiet">
+            <div>
+              <a href="{esc(PERSON["scholar"])}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+              <a href="{esc(PERSON["orcid"])}" target="_blank" rel="noopener noreferrer">ORCID</a>
+              <a href="https://www.researchgate.net/profile/Siva-Rama-Krishna-Varma-Bayyavarapu?ev=prf_overview" target="_blank" rel="noopener noreferrer">ResearchGate</a>
+            </div>
           </div>
-        </div>
-        <section>
-          <h2>Topics</h2>
-          <ul class="topic-link-list">
+          <section>
+            <h2>Topics</h2>
+            <ul class="topic-link-list">
 {topic_links_html}
-          </ul>
-        </section>
-        <section>
-          <h2>Magazine articles</h2>
-          <ol class="academic-pub-list">
+            </ul>
+          </section>
+          <section>
+            <h2>Magazine articles</h2>
+            <ol class="academic-pub-list">
 {academic_entries(magazine_pubs)}
-          </ol>
-        </section>
-        <section>
-          <h2>Peer-reviewed conference papers</h2>
-          <ol class="academic-pub-list">
+            </ol>
+          </section>
+          <section>
+            <h2>Peer-reviewed conference papers</h2>
+            <ol class="academic-pub-list">
 {academic_entries(conference_pubs)}
-          </ol>
-        </section>
-        <section>
-          <h2>arXiv preprints</h2>
-          <ol class="academic-pub-list">
+            </ol>
+          </section>
+          <section>
+            <h2>arXiv preprints</h2>
+            <ol class="academic-pub-list">
 {academic_entries(arxiv_pubs)}
-          </ol>
-        </section>
-      </section>
-    </main>
-    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../index.html">Home</a> · <a href="../blog/index.html">Writing</a></p></div></footer>
-    <script src="../assets/site.js"></script>
-  </body>
-</html>
-"""
+            </ol>
+          </section>
+        </section>"""
+    return research_shell(title_block=title_block, body=body)
 
 
 def main() -> None:

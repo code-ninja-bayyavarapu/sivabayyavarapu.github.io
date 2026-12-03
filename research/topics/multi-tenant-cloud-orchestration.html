@@ -11,8 +11,6 @@
     <meta property="og:url" content="https://sivabayyavarapu.com/research/topics/multi-tenant-cloud-orchestration.html" />
     <meta property="og:title" content="Multi-Tenant Cloud Orchestration and Enterprise Integration" />
     <meta property="og:description" content="Research on SLA-aware scheduling, secure multi-tenant platforms, and enterprise integration under shared capacity." />
-    <link rel="icon" href="../../assets/profile-photo.jpg" type="image/jpeg" />
-    <link rel="stylesheet" href="../../assets/styles.css" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,48 +31,77 @@
   }
 }
     </script>
+    <link rel="icon" href="/assets/profile-photo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="/assets/styles.css?v=photos6" />
   </head>
-  <body>
+  <body class="site-shell">
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="topbar" id="site-header"></header>
-    <main class="wrap page-content" id="main-content">
-      <article class="card publication-page topic-hub">
-        <p class="blog-back"><a href="../index.html">← Research index</a></p>
-        <p class="section-kicker">Research topic</p>
-        <h1>Multi-Tenant Cloud Orchestration and Enterprise Integration</h1>
-        <p class="lead-muted">Research on SLA-aware scheduling, secure multi-tenant platforms, and enterprise integration under shared capacity.</p>
-        <section>
-          <h2>Research challenges</h2>
-          <ul class="research-list">
+    <header class="topbar" id="site-header">
+  <div class="wrap topbar-inner">
+    <a class="brand brand-mark" href="/">Siva Bayyavarapu</a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="/">Home</a><a href="/research/" class="is-active" aria-current="page">Research</a><a href="/experience/">Experience</a><a href="/service/">Service</a><a href="/speaking/">Speaking</a><a href="/recognition/">Recognition</a><a href="/articles/">Articles & Media</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme"></button>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div></header>
+    <div class="wrap page-frame has-sidebar">
+      
+    <aside class="profile-sidebar" aria-label="Professional profile">
+      <img class="sidebar-photo" src="/assets/profile-photo.jpg" alt="Portrait of Siva Bayyavarapu" width="160" height="160" />
+      <div class="sidebar-copy">
+        <p class="sidebar-name">Siva Bayyavarapu, FBCS</p>
+        <p class="sidebar-role">Lead Software Engineer · Researcher</p>
+        <p class="sidebar-creds"><a href="https://www.bcs.org/membership-and-registrations/our-members/siva-rama-krishna-varma-bayyavarapu-fbcs/" target="_blank" rel="noopener noreferrer">BCS Fellow</a> · <a href="https://ieee-collabratec.ieee.org/app/p/SivaBayyavarapu1177978" target="_blank" rel="noopener noreferrer">IEEE Senior Member</a></p>
+        <p class="sidebar-affiliation"><a href="https://sagroups.ieee.org/p7022/" target="_blank" rel="noopener noreferrer">Vice Chair, IEEE P7022 Standards</a></p>
+        <p class="sidebar-location">Indianapolis, USA</p>
+        <ul class="sidebar-profiles"><li><a href="https://scholar.google.com/citations?user=17U7u84AAAAJ&amp;hl=en" target="_blank" rel="me noopener noreferrer">Google Scholar</a></li><li><a href="https://orcid.org/0009-0003-7695-4492" target="_blank" rel="me noopener noreferrer">ORCID</a></li><li><a href="https://www.linkedin.com/in/siva-varma-bayyavarapu-10794017/" target="_blank" rel="me noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/code-ninja-bayyavarapu" target="_blank" rel="me noopener noreferrer">GitHub</a></li><li><a href="https://www.webofscience.com/wos/author/record/PJS-3182-2026" target="_blank" rel="me noopener noreferrer">Web of Science</a></li><li><a href="mailto:siva.bayyavarapu@ieee.org">siva.bayyavarapu@ieee.org</a></li></ul>
+        <div class="sidebar-mentor">
+          <a class="sidebar-mentor-title" href="https://adplist.org/community-certifications/top10fresh-mar-2026-architectural-engineering-1981cb" target="_blank" rel="noopener noreferrer">ADPList Top 10 Mentor<span>Architectural Engineering · 2026</span></a>
+          <a class="sidebar-book" href="https://adplist.org/mentors/siva-bayyavarapu" target="_blank" rel="noopener noreferrer">Book a session</a>
+        </div>
+      </div>
+    </aside>
+      <main class="page-main" id="main-content">
+                <article class="publication-page topic-hub">
+          <p class="blog-back"><a href="/research/">← Research index</a></p>
+          <p class="section-kicker">Research topic</p>
+          <h1>Multi-Tenant Cloud Orchestration and Enterprise Integration</h1>
+          <p class="lead-muted">Research on SLA-aware scheduling, secure multi-tenant platforms, and enterprise integration under shared capacity.</p>
+          <section>
+            <h2>Research challenges</h2>
+            <ul class="research-list">
           <li>Heterogeneous tenant SLAs collide under shared capacity and dynamic load.</li>
           <li>Fairness-oriented schedulers may still leave high cross-tenant latency disparity.</li>
           <li>Cloud-native shared platforms must balance security controls with operable performance.</li>
-          </ul>
-        </section>
-        <section>
-          <h2>Relevant literature</h2>
-          <p>Classic real-time and proportional-share scheduling, multi-tenant fairness, and cloud-native database security architecture are central. The practical challenge is combining SLA compliance, fairness, and operational cost under one operable control policy.</p>
-          <ul class="research-list">
+            </ul>
+          </section>
+          <section>
+            <h2>Relevant literature</h2>
+            <p>Classic real-time and proportional-share scheduling, multi-tenant fairness, and cloud-native database security architecture are central. The practical challenge is combining SLA compliance, fairness, and operational cost under one operable control policy.</p>
+            <ul class="research-list">
             <li><a href="https://doi.org/10.1145/321738.321743" target="_blank" rel="noopener noreferrer">Liu and Layland, Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment</a>: Foundational real-time scheduling results that later SLA-aware and deadline-sensitive policies build upon.</li>
             <li><a href="https://www.usenix.org/conference/osdi-94/lottery-scheduling-flexible-proportional-share-resource-management" target="_blank" rel="noopener noreferrer">Waldspurger and Weihl, Lottery Scheduling</a>: Proportional-share scheduling ideas related to weighted multi-tenant allocation.</li>
             <li><a href="https://www.cisecurity.org/benchmark/amazon_web_services" target="_blank" rel="noopener noreferrer">CIS Amazon Web Services Foundations Benchmark</a>: Example cloud security configuration guidance relevant to defense-in-depth for shared cloud platforms.</li>
-          </ul>
-        </section>
-        <section>
-          <h2>Approaches in this work</h2>
-          <p>SLA-FairSched uses slack-weighted prioritization for multi-tenant orchestration. Related work addresses cloud-native database defense-in-depth for shared elastic infrastructure.</p>
-        </section>
-        <section>
-          <h2>Open questions</h2>
-          <ul class="research-list">
+            </ul>
+          </section>
+          <section>
+            <h2>Approaches in this work</h2>
+            <p>SLA-FairSched uses slack-weighted prioritization for multi-tenant orchestration. Related work addresses cloud-native database defense-in-depth for shared elastic infrastructure.</p>
+          </section>
+          <section>
+            <h2>Open questions</h2>
+            <ul class="research-list">
           <li>How should slack-weighted policies incorporate dependency-aware workflow DAGs rather than single jobs?</li>
           <li>What observability signals are necessary to keep multi-tenant SLA controllers trustworthy?</li>
           <li>How do security layers and scheduling policies interact under bursty multi-tenant demand?</li>
-          </ul>
-        </section>
-        <section>
-          <h2>Publications</h2>
-          <div class="topic-pub-grid">
+            </ul>
+          </section>
+          <section>
+            <h2>Publications</h2>
+            <div class="topic-pub-grid">
           <article class="topic-pub-card">
             <p class="meta-pill">IEEE AIC 2026</p>
             <h3><a href="../sla-aware-scheduling.html">SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems</a></h3>
@@ -90,11 +117,17 @@
             <h3><a href="../sla-aware-incident-routing.html">SLA-Aware Incident Detection and Alert Routing via MCP in Distributed Systems</a></h3>
             <p>An MCP-based approach to incident correlation, adaptive anomaly detection, and SLA-aware alert routing across distributed systems.</p>
           </article>
-          </div>
-        </section>
-      </article>
-    </main>
-    <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Siva Bayyavarapu</p><p><a href="../../index.html">Home</a> · <a href="../index.html">Research</a> · <a href="../../blog/index.html">Writing</a></p></div></footer>
-    <script src="../../assets/site.js"></script>
+            </div>
+          </section>
+        </article>
+      </main>
+    </div>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© 2026 Siva Bayyavarapu</p>
+        <p><a href="/research/">Research</a> · <a href="/service/">Service</a> · <a href="/contact/">Contact</a></p>
+      </div>
+    </footer>
+    <script src="/assets/site.js?v=photos6"></script>
   </body>
 </html>
