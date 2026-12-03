@@ -299,7 +299,7 @@ def build_service(profile, service) -> str:
         for s in service["standards"]
     )
     society = "".join(
-        f"<li><strong>{esc(s['role'])}</strong> — {link_or_text(s['organization'], s.get('href'))} <span class=\"meta\">({esc(s['period'])})</span></li>"
+        f"<li><strong>{esc(s['role'])}</strong> — {link_or_text(s['organization'], s.get('href'))} <span class=\"meta\">({esc(s['period'])} · {esc(s.get('status', 'verified'))})</span></li>"
         for s in service["society_leadership"]
     )
     chair_rows = [

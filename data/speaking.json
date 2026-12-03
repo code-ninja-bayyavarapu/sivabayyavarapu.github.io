@@ -1,7 +1,7 @@
 {
   "keynotes": [
     {
-      "title": "Event-correlated agents for self-healing enterprises",
+      "title": "From Alerts to Autonomy: Event-Correlated Agent Frameworks for Self-Healing Enterprises",
       "event": "AICCoNS 2026",
       "type": "Keynote",
       "year": "2026",
@@ -53,6 +53,14 @@
   ],
   "community_talks": [
     {
+      "title": "Building AI Native Products: A Playbook for Agentic Systems",
+      "event": "IEEE Central Indiana Tech Talk Series",
+      "type": "Technical talk",
+      "year": "2026",
+      "status": "completed",
+      "href": null
+    },
+    {
       "title": "Feeding and Fencing AI Agents: Engineering Governed Agentic Systems on Real-Time Data",
       "event": "IEEE Central Indiana Tech Talk Series",
       "type": "Technical talk",
@@ -71,9 +79,9 @@
   ],
   "upcoming_notes": [
     {
-      "item": "RTC 2026 speaker proposal accepted",
+      "item": "RTC 2026 accepted speaker (CQR track)",
       "status": "CONFIRMED_ACCEPTANCE",
-      "notes": "Listed as accepted speaker proposal; confirm final program listing before promoting as delivered keynote."
+      "notes": "Accepted speaker proposal on non-human identity lifecycle governance; confirm final program before listing as completed."
     }
   ]
 }

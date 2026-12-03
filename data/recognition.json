@@ -37,6 +37,12 @@
     {
       "title": "Best Paper Award",
       "organization": "AICCoNS 2026",
+      "detail": "Automated Compliance Drift Detection in Enterprise Agreements",
+      "href": "https://aiccons.com/awards/awardees/"
+    },
+    {
+      "title": "Best Paper Award",
+      "organization": "AICCoNS 2026",
       "detail": "Co-author, AINTMA: Agentic AI Architecture for Autonomous Test Management",
       "href": "https://aiccons.com/awards/awardees/"
     },

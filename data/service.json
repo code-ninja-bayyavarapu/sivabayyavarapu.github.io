@@ -7,7 +7,7 @@
       "role": "Vice Chair",
       "period": "2026–Present",
       "status": "current",
-      "description": "Standards development for requirements and evaluation criteria for trustworthy generative and agentic AI in enterprise applications.",
+      "description": "Standards development for requirements and evaluation criteria for trustworthy generative and agentic AI in enterprise applications. Listed as Vice Chair on the official IEEE SA working-group officers page.",
       "href": "https://sagroups.ieee.org/p7022/"
     }
   ],
@@ -37,11 +37,19 @@
       "href": "https://www.computer.org/publications/tech-news/community-voices/member-spotlight-bayyavarapu-software-architecture"
     },
     {
-      "id": "acm-charlotte",
+      "id": "acm-charlotte-treasurer",
       "organization": "ACM Charlotte Chapter",
-      "role": "Secretary and Treasurer",
-      "period": "Verified chapter officer service",
-      "status": "verified",
+      "role": "Treasurer",
+      "period": "2026–2027",
+      "status": "current",
+      "href": "https://charlotte.acm.org/chairs.html"
+    },
+    {
+      "id": "acm-charlotte-secretary",
+      "organization": "ACM Charlotte Chapter",
+      "role": "Secretary",
+      "period": "2026 (short term)",
+      "status": "former",
       "href": "https://charlotte.acm.org/chairs.html"
     }
   ],
@@ -102,14 +110,15 @@
     { "activity": "IEEE Senior Member Review Panel", "role": "Evaluator", "period": "2026", "status": "completed", "href": null },
     { "activity": "MakeOHI/O", "role": "Hackathon judge", "period": "2026", "status": "completed", "href": null },
     { "activity": "SCRS Fellow nomination", "role": "Assessor", "period": "2026", "status": "completed", "href": null },
-    { "activity": "Docusign Hack to the Future", "role": "Judge", "period": "2026", "status": "completed", "href": null }
+    { "activity": "Docusign Hack to the Future", "role": "Judge", "period": "2026", "status": "completed", "href": null },
+    { "activity": "IEEE Response Quest Challenge", "role": "Judge", "period": "2026", "status": "completed", "href": null }
   ],
   "summary_metrics": {
     "chair_appointments": 9,
     "tpc_appointments": 13,
     "conference_review_venues": 15,
     "journal_review_venues": 4,
-    "judging_activities": 6,
-    "notes": "Counts derived from verified public links plus local appointment evidence folders. Exact paper-level review totals vary by venue and are not published here to preserve reviewer confidentiality."
+    "judging_activities": 7,
+    "notes": "Counts list verified appointments and venues, not paper-level review totals. Local evidence folders contain more reviewing work than public Web of Science counts; exact manuscript totals are kept private."
   }
 }
