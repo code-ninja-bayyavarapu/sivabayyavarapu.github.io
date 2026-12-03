@@ -58,5 +58,15 @@
     "details_href": null,
     "year": "2026",
     "kind": "media"
+  },
+  {
+    "title": "Fremont ACM Chapter Brings Bay Area Technologists Together to Explore the Next Era of Intelligent Systems",
+    "source": "TechTimes",
+    "detail": "Event coverage · October 1, 2026",
+    "summary": "Coverage of the Fremont ACM Chapter event, including my talk on APIs for AI agents, enterprise integration patterns, reliability, and governance.",
+    "href": "https://www.techtimes.com/articles/328366/20261001/fremont-acm-chapter-brings-bay-area-technologists-together-explore-next-era-intelligent-systems.htm",
+    "details_href": null,
+    "year": "2026",
+    "kind": "media"
   }
 ]
