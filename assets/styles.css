@@ -99,14 +99,12 @@ html.dark .theme-toggle::before { content: "☀"; }
   text-decoration: none;
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
-  border-bottom: 1px solid color-mix(in srgb, var(--cyan) 28%, transparent);
 }
 .hero-credentials a:hover,
 .hero-credentials a:focus-visible {
   color: #d8e5f8;
-  border-bottom-color: transparent;
   text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, var(--cyan) 70%, transparent);
+  text-decoration-color: color-mix(in srgb, var(--cyan) 65%, transparent);
   outline: none;
 }
 .hero-divider { width: min(100%, 640px); margin: 18px 0 0; border: 0; border-top: 1px solid rgba(181, 210, 249, .2); }

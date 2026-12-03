@@ -131,7 +131,7 @@
 
   var header = document.getElementById("site-header");
   if (header) {
-    fetch(base + "includes/header.html")
+    fetch(base + "includes/header.html?v=articles-int2")
       .then(function (response) {
         if (!response.ok) throw new Error("Header unavailable");
         return response.text();
