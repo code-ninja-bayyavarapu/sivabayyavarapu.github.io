@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "photos8"
+ASSET_V = "home9"
 
 
 def load(name: str):
@@ -73,7 +73,7 @@ def sidebar(profile: dict) -> str:
         for p in profile["profiles"]
     )
     profiles += (
-        f'<li><a href="mailto:{esc(profile["email"])}">{text(profile["email"])}</a></li>'
+        f'<li><a href="mailto:{esc(profile["email"])}">Email</a></li>'
     )
     m = profile["mentorship"]
     return f"""
@@ -196,13 +196,6 @@ def photo_carousel(
 
 
 def build_home(profile, home, articles) -> str:
-    featured_pubs = "".join(
-        f"""<li>
-          <a href="{esc(p["href"])}">{text(p["title"])}</a>
-          <span class="meta">{text(p["venue"])}</span>
-        </li>"""
-        for p in home.get("featured_publications", [])
-    )
     featured_articles = "".join(
         f"""<li>
           <a href="{esc(a["href"])}" target="_blank" rel="noopener noreferrer">{text(a["title"])}</a>
@@ -210,27 +203,32 @@ def build_home(profile, home, articles) -> str:
         </li>"""
         for a in home.get("featured_articles", [])
     )
+    highlights = "".join(
+        f"""<li>
+          <a href="{esc(h["href"])}"{" target=\"_blank\" rel=\"noopener noreferrer\"" if str(h.get("href", "")).startswith("http") else ""}>{text(h["label"])}</a>
+          <span class="meta">{text(h["detail"])}</span>
+        </li>"""
+        for h in home.get("recent_highlights", [])
+    )
     about_html = paragraphs(profile["about"])
     content = f"""
-        <header class="page-intro home-intro">
-          <h1>{text(profile["full_name"])}</h1>
-          <p class="lede">{text(profile["role"])}</p>
-        </header>
         <section class="content-section" id="about">
-          <h2>About Me</h2>
+          <h1>About</h1>
           {about_html}
         </section>
         <section class="content-section">
           <h2>Research</h2>
           <p class="intro-text">{text(home["research_overview"])}</p>
-          <ul class="feature-list">{featured_pubs}</ul>
-          <p class="section-cta"><a class="section-link" href="/research/">Explore research and publications</a></p>
+          <p class="section-cta"><a class="section-link" href="/research/">View research and publications</a></p>
         </section>
         <section class="content-section">
-          <h2>Professional Service</h2>
-          <p class="intro-text"><a href="{esc(profile["affiliation"]["href"])}" target="_blank" rel="noopener noreferrer"><strong>{text(profile["affiliation"]["full_label"])}</strong></a></p>
-          <p class="intro-text">{text(home["service_overview"])}</p>
+          <h2>Professional Leadership</h2>
+          <p class="intro-text">{text(home["leadership_overview"])}</p>
           <p class="section-cta"><a class="section-link" href="/service/">View professional service</a></p>
+        </section>
+        <section class="content-section">
+          <h2>Recent Highlights</h2>
+          <ul class="feature-list">{highlights}</ul>
         </section>
         <section class="content-section">
           <h2>Articles &amp; Media</h2>

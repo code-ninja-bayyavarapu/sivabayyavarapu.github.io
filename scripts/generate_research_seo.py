@@ -1857,7 +1857,7 @@ def render_research_index(pubs_by_slug: dict) -> str:
     </script>"""
     body = f"""        <header class="page-intro">
           <h1>Research</h1>
-          <p class="intro-text">My research focuses on distributed systems, software reliability, cloud orchestration, and trustworthy AI. I'm particularly interested in how these areas address practical challenges in enterprise software.</p>
+          <p class="intro-text">My research focuses on distributed systems, software reliability, cloud orchestration, and trustworthy AI.</p>
         </header>
         <div class="research-index-page">
           <section class="content-section">

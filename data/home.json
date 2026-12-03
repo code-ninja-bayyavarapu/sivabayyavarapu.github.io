@@ -1,18 +1,33 @@
 {
-  "research_overview": "My research focuses on distributed systems reliability, multi-tenant cloud orchestration, asynchronous AI agents, and trustworthy AI, especially where these ideas meet practical enterprise software challenges.",
-  "featured_publications": [
+  "research_overview": "My research focuses on distributed systems, software reliability, cloud orchestration, and trustworthy AI.",
+  "leadership_overview": "I serve as Vice Chair of the IEEE P7022 TrustGenAI Working Group and hold IEEE and ACM leadership roles. I also help organize the IEEE Computer Society Central Indiana Tech Talk Series and contribute through conference service, peer review, and mentoring.",
+  "recent_highlights": [
     {
-      "title": "SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems",
-      "venue": "IEEE AIC 2026",
-      "href": "/research/sla-aware-scheduling.html"
+      "label": "Published in BCS ITNOW",
+      "detail": "AI Code Generation: How to Build a Human-in-the-Loop Workflow",
+      "href": "https://doi.org/10.1093/itnow/bwag125"
     },
     {
-      "title": "Service Health Engineering for Distributed Systems",
-      "venue": "IEEE Reliability Magazine, 2026",
-      "href": "/research/service-health-engineering.html"
+      "label": "Best Paper Award, IEEE AIC 2026",
+      "detail": "SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems",
+      "href": "https://doi.org/10.1109/aic70896.2026.11717059"
+    },
+    {
+      "label": "Vice Chair, IEEE P7022 TrustGenAI Working Group",
+      "detail": "IEEE standards",
+      "href": "https://sagroups.ieee.org/p7022/"
+    },
+    {
+      "label": "Best Paper Award, AICCoNS 2026",
+      "detail": "Automated Compliance Drift Detection in Enterprise Agreements",
+      "href": "https://aiccons.com/awards/awardees/"
+    },
+    {
+      "label": "Keynote, AICCoNS 2026",
+      "detail": "From Alerts to Autonomy: Event-Correlated Agent Frameworks for Self-Healing Enterprises",
+      "href": "https://2026.aiccons.com/keynote_speakers/bayyavarapu-siva-rama-krishna-varma/"
     }
   ],
-  "service_overview": "I currently serve as Vice Chair of the IEEE P7022 TrustGenAI Working Group. I also hold IEEE and ACM leadership roles, help organize the IEEE Computer Society Central Indiana Tech Talk Series, contribute as a conference chair and TPC member, review for journals and conferences, and mentor through ADPList and community outreach.",
   "featured_articles": [
     {
       "title": "AI Code Generation: How to Build a Human-in-the-Loop Workflow",

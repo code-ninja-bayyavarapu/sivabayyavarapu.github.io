@@ -539,7 +539,7 @@ html.dark .theme-toggle::before { content: "☀"; }
   line-height: 1.25;
   letter-spacing: -.02em;
   font-weight: 750;
-  text-align: center;
+  text-align: left;
 }
 .sidebar-role {
   margin: 6px 0 12px;
@@ -547,8 +547,7 @@ html.dark .theme-toggle::before { content: "☀"; }
   font-size: .92rem;
   font-weight: 650;
   line-height: 1.35;
-  white-space: nowrap;
-  text-align: center;
+  text-align: left;
 }
 .sidebar-creds { margin: 0; color: var(--muted); font-size: .82rem; line-height: 1.45; }
 .sidebar-creds a,
@@ -574,18 +573,24 @@ html.dark .theme-toggle::before { content: "☀"; }
   text-underline-offset: 3px;
   outline: none;
 }
-.sidebar-affiliation { margin: 6px 0 0; color: var(--muted); font-size: .82rem; line-height: 1.4; }
+.sidebar-affiliation { margin: 8px 0 0; color: var(--muted); font-size: .82rem; line-height: 1.4; }
 .sidebar-location { margin: 8px 0 0; color: var(--muted); font-size: .8rem; }
-.sidebar-profiles { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 7px; }
-.sidebar-profiles a { color: var(--accent); font-size: .86rem; font-weight: 600; }
+.sidebar-profiles { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 6px; }
+.sidebar-profiles a { color: var(--muted); font-size: .86rem; font-weight: 550; }
 .sidebar-mentor { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); text-align: left; }
-.sidebar-mentor-title { display: inline-block; color: var(--accent); font-size: .84rem; font-weight: 650; line-height: 1.35; }
+.sidebar-mentor-title { display: inline-block; color: var(--muted); font-size: .84rem; font-weight: 650; line-height: 1.35; }
 .sidebar-mentor-title span { display: block; margin-top: 2px; font-size: .72rem; font-weight: 500; opacity: .88; color: var(--muted); }
-.sidebar-book { display: inline-block; margin-top: 8px; color: var(--accent); font-size: .84rem; font-weight: 650; }
+.sidebar-book { display: inline-block; margin-top: 8px; color: var(--muted); font-size: .84rem; font-weight: 650; }
 .page-main { min-width: 0; }
 .page-intro { margin-bottom: 28px; }
-.home-intro { padding-bottom: 4px; border-bottom: 1px solid var(--border); }
-.page-intro h1 { margin: 0; font-size: clamp(1.7rem, 1.4rem + 1.2vw, 2.15rem); line-height: 1.18; letter-spacing: -.03em; font-weight: 750; }
+.page-intro h1,
+.content-section > h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.7rem, 1.4rem + 1.2vw, 2.15rem);
+  line-height: 1.18;
+  letter-spacing: -.03em;
+  font-weight: 750;
+}
 .page-intro .lede { margin: 10px 0 0; color: var(--text); font-size: clamp(1.05rem, 1rem + 0.25vw, 1.25rem); font-weight: 600; }
 .page-intro .intro-text,
 .content-section .intro-text { margin: 0 0 12px; max-width: 68ch; color: var(--muted); }
@@ -699,7 +704,6 @@ html.dark .experience-with-logo .company-mark {
 
 @media (max-width: 1100px) {
   .main-nav a { padding: 6px 7px; font-size: .8rem; }
-  .sidebar-role { white-space: normal; }
 }
 
 @media (max-width: 960px) {
@@ -713,22 +717,27 @@ html.dark .experience-with-logo .company-mark {
   }
   .sidebar-photo { width: 112px; height: 112px; margin: 0; }
   .sidebar-name,
-  .sidebar-role { text-align: left; }
-  .sidebar-role { white-space: normal; margin-bottom: 10px; }
+  .sidebar-role,
+  .sidebar-copy,
   .sidebar-mentor { text-align: left; }
+  .sidebar-role { margin-bottom: 10px; }
   .sidebar-profiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .compact-columns { columns: 1; }
   .photo-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 780px) {
-  .profile-sidebar { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .profile-sidebar {
+    grid-template-columns: 1fr;
+    justify-items: stretch;
+    text-align: left;
+  }
+  .sidebar-photo { margin: 0 auto 12px; }
   .sidebar-copy,
-  .sidebar-mentor { text-align: center; width: 100%; }
+  .sidebar-mentor { text-align: left; width: 100%; }
   .sidebar-name,
-  .sidebar-role { text-align: center; }
-  .sidebar-photo { margin: 0 auto; }
-  .sidebar-profiles { width: 100%; }
+  .sidebar-role { text-align: left; }
+  .sidebar-profiles { width: 100%; grid-template-columns: 1fr; }
   .experience-with-logo { grid-template-columns: 56px minmax(0, 1fr); gap: 12px; }
   .experience-with-logo .company-mark { width: 56px; height: 56px; }
 }
