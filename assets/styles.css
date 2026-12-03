@@ -199,7 +199,7 @@ html.dark .theme-toggle::before { content: "☀"; }
 
 .research-section { position: relative; }
 .research-profiles { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 22px; padding: 14px 0; border-bottom: 1px solid var(--border); background: transparent; }
-.research-profiles-quiet { justify-content: flex-start; margin-top: 22px; border-bottom: none; padding: 0; }
+.research-profiles-quiet { justify-content: flex-start; margin-top: 0; margin-bottom: 8px; border-bottom: none; padding: 0; }
 .research-profiles p { margin: 0; color: var(--muted); font-size: .88rem; font-weight: 600; }
 .research-profiles div { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 18px; }
 .research-profiles a, .publication-actions a, .selected-pub .publication-actions a, .academic-pub-links a { color: var(--accent); font-size: .88rem; font-weight: 650; text-decoration: none; }

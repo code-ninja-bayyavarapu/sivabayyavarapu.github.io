@@ -1855,41 +1855,43 @@ def render_research_index(pubs_by_slug: dict) -> str:
       },
     }, indent=2)}
     </script>"""
-    body = f"""        <section class="publication-page research-index-page">
+    body = f"""        <header class="page-intro">
           <h1>Research</h1>
-          <p class="lead-muted">My research focuses on distributed systems, software reliability, cloud orchestration, and trustworthy AI. I'm particularly interested in how these areas address practical challenges in enterprise software.</p>
-          <div class="research-profiles research-profiles-quiet">
-            <div>
-              <a href="{esc(PERSON["scholar"])}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="{esc(PERSON["orcid"])}" target="_blank" rel="noopener noreferrer">ORCID</a>
-              <a href="https://www.researchgate.net/profile/Siva-Rama-Krishna-Varma-Bayyavarapu?ev=prf_overview" target="_blank" rel="noopener noreferrer">ResearchGate</a>
-            </div>
+          <p class="intro-text">My research focuses on distributed systems, software reliability, cloud orchestration, and trustworthy AI. I'm particularly interested in how these areas address practical challenges in enterprise software.</p>
+        </header>
+        <div class="research-profiles research-profiles-quiet">
+          <div>
+            <a href="{esc(PERSON["scholar"])}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+            <a href="{esc(PERSON["orcid"])}" target="_blank" rel="noopener noreferrer">ORCID</a>
+            <a href="https://www.researchgate.net/profile/Siva-Rama-Krishna-Varma-Bayyavarapu?ev=prf_overview" target="_blank" rel="noopener noreferrer">ResearchGate</a>
           </div>
-          <section>
+        </div>
+        <div class="research-index-page">
+          <section class="content-section">
             <h2>Topics</h2>
             <ul class="topic-link-list">
 {topic_links_html}
             </ul>
           </section>
-          <section>
+          <section class="content-section">
             <h2>Magazine articles</h2>
             <ol class="academic-pub-list">
 {academic_entries(magazine_pubs)}
             </ol>
           </section>
-          <section>
+          <section class="content-section">
             <h2>Peer-reviewed conference papers</h2>
             <ol class="academic-pub-list">
 {academic_entries(conference_pubs)}
             </ol>
           </section>
-          <section>
+          <section class="content-section">
             <h2>arXiv preprints</h2>
             <ol class="academic-pub-list">
 {academic_entries(arxiv_pubs)}
             </ol>
           </section>
-        </section>"""
+        </div>"""
     return research_shell(title_block=title_block, body=body)
 
 
