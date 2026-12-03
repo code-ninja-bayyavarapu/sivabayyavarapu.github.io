@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "photos1"
+ASSET_V = "photos2"
 
 
 def load(name: str):
@@ -348,18 +348,13 @@ def build_service(profile, service) -> str:
               },
               {
                   "src": "/assets/pics/community/ieee-sac-group.jpg",
-                  "alt": "IEEE Central Indiana Student Activities Committee group photo",
-                  "caption": "IEEE Central Indiana Student Activities Committee",
+                  "alt": "IEEE Central Indiana Student Activities annual meeting",
+                  "caption": "IEEE Central Indiana Student Activities annual meeting",
               },
               {
-                  "src": "/assets/pics/community/ieee-sac-panel.jpg",
-                  "alt": "IEEE Central Indiana student activities panel discussion",
-                  "caption": "Student activities panel discussion",
-              },
-              {
-                  "src": "/assets/pics/community/acm-fremont-chapter.jpg",
-                  "alt": "ACM Fremont Chapter technical event",
-                  "caption": "ACM Fremont Chapter technical event",
+                  "src": "/assets/pics/community/cis-annual-awards.jpg",
+                  "alt": "Presenting an award at the IEEE Central Indiana Section annual awards event",
+                  "caption": "IEEE Central Indiana Section annual awards event",
               },
           ])}
         </section>
@@ -395,6 +390,15 @@ def build_speaking(profile, speaking) -> str:
         <header class="page-intro"><h1>Speaking</h1></header>
         <section class="content-section"><h2>Keynotes</h2><div class="stack-list">{items(speaking["keynotes"])}</div></section>
         <section class="content-section"><h2>Invited Talks</h2><div class="stack-list">{items(speaking["invited_talks"])}</div></section>
+        <section class="content-section"><h2>Events</h2>
+          {photo_grid([
+              {
+                  "src": "/assets/pics/community/acm-fremont-chapter.jpg",
+                  "alt": "ACM Fremont Chapter technical event",
+                  "caption": "ACM Fremont Chapter technical event",
+              },
+          ])}
+        </section>
 """
     return page_shell(
         title="Speaking | Siva Bayyavarapu",
@@ -426,20 +430,6 @@ def build_recognition(profile, recognition) -> str:
         <section class="content-section"><h2>Professional grades</h2><ul class="plain-list">{bullets(recognition["professional_grades"])}</ul></section>
         <section class="content-section"><h2>Research awards</h2><ul class="plain-list">{bullets(recognition["research_awards"])}</ul></section>
         <section class="content-section"><h2>Mentorship recognition</h2><ul class="plain-list">{bullets(recognition["mentorship_recognition"])}</ul></section>
-        <section class="content-section"><h2>Selected moments</h2>
-          {photo_grid([
-              {
-                  "src": "/assets/pics/recognition/cis-awards-presentation.jpg",
-                  "alt": "IEEE Central Indiana Section awards presentation",
-                  "caption": "IEEE Central Indiana Section awards presentation",
-              },
-              {
-                  "src": "/assets/pics/recognition/cis-awards-recognition.jpg",
-                  "alt": "Recognition at the IEEE Central Indiana Section awards",
-                  "caption": "IEEE Central Indiana Section recognition",
-              },
-          ])}
-        </section>
 """
     return page_shell(
         title="Honors and Recognition | Siva Bayyavarapu",
