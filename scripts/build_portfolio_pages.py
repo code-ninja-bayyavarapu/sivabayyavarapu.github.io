@@ -356,6 +356,11 @@ def build_service(profile, service) -> str:
           </ul>
           {photo_carousel([
               {
+                  "src": "/assets/pics/community/cis-annual-awards.jpg",
+                  "alt": "Presenting the Outstanding Student Award at the IEEE Central Indiana Section annual awards event",
+                  "caption": "Presenting an award at the IEEE Central Indiana Section annual awards event",
+              },
+              {
                   "src": "/assets/pics/community/stem-exploration-day.jpg",
                   "alt": "IEEE Central Indiana STEM Exploration Day at the children's museum",
                   "caption": "IEEE Central Indiana STEM Exploration Day",
@@ -364,11 +369,6 @@ def build_service(profile, service) -> str:
                   "src": "/assets/pics/community/ieee-sac-group.jpg",
                   "alt": "Organized annual SAC meeting as SAC Chair, IEEE Central Indiana",
                   "caption": "Organized annual SAC meeting as SAC Chair",
-              },
-              {
-                  "src": "/assets/pics/community/cis-annual-awards.jpg",
-                  "alt": "Presenting the Outstanding Student Award at the IEEE Central Indiana Section annual awards event",
-                  "caption": "Presenting an award at the IEEE Central Indiana Section annual awards event",
               },
           ], "Community service photos")}
         </section>
