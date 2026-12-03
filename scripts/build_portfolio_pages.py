@@ -370,6 +370,11 @@ def build_service(profile, service) -> str:
                   "alt": "Organized annual SAC meeting as SAC Chair, IEEE Central Indiana",
                   "caption": "Organized annual SAC meeting as SAC Chair",
               },
+              {
+                  "src": "/assets/pics/community/ieee-sac-panel.jpg",
+                  "alt": "Panel member at the IEEE Central Indiana Student Activities annual meeting",
+                  "caption": "Panel member at the IEEE Central Indiana Student Activities annual meeting",
+              },
           ], "Community service photos")}
         </section>
 """
