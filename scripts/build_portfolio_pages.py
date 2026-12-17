@@ -364,6 +364,11 @@ def build_service(profile, service) -> str:
           </ul>
           {photo_carousel([
               {
+                  "src": "/assets/pics/recognition/cis-leadership-service-award.jpg",
+                  "alt": "Receiving the IEEE Central Indiana Section Volunteer Leadership Appreciation plaque",
+                  "caption": "Receiving the IEEE Central Indiana Section Volunteer Leadership Appreciation plaque for serving as SAC Chair, initiating the annual SAC meeting, and bringing student chapters together",
+              },
+              {
                   "src": "/assets/pics/community/cis-annual-awards.jpg",
                   "alt": "Presenting the Outstanding Student Award at the IEEE Central Indiana Section annual awards banquet",
                   "caption": "Presenting the Outstanding Student Award at the IEEE Central Indiana Section annual awards banquet",
