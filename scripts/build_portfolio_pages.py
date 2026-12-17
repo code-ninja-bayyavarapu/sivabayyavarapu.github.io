@@ -346,10 +346,14 @@ def build_service(profile, service) -> str:
         venue_tile(r["name"], r.get("href"), None if r["role"] == "TPC Member" else r["role"])
         for r in service["tpc"]
     )
-    journal_rows = [
-        [text(r["journal"]), text(r["publisher"]), text(r["role"])]
+    journal_tiles = "".join(
+        venue_tile(
+            r["journal"],
+            r.get("href"),
+            r["publisher"] if r["role"] == "Reviewer" else f'{r["publisher"]} · {r["role"]}',
+        )
         for r in service["journal_review"]
-    ]
+    )
     judging = "".join(
         f"<li><strong>{text(j['role'])}</strong>, {link_or_text(j['activity'], j.get('href'))}{role_note(j)}</li>"
         for j in service["judging"]
@@ -364,7 +368,7 @@ def build_service(profile, service) -> str:
         <ul class="service-chips">{tpc_tiles}</ul></section>
         <section class="content-section"><h2>Journal Peer Review</h2>
           <p class="intro-text">I regularly review research papers in software engineering, artificial intelligence, distributed systems, and cloud computing. See also my <a href="{esc(next(p["href"] for p in profile["profiles"] if p["label"] == "Web of Science"))}" target="_blank" rel="noopener noreferrer">Web of Science researcher profile</a>.</p>
-        {table(["Journal", "Publisher", "Role"], journal_rows)}</section>
+        <ul class="service-tiles">{journal_tiles}</ul></section>
         <section class="content-section"><h2>Judging</h2><ul class="plain-list">{judging}</ul></section>
         <section class="content-section" id="mentorship-community"><h2>Mentorship and Community Service</h2>
           <p class="intro-text">I enjoy mentoring engineers and sharing what I've learned throughout my career. Through ADPList and professional communities, I meet people at different stages of their careers and learn from their experiences as well.</p>
