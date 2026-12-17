@@ -330,14 +330,13 @@ def build_service(profile, service) -> str:
         else:
             short, full = label, ""
         parts = [f'<span class="service-tile-name">{text(short)}</span>']
-        if full:
-            parts.append(f'<span class="service-tile-sub">{text(full)}</span>')
         if role:
             parts.append(f'<span class="service-tile-role">{text(role)}</span>')
         inner = "".join(parts)
+        tip = f' title="{esc(full)}"' if full else ""
         if href:
-            return f'<li><a class="service-tile is-link" href="{esc(href)}" target="_blank" rel="noopener noreferrer">{inner}</a></li>'
-        return f'<li><div class="service-tile">{inner}</div></li>'
+            return f'<li><a class="service-tile is-link" href="{esc(href)}"{tip} target="_blank" rel="noopener noreferrer">{inner}</a></li>'
+        return f'<li><div class="service-tile"{tip}>{inner}</div></li>'
 
     chair_tiles = "".join(
         venue_tile(r["conference"], r.get("href"), r["role"])
