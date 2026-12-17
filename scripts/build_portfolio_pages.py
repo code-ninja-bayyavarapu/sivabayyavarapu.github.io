@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-ASSET_V = "home13"
+ASSET_V = "home14"
 
 
 def load(name: str):
@@ -324,14 +324,29 @@ def build_service(profile, service) -> str:
         f"<li><strong>{text(s['role'])}</strong>, {link_or_text(s['organization'], s.get('href'))} <span class=\"meta\">({text(s['period'])})</span>{role_note(s)}</li>"
         for s in service["society_leadership"]
     )
-    chair_rows = [
-        [link_or_text(r["conference"], r.get("href")), text(r["role"])]
+    def venue_tile(label: str, href: str | None, role: str | None = None) -> str:
+        if label.endswith(")") and " (" in label:
+            short, full = label[:-1].rsplit(" (", 1)
+        else:
+            short, full = label, ""
+        parts = [f'<span class="service-tile-name">{text(short)}</span>']
+        if full:
+            parts.append(f'<span class="service-tile-sub">{text(full)}</span>')
+        if role:
+            parts.append(f'<span class="service-tile-role">{text(role)}</span>')
+        inner = "".join(parts)
+        if href:
+            return f'<li><a class="service-tile is-link" href="{esc(href)}" target="_blank" rel="noopener noreferrer">{inner}</a></li>'
+        return f'<li><div class="service-tile">{inner}</div></li>'
+
+    chair_tiles = "".join(
+        venue_tile(r["conference"], r.get("href"), r["role"])
         for r in service["chair_appointments"]
-    ]
-    tpc_rows = [
-        [link_or_text(r["name"], r.get("href")), text(r["role"])]
+    )
+    tpc_tiles = "".join(
+        venue_tile(r["name"], r.get("href"), None if r["role"] == "TPC Member" else r["role"])
         for r in service["tpc"]
-    ]
+    )
     journal_rows = [
         [text(r["journal"]), text(r["publisher"]), text(r["role"])]
         for r in service["journal_review"]
@@ -346,9 +361,9 @@ def build_service(profile, service) -> str:
         <section class="content-section"><h2>Standards Development</h2><div class="stack-list">{standards}</div></section>
         <section class="content-section"><h2>Professional Society Leadership</h2><ul class="plain-list">{society}</ul></section>
         <section class="content-section"><h2>Conference Leadership</h2>
-        {table(["Conference", "Role"], chair_rows)}</section>
+        <ul class="service-tiles">{chair_tiles}</ul></section>
         <section class="content-section"><h2>Technical Program Committees</h2>
-        {table(["Conference", "Role"], tpc_rows)}</section>
+        <ul class="service-chips">{tpc_tiles}</ul></section>
         <section class="content-section"><h2>Journal Peer Review</h2>
           <p class="intro-text">I regularly review research papers in software engineering, artificial intelligence, distributed systems, and cloud computing. See also my <a href="{esc(next(p["href"] for p in profile["profiles"] if p["label"] == "Web of Science"))}" target="_blank" rel="noopener noreferrer">Web of Science researcher profile</a>.</p>
         {table(["Journal", "Publisher", "Role"], journal_rows)}</section>

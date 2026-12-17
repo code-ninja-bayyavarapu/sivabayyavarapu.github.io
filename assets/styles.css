@@ -676,6 +676,45 @@ html.dark .experience-with-logo .company-mark {
 .data-table a { color: var(--accent); text-decoration: none; }
 .compact-columns { columns: 2; gap: 24px; margin: 0; padding-left: 1.15rem; }
 .compact-columns li { break-inside: avoid; margin: 0 0 6px; }
+.service-tiles, .service-chips { list-style: none; margin: 0; padding: 0; }
+.service-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.service-tiles > li { min-width: 0; }
+.service-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.service-chips > li { min-width: 0; max-width: 100%; }
+.service-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  height: 100%;
+  padding: 10px 13px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-size: .9rem;
+  line-height: 1.35;
+}
+.service-chips .service-tile {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 6px;
+  height: auto;
+  padding: 7px 12px;
+  font-size: .88rem;
+}
+.service-tile-name { font-weight: 650; }
+.service-tile.is-link .service-tile-name { color: var(--accent); }
+.service-tile.is-link:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+.service-tile.is-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.service-tile.is-link:hover .service-tile-name,
+.service-tile.is-link:focus-visible .service-tile-name {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.service-tile-sub { color: var(--muted); font-size: .78rem; line-height: 1.35; }
+.service-tile-role { margin-top: auto; padding-top: 4px; color: var(--muted); font-size: .78rem; font-weight: 600; }
 .photo-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
