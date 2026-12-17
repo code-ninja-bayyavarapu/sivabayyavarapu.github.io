@@ -38,24 +38,6 @@
       "status": "current",
       "href": "https://ieeecentralindiana.org/",
       "description": "I help plan local SIGHT initiatives and work with volunteers on community technology projects tied to the Central Indiana Section."
-    },
-    {
-      "id": "acm-charlotte-treasurer",
-      "organization": "ACM Charlotte Chapter",
-      "role": "Treasurer",
-      "period": "2026–2027",
-      "status": "current",
-      "href": "https://charlotte.acm.org/chairs.html",
-      "description": "I manage chapter finances, dues tracking, and budget support for chapter events for the 2026–2027 term."
-    },
-    {
-      "id": "acm-charlotte-secretary",
-      "organization": "ACM Charlotte Chapter",
-      "role": "Secretary",
-      "period": "2026",
-      "status": "former",
-      "href": "https://charlotte.acm.org/chairs.html",
-      "description": "Earlier in 2026 I served as Secretary, keeping meeting notes and supporting chapter operations before moving into the Treasurer role."
     }
   ],
   "chair_appointments": [
